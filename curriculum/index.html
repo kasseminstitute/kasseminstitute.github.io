@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Curriculum | Kassem Institute</title>
+<meta name="claude:search" content="The curriculum page of Kassem Institute, an Alberta academy, written for prospective families. A dignified academic-honours design: a royal blue opening with a crest and an engraved staircase of sixteen levels from Intro 1 at age 2 to Grade 12, a short statement of what sets the Institute apart, then the portrait of a graduate, twelve strands in five domains, the mastery scale, practice, seven engines, a research writing ladder to a defended thesis, admissions with an enquiry email, and a framed At a Glance panel. Reads like a university prospectus or academy program guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal, dignified, honorary: an academy prospectus, quiet and exact
+   IDEA an engraved honours plate and diploma: crest, small-cap lettering, gold hairlines, framed panels
+   PICTURE sixteen levels engraved as a rising staircase on royal blue, grouped into stages
+   COLOUR royal blue field, white paper, restrained gold for rules and marks only
+   TYPE Cormorant Garamond and Cormorant SC display + EB Garamond text
+   LAYOUT centred crest and title, staircase full width beneath; chapters left with framed At a Glance right; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#1a1c22,#ebe8e1);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#e4e1d8,#2a2e35);--panel:light-dark(#f6f7fa,#141922);--blue:#1b3f78;--deep:#102a52;--gold:#b8902f;--gl:#d8b968;--head:light-dark(#1b3f78,#a9c4ec);--goldt:light-dark(#8c6a1c,#d8b968)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+*{font-variant-numeric:lining-nums !important}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:var(--head)}
+.band{padding-block:clamp(34px,5vw,76px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:radial-gradient(90% 70% at 50% 0%,#24508f 0%,var(--blue) 45%,var(--deep) 100%);color:#fff;text-align:center;border-bottom:1px solid var(--gold)}
+.crest{width:clamp(84px,10vw,112px);height:auto;margin:0 auto 14px;display:block}
+.org{font:700 clamp(15px,1.6vw,18px)/1 "Cormorant SC",serif;letter-spacing:.04em;color:var(--gl)}
+.hero h1{font:600 clamp(44px,6.6vw,86px)/1 "Cormorant SC",serif;letter-spacing:.01em;margin:14px 0 6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gl);margin:8px auto}
+.orn:before,.orn:after{content:"";height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,var(--gl))}
+.orn:after{background:linear-gradient(90deg,var(--gl),transparent)}
+.orn svg{width:14px;height:14px}
+.role{font:italic 500 clamp(21px,2.6vw,28px)/1.2 "Cormorant Garamond",serif;color:#f1eee6}
+.lede{max-width:60ch;margin:18px auto 0;font-size:clamp(18px,1.7vw,20px);color:#e3e9f3}
+.roles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;margin-top:22px}
+.roles div{padding:4px 30px;border-left:1px solid rgba(216,185,104,.5);text-align:center}
+.roles div:first-child{border-left:0}
+.roles b{display:block;font:600 clamp(34px,4vw,44px)/1 "Cormorant Garamond",serif;color:#fff}
+.roles small{font:italic 16px/1.3 "EB Garamond",serif;color:#c9d6ea}
+.path{margin-top:clamp(32px,4vw,52px);text-align:left;border:1px solid rgba(216,185,104,.55);outline:1px solid rgba(216,185,104,.25);outline-offset:5px;padding:20px clamp(12px,2.4vw,28px) 16px;background:rgba(5,18,40,.25)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:14px}
+.ph h2{font:700 clamp(22px,2.4vw,28px) "Cormorant SC",serif;color:var(--gl)}
+.ph span{font:italic 15px "EB Garamond",serif;color:#c9d6ea}
+.stairs,.codes,.stages{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:clamp(2px,.5vw,6px)}
+.stairs{align-items:end;height:clamp(150px,20vw,210px)}
+.st{position:relative;border:1px solid rgba(216,185,104,.7);border-bottom:0;background:linear-gradient(180deg,rgba(120,160,220,.34),rgba(36,80,143,.12));height:var(--h)}
+.st:before{content:"";position:absolute;left:50%;top:-6px;width:9px;height:9px;margin-left:-4.5px;background:var(--gl);transform:rotate(45deg);box-shadow:0 0 0 2px var(--deep)}
+.codes{border-top:1px solid var(--gl);padding-top:6px;font:600 clamp(12px,1.4vw,16px)/1 "Cormorant Garamond",serif;color:#fff;text-align:center}
+.stages{margin-top:10px}
+.stages div{border-top:1px solid rgba(216,185,104,.5);padding-top:5px;text-align:center;font:italic 14px/1.25 "EB Garamond",serif;color:#c9d6ea}
+.stages b{display:block;font:700 15px/1.15 "Cormorant SC",serif;font-style:normal;color:#fff}
+@media(prefers-reduced-motion:no-preference){.st{animation:rise 1s ease-out both}@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}}
+.nav{display:flex;justify-content:center;gap:4px 22px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px)}
+.nav a{flex:none;font:700 17px "Cormorant SC",serif;color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--goldt);border-bottom-color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+@media(max-width:1100px){.nav{justify-content:flex-start}}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:start}
+.msg{margin:0 0 34px;padding:clamp(22px,3vw,34px);background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-7px}
+.msg h2{font:700 20px "Cormorant SC",serif;color:var(--goldt);margin-bottom:14px;text-align:center}
+.diff{list-style:none;margin:0;padding:0}
+.diff li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;padding:9px 0;border-top:1px solid var(--rule);font-size:17px;line-height:1.5}
+.diff li:first-child{border-top:0}
+.diff svg{width:10px;height:10px;margin-top:8px;color:var(--gold)}
+.diff b{font:600 20px/1.3 "Cormorant Garamond",serif;color:var(--head)}
+.ch{display:grid;grid-template-columns:minmax(0,6.5rem) minmax(0,1fr);gap:0 clamp(16px,3vw,32px);padding:clamp(26px,3.5vw,40px) 0;border-top:1px solid var(--rule)}
+.yr{font:italic 600 clamp(22px,2.3vw,28px)/1 "Cormorant Garamond",serif;color:var(--goldt);padding-top:6px;border-top:1px solid var(--gold);align-self:start}
+.ch h2{font-size:clamp(30px,3.4vw,40px);color:var(--head);margin-bottom:14px}
+.ch p{max-width:64ch}
+.por{list-style:none;margin:6px 0 0;padding:0;border-block:1px solid var(--gold)}
+.por li{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:4px 18px;padding:12px 4px;border-top:1px solid var(--rule)}
+.por li:first-child{border-top:0}
+.por b{font:700 19px/1.3 "Cormorant SC",serif;color:var(--head)}
+.doms{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:8px}
+.dom{border:1px solid var(--rule);border-top:2px solid var(--gold);padding:14px 16px 6px;background:var(--panel)}
+.dom:last-child{grid-column:1/-1}
+.dom h3{margin:0 0 6px;font:700 20px "Cormorant SC",serif;color:var(--goldt)}
+.dom ol{list-style:none;margin:0;padding:0}
+.dom li{padding:8px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4;color:var(--soft)}
+.dom li:first-child{border-top:0}
+.dom li b{display:block;font:600 19px/1.2 "Cormorant Garamond",serif;color:var(--ink)}
+.dom li i{font-style:normal;color:var(--goldt);margin-right:4px}
+.scale{list-style:none;margin:10px 0 20px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:8px}
+.scale li{border:1px solid var(--rule);border-top:2px solid var(--gold);background:var(--panel);padding:12px 12px 10px;font-size:15px;line-height:1.4;color:var(--soft)}
+.scale li:nth-child(1){min-height:150px}.scale li:nth-child(2){min-height:170px}.scale li:nth-child(3){min-height:190px}.scale li:nth-child(4){min-height:210px;border-color:var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-5px}
+.scale b{display:block;font:700 20px/1.1 "Cormorant SC",serif;color:var(--head);margin-bottom:6px}
+.scale small{display:block;font:600 15px "Cormorant Garamond",serif;color:var(--goldt)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));margin:8px 0 24px;border-block:1px solid var(--gold)}
+.fig{padding:18px 16px 16px;text-align:center;border-left:1px solid var(--rule)}
+.fig:first-child{border-left:0}
+.fig small{display:block;font:700 15px "Cormorant SC",serif;color:var(--goldt)}
+.fig b{display:block;font:600 clamp(28px,2.6vw,36px)/1.05 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap;margin:4px 0}
+.fig span{display:block;font-size:15px;line-height:1.4;color:var(--soft)}
+.eng{counter-reset:e;list-style:none;margin:6px 0 0;padding:0}
+.eng li{counter-increment:e;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:0 12px;padding:10px 0;border-top:1px solid var(--rule)}
+.eng li:before{content:counter(e,upper-roman);font:600 22px/1.2 "Cormorant Garamond",serif;color:var(--goldt);text-align:right}
+.eng b{font:600 20px/1.25 "Cormorant Garamond",serif;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4;margin:6px 0 10px;border-block:1px solid var(--gold)}
+th{font:700 16px "Cormorant SC",serif;color:var(--goldt);text-align:left;padding:10px 10px 8px;border-bottom:1px solid var(--gold)}
+td{padding:10px;border-top:1px solid var(--rule);vertical-align:top}
+td:first-child{font:600 18px/1.2 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap}
+td:nth-child(2){white-space:nowrap}
+.wl td:nth-child(2){white-space:normal}
+.cyc{list-style:none;margin:8px 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px 0;border-block:1px solid var(--gold)}
+.cyc li{flex:1 1 7em;padding:10px;border-left:1px solid var(--rule);font-size:15px;line-height:1.35;color:var(--soft)}
+.cyc li:first-child{border-left:0}
+.cyc b{display:block;font:700 18px "Cormorant SC",serif;color:var(--head)}
+.hon{list-style:none;margin:4px 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));border-block:1px solid var(--gold)}
+.hon li{display:flex;gap:12px;align-items:baseline;padding:10px 6px;border-top:1px solid var(--rule);font:600 19px/1.25 "Cormorant Garamond",serif}
+.hon li span{font:600 14px "Cormorant Garamond",serif;color:var(--goldt);flex:none;width:1.6em}
+aside{background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 45%,transparent);outline-offset:-7px;padding:30px 28px 18px}
+@media(min-width:901px){aside{position:sticky;top:96px}}
+aside h2{font:700 30px "Cormorant SC",serif;color:var(--head);text-align:center}
+aside .orn{color:var(--gold);margin:6px auto 4px}
+aside .orn:before{background:linear-gradient(90deg,transparent,var(--gold))}
+aside .orn:after{background:linear-gradient(90deg,var(--gold),transparent)}
+aside h3{font:700 18px "Cormorant SC",serif;color:var(--goldt);margin:18px 0 4px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{padding:9px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4}
+aside li b{display:block;font:600 18px/1.25 "Cormorant Garamond",serif}
+aside li span{color:var(--soft);font-style:italic}
+.cta{background:radial-gradient(90% 120% at 50% 0%,#24508f,var(--deep));color:#fff;border-top:1px solid var(--gold)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:stretch}
+.adm{border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;padding:clamp(24px,3.5vw,40px);background:rgba(5,18,40,.25)}
+.adm .org{display:block;margin-bottom:10px}
+.cta h2{font-size:clamp(30px,3.6vw,44px)}
+.cta p{max-width:52ch;margin:12px 0 0;color:#e3e9f3}
+.steps{list-style:none;margin:18px 0 20px;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid rgba(216,185,104,.35);color:#e3e9f3;font-size:17px;line-height:1.45}
+.steps li:before{content:counter(s,upper-roman);font:600 20px/1.2 "Cormorant Garamond",serif;color:var(--gl);text-align:right}
+.steps b{font:600 19px "Cormorant Garamond",serif;color:#fff}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding-top:16px;border-top:1px solid var(--gl)}
+.mail small{display:block;font:700 15px "Cormorant SC",serif;color:var(--gl)}
+.mail a{font:600 clamp(20px,2.2vw,24px)/1.2 "Cormorant Garamond",serif;color:#fff;overflow-wrap:anywhere}
+button{font:700 17px "Cormorant SC",serif;background:transparent;color:var(--gl);border:1px solid var(--gl);padding:0 22px;min-height:44px;cursor:pointer}
+button:hover{background:var(--gl);color:var(--deep)}
+.fdr{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fdr svg{width:54px;height:auto;margin-bottom:8px}
+.fdr p{text-align:center;margin:12px auto 22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 30px;background:var(--gl);color:var(--deep);font:700 19px "Cormorant SC",serif;text-decoration:none;border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.5);outline-offset:4px}
+.btn:hover{background:#fff}
+footer{font-size:16px;color:var(--soft)}
+footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12px;text-align:center}
+.refs p{padding-left:2em;text-indent:-2em;color:var(--ink);margin:0 0 8px;overflow-wrap:anywhere}
+.cite{text-align:center;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
+.cite p{margin:0 0 6px}
+@media(max-width:900px){.body,.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}.yr{margin-bottom:12px;border-top:0}.roles div{flex:1 1 0;padding:4px 6px}.stages{display:none}.por li{grid-template-columns:minmax(0,1fr)}.scale{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.scale li{min-height:0 !important}
+ table,thead,tbody,tr,td{display:block}thead{display:none}tr{padding:10px 0;border-top:1px solid var(--rule)}td{border:0;padding:2px 0;white-space:normal !important}td:nth-child(2){color:var(--soft);font-style:italic}}
+</style>
+<meta name="description" content="The Kassem Institute curriculum: sixteen levels from age 2 to Grade 12, twelve strands in five domains, mastery at 90% on two separate days, and a research thesis defended in Grade 12.">
+<link rel="canonical" href="https://kasseminstitute.github.io/curriculum/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 132'%3E%3Cpath d='M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z' fill='%23102a52' stroke='%23d8b968' stroke-width='4'/%3E%3Ctext x='60' y='86' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='54' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#102a52">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kassem Institute">
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="The Curriculum | Kassem Institute">
+<meta property="og:description" content="The Kassem Institute curriculum: sixteen levels from age 2 to Grade 12, twelve strands in five domains, mastery at 90% on two separate days, and a research thesis defended in Grade 12.">
+<meta property="og:url" content="https://kasseminstitute.github.io/curriculum/">
+<meta property="og:image" content="https://kasseminstitute.github.io/img/share/curriculum.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Curriculum: Sixteen levels · Twelve strands · Ages 2 to 17. Kassem Institute crest on royal blue.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Curriculum | Kassem Institute">
+<meta name="twitter:description" content="The Kassem Institute curriculum: sixteen levels from age 2 to Grade 12, twelve strands in five domains, mastery at 90% on two separate days, and a research thesis defended in Grade 12.">
+<meta name="twitter:image" content="https://kasseminstitute.github.io/img/share/curriculum.png">
+<style id="site-bar-css">
+.sitebar{background:#102a52;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
+.sitebar .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;max-width:1180px;margin:0 auto;min-height:52px}
+.sitebar .home{font:700 18px "Cormorant SC",Georgia,serif;letter-spacing:.06em;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.sitebar .home svg{width:22px;height:24px}
+.sitebar ul{display:flex;gap:2px 20px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.sitebar ul a{font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.04em;color:#e9e4d4;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#d8b968;border-bottom-color:#d8b968}
+#terms td:nth-child(2),#privacy td:nth-child(2){white-space:normal}
+@media print{.sitebar{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="crest" viewBox="0 0 120 132">
+   <path d="M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z" fill="#102a52" stroke="#d8b968" stroke-width="1.6"/>
+   <path d="M60 17 97 27v33c0 27-16 45-37 54-21-9-37-27-37-54V27z" fill="none" stroke="#d8b968" stroke-width="1"/>
+   <text x="60" y="84" text-anchor="middle" font-family="Cormorant SC,Georgia,serif" font-weight="700" font-size="46" fill="#ffffff">K</text>
+   <path d="M44 94h32" stroke="#d8b968" stroke-width="1.2"/>
+   <path fill="#d8b968" d="m60 30 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/>
+   <g fill="#d8b968"><ellipse cx="10" cy="74" rx="2.6" ry="6" transform="rotate(-12 10 74)"/><ellipse cx="13" cy="88" rx="2.6" ry="6" transform="rotate(-28 13 88)"/><ellipse cx="20" cy="101" rx="2.6" ry="6" transform="rotate(-45 20 101)"/><ellipse cx="30" cy="112" rx="2.6" ry="6" transform="rotate(-60 30 112)"/><ellipse cx="110" cy="74" rx="2.6" ry="6" transform="rotate(12 110 74)"/><ellipse cx="107" cy="88" rx="2.6" ry="6" transform="rotate(28 107 88)"/><ellipse cx="100" cy="101" rx="2.6" ry="6" transform="rotate(45 100 101)"/><ellipse cx="90" cy="112" rx="2.6" ry="6" transform="rotate(60 90 112)"/></g>
+  </symbol>
+  <symbol id="dia" viewBox="0 0 14 14"><path d="M7 0 14 7 7 14 0 7z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+<header class="sitebar" aria-label="Kassem Institute"><div class="in"><a class="home" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>Kassem Institute</a><nav aria-label="Site"><ul><li><a href="../curriculum/" aria-current="page">The Curriculum</a></li><li><a href="../founder/">The Founder</a></li><li><a href="../workbooks/">The Workbooks</a></li><li><a href="../library/">The Library</a></li></ul></nav></div></header>
+
+
+<header class="hero band">
+ <div class="wrap">
+  <svg class="crest" viewBox="0 0 120 132" role="img" aria-label="Kassem Institute crest"><use href="#crest"/></svg>
+  <div class="org">Kassem Institute · Founded 2026</div>
+  <h1>The Curriculum</h1>
+  <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
+  <div class="role">From foundations to mastery, and beyond</div>
+  <p class="lede">Kassem Institute educates the whole person: mind, self, spirit, body, and the work each learner does in the world. The Alberta curriculum is our floor, never our ceiling.</p>
+  <div class="roles" aria-label="The curriculum in three numbers">
+   <div><b>5</b><small>domains</small></div>
+   <div><b>12</b><small>strands, every week</small></div>
+   <div><b>16</b><small>levels, ages 2 to 17</small></div>
+  </div>
+
+  <div class="path" role="img" aria-label="Sixteen levels rising from Intro 1 through Intro 2, Pre-K, Kindergarten and Grades 1 to 12">
+   <div class="ph"><h2>The sixteen levels</h2><span>One level a year, each built on mastery of the last.</span></div>
+   <div class="stairs" id="stairs"></div>
+   <div class="codes" id="codes"></div>
+   <div class="stages" id="stages"></div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#graduate">The graduate</a><a href="#strands">Strands</a><a href="#mastery">Mastery</a><a href="#practice">Practice</a><a href="#engines">Seven engines</a><a href="#levels">Levels</a><a href="#alberta">Alberta</a><a href="#texts">Great texts</a><a href="#writing">Writing</a><a href="#workbooks">Workbooks</a><a href="#admissions">Admissions</a>
+</nav>
+
+<div class="band"><div class="wrap body">
+ <main>
+  <section class="msg" aria-labelledby="apart">
+   <h2 id="apart">What sets the Institute apart</h2>
+   <ul class="diff">
+    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>One-to-one mastery.</b> Every skill is taught until it is secure, and every learner advances the moment they master it.</span></li>
+    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>The whole person.</b> Twelve strands across mind, self, spirit, body, and the world, every week, at every level.</span></li>
+    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>Beyond Alberta.</b> Every provincial outcome is secured at the right age, then carried to Excellence.</span></li>
+    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>More reps, more success.</b> Abundant practice at a high success rate, crowned by a research thesis defended in Grade 12.</span></li>
+   </ul>
+  </section>
+
+  <section class="ch" id="graduate">
+   <div class="yr" aria-hidden="true">Aim</div>
+   <div>
+    <h2>Portrait of a graduate</h2>
+    <p>Every part of the curriculum serves one aim: self-mastery and developmental mastery in every part of life. At 18, a Kassem graduate:</p>
+    <ul class="por">
+     <li><b>Mind</b><span>Reads, writes, and argues at university level; is fluent in mathematics through calculus and formal logic; thinks like a scientist; and knows the great ideas of history and philosophy.</span></li>
+     <li><b>Self</b><span>Runs their own practice, keeps their commitments, manages their emotions, and builds strong, honest relationships.</span></li>
+     <li><b>Spirit</b><span>Lives with presence, gratitude, and honesty, on a path they have examined and chosen.</span></li>
+     <li><b>Body</b><span>Is fit and strong, swims and plays sport with skill, and keeps lifelong habits of sleep, food, and movement.</span></li>
+     <li><b>Creation and the World</b><span>Plays an instrument, makes art, builds with tools and code, leads, serves, and manages money wisely.</span></li>
+    </ul>
+   </div>
+  </section>
+
+  <section class="ch" id="strands">
+   <div class="yr" aria-hidden="true">Breadth</div>
+   <div>
+    <h2>Twelve strands in five domains</h2>
+    <p>The same twelve strands run at every level. In the early years they blend into play and routine; from Grade 1 each becomes a distinct subject. All twelve run every week, and no learner specializes before Grade 7.</p>
+    <div class="doms" id="doms"></div>
+   </div>
+  </section>
+
+  <section class="ch" id="mastery">
+   <div class="yr" aria-hidden="true">Standard</div>
+   <div>
+    <h2>Mastery is the minimum</h2>
+    <p>Every skill in every strand moves through the same four steps. Mastery is required before a learner moves on; Excellence is the goal.</p>
+    <ol class="scale">
+     <li><small>Step one</small><b>Foundation</b>The skill is introduced in its simplest form.</li>
+     <li><small>Step two</small><b>Developing</b>The learner succeeds with support and prompts.</li>
+     <li><small>Step three</small><b>Mastery</b>Independent, 90% correct on two checks at least a week apart.</li>
+     <li><small>Step four</small><b>Excellence</b>Applied in new situations, used to create, or taught to another.</li>
+    </ol>
+    <p>A learner who masters a strand begins the next level in it at once, but no strand may run more than two levels ahead of the weakest. In character, emotional, spiritual, and physical growth, mastery is judged by observed consistency.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="practice">
+   <div class="yr" aria-hidden="true">Practice</div>
+   <div>
+    <h2>More reps, more success</h2>
+    <p>Lessons are short; practice is long. Following Rosenshine’s (2012) principles of instruction, practice is pitched so learners succeed most of the time, and daily retrieval and spaced review keep every mastered skill alive.</p>
+    <div class="figs">
+     <div class="fig"><small>Success rate</small><b>80 to 90%</b><span>in every practice session</span></div>
+     <div class="fig"><small>Time on task</small><b>Two thirds</b><span>of each session spent doing</span></div>
+     <div class="fig"><small>Every session</small><b>Ends in a win</b><span>so learners want more</span></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="ch" id="engines">
+   <div class="yr" aria-hidden="true">Method</div>
+   <div>
+    <h2>Seven engines of development</h2>
+    <p>Drawn from the strongest research on development, expertise, and talent, seven engines run through every strand.</p>
+    <ol class="eng" id="eng"></ol>
+   </div>
+  </section>
+
+  <section class="ch" id="levels">
+   <div class="yr" aria-hidden="true">Journey</div>
+   <div>
+    <h2>The journey, level by level</h2>
+    <p>Learners advance one level each January, so age matches the Alberta grade. Speed comes from acceleration within each strand, never from skipping levels.</p>
+    <table>
+     <thead><tr><th>Level</th><th>Age</th><th>Signature milestones</th></tr></thead>
+     <tbody id="lv"></tbody>
+    </table>
+   </div>
+  </section>
+
+  <section class="ch" id="alberta">
+   <div class="yr" aria-hidden="true">Alberta</div>
+   <div>
+    <h2>Aligned with Alberta, built beyond it</h2>
+    <p>The floor is Flight, Alberta’s early learning framework, before Kindergarten (Makovichuk et al., 2014), then the Alberta Programs of Study (Alberta Education, n.d.). The Institute works before and after the school day, pre-teaching each topic two to four weeks ahead, then carrying it to Excellence.</p>
+    <p>Independent measures confirm progress: developmental screeners to age 5, a normed achievement test each spring from Grade 1, a psychoeducational assessment, and Alberta’s provincial, diploma, and Advanced Placement exams.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="texts">
+   <div class="yr" aria-hidden="true">Library</div>
+   <div>
+    <h2>The great texts</h2>
+    <p>The foundational texts are hand-chosen by the Head Master from two collections: the works narrated by Master Key Society (n.d.) on wisdom and self-improvement, and the Edge.org library of scientific thought (Edge Foundation, n.d.). Learners meet them as stories in the early grades, as audiobooks from Grade 4, and as whole books from Grade 7.</p>
+    <p>From Grade 7, the Edge Annual Questions (Edge Foundation, 1998–2018) become the research and writing spine: about 180 response memos and a full paper on each of the 22 questions, every paper defended in seminar.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="writing">
+   <div class="yr" aria-hidden="true">Writing</div>
+   <div>
+    <h2>From first stories to the thesis</h2>
+    <p>By Grade 12, every learner writes and defends a complete six-part research thesis in APA Style (American Psychological Association, 2020). Its six questions are asked aloud from age 2 and named formally in Grade 4. The ladder follows the sentence, paragraph, essay sequence (Hochman &amp; Wexler, 2017) and the best-supported writing practices (Graham &amp; Perin, 2007).</p>
+    <ol class="cyc">
+     <li><b>Introduction</b>What do I wonder?</li><li><b>Literature review</b>What do others know?</li><li><b>Methodology</b>How will I find out?</li><li><b>Results</b>What did I find?</li><li><b>Discussion</b>What does it mean?</li><li><b>Conclusion</b>What now?</li>
+    </ol>
+    <table class="wl">
+     <thead><tr><th>Levels</th><th>What learners write</th></tr></thead>
+     <tbody>
+      <tr><td>Intro 1 to Pre-K</td><td>Spoken “I wonder / I found” talk, three-part stories, and drawn, dictated Investigation Books</td></tr>
+      <tr><td>K to Grade 3</td><td>Sentences that name a source, paragraphs, experiment logs, and a first science fair report</td></tr>
+      <tr><td>Grades 4 to 6</td><td>The five-paragraph essay, lab reports with graphs, and a first six-part mini thesis</td></tr>
+      <tr><td>Grades 7 to 9</td><td>Edge essays, annotated bibliographies, literature syntheses, and a research proposal</td></tr>
+      <tr><td>Grades 10 to 12</td><td>APA research papers, an original study, and the Kassem Thesis of 8,000 to 10,000 words, defended before an outside panel</td></tr>
+     </tbody>
+    </table>
+   </div>
+  </section>
+
+  <section class="ch" id="workbooks">
+   <div class="yr" aria-hidden="true">Press</div>
+   <div>
+    <h2>The Kassem Mastery Workbooks</h2>
+    <p>Kassem Institute Press publishes an original workbook for every strand at every level, with a parent guide for each level: 209 volumes in all, each climbing from Foundation to Excellence. See <a href="../workbooks/">The Mastery Workbooks</a> and <a href="../library/">The Mastery Library</a>.</p>
+    <ul class="hon" id="wb"></ul>
+   </div>
+  </section>
+ </main>
+
+ <aside id="glance" aria-label="At a glance">
+  <h2>At a Glance</h2>
+  <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
+  <h3>Structure</h3>
+  <ul>
+   <li><b>Five domains, twelve strands</b><span>The same at every level</span></li>
+   <li><b>Sixteen levels</b><span>Intro 1 at age 2 to Grade 12</span></li>
+   <li><b>One-to-one teaching</b><span>Peers through clubs, teams, and a learning pod</span></li>
+  </ul>
+  <h3>Standards</h3>
+  <ul>
+   <li><b>Mastery</b><span>90% on two checks at least a week apart</span></li>
+   <li><b>Acceleration</b><span>Up to two levels ahead of the weakest strand</span></li>
+   <li><b>Capstone</b><span>The Kassem Thesis, defended before an outside panel</span></li>
+  </ul>
+  <h3>Character of the program</h3>
+  <ul>
+   <li><b>Working Genius</b><span>All six types practised from Intro 1 (Lencioni, 2022)</span></li>
+   <li><b>Spiritual development</b><span>The Yashruti Path (n.d.), invited, never compelled</span></li>
+   <li><b>Balance</b><span>Guided play before age 6, and one full day of rest each week</span></li>
+  </ul>
+ </aside>
+</div></div>
+
+<section class="cta band" id="admissions">
+ <div class="wrap cgrid">
+  <div class="adm">
+   <span class="org">Admissions</span>
+   <h2>Begin the journey</h2>
+   <p>Kassem Institute welcomes families who believe a child’s development deserves the fullest effort. Each level begins in January, for learners aged 2 to 17.</p>
+   <ol class="steps">
+    <li><span><b>Enquire.</b> Write to the Institute with your child’s age and interests.</span></li>
+    <li><span><b>Meet.</b> A conversation with the Head Master about your family’s goals.</span></li>
+    <li><span><b>Begin.</b> Your child starts in January at the level that fits their age.</span></li>
+   </ol>
+   <div class="mail">
+    <div><small>Admissions enquiries</small><a id="em" href="mailto:sohaibkassem2@gmail.com">sohaibkassem2@gmail.com</a></div>
+    <button type="button" id="copy">Copy email</button>
+   </div>
+  </div>
+  <div class="fdr">
+   <svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>
+   <h2>Meet the Founder</h2>
+   <p>Sohaib Kassem, Founder and Head Master, founded the Institute on one belief: education should develop the whole mind.</p>
+   <a class="btn" href="../founder/">About the Founder</a>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <h2>References</h2>
+  <div class="refs" id="refs"></div>
+  <div class="cite">
+   <p>How to cite this page (APA 7th edition):</p>
+   <p><span class="refs"><span>Kassem Institute. (2026). <i>The Kassem Institute curriculum</i>.</span></span></p>
+   <p>© 2026 Kassem Institute. All rights reserved.</p>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+ const lv=[
+  ['Intro 1','2','A daily Montessori work period, a love of books, swimming, and first Working Genius projects.'],
+  ['Intro 2','3','Pre-literacy, number sense, emotional regulation, and social problem-solving.'],
+  ['Pre-K','4','Phonics, counting past 20, and fine motor control for writing.'],
+  ['Kindergarten','5','School begins, with each Alberta topic pre-taught ahead.'],
+  ['Grades 1 to 3','6 to 8','Fluent reading and arithmetic, a learning pod, and weekly quizzes from Grade 3.'],
+  ['Grades 4 to 6','9 to 11','Daily audiobooks, the five-paragraph essay, a first mini thesis, and pre-algebra.'],
+  ['Grades 7 to 9','12 to 14','Algebra, the sciences, debate, whole foundational books, and the Edge essay program.'],
+  ['Grades 10 to 12','15 to 17','Calculus, an original study, the Kassem Thesis, an enterprise project, and Advanced Placement and university courses.']
+ ];
+ document.getElementById('lv').innerHTML=lv.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+ const codes=['I1','I2','PK','K','1','2','3','4','5','6','7','8','9','10','11','12'];
+ document.getElementById('stairs').innerHTML=codes.map((c,i)=>`<div class="st" style="--h:${(12+i*82/15).toFixed(1)}%;animation-delay:${i*60}ms"></div>`).join('');
+ document.getElementById('codes').innerHTML=codes.map(c=>`<span>${c}</span>`).join('');
+ const stages=[['Early years',3,'ages 2 to 4'],['Age 5',1,''],['Primary',3,'ages 6 to 8'],['Elementary',3,'ages 9 to 11'],['Junior high',3,'ages 12 to 14'],['Senior high',3,'ages 15 to 17']];
+ document.getElementById('stages').innerHTML=stages.map(s=>`<div style="grid-column:span ${s[1]}"><b>${s[0]}</b><small>${s[2]}</small></div>`).join('');
+
+ const doms=[
+  ['Mind',[[1,'Language, Literature and Rhetoric','From read-alouds and phonics to rhetoric, debate, and the thesis'],[2,'Mathematics and Logic','From counting to calculus and formal logic'],[3,'Science and Nature','From wonder outdoors to experiment and research'],[4,'Humanities and Philosophy','History, geography, and the great ideas']]],
+  ['Self',[[5,'Learning to Learn','Focus, memory, and running one’s own practice'],[6,'Character and Self-Mastery','Habits, self-control, and kept commitments'],[7,'Emotional Intelligence and Relationships','Understanding emotions and building honest bonds']]],
+  ['Spirit',[[8,'Spiritual Development','Presence, gratitude, and honesty, following The Yashruti Path']]],
+  ['Body',[[9,'Body, Health and Movement','Swimming, sport, strength, sleep, and nutrition']]],
+  ['Creation and the World',[[10,'Arts and Music','Music from the earliest years, an instrument, and visual art'],[11,'Making, Technology and Engineering','Tools, building, and code'],[12,'Leadership, Service and Enterprise','Leading teams, serving others, and managing money']]]
+ ];
+ document.getElementById('doms').innerHTML=doms.map(d=>`<div class="dom"><h3>${d[0]}</h3><ol>${d[1].map(s=>`<li><b><i>${s[0]}</i>${s[1]}</b>${s[2]}</li>`).join('')}</ol></div>`).join('');
+
+ const eng=[
+  ['One-to-one tutoring.','Tutored learners outperformed about 98% of a conventional class (B. S. Bloom, 1984).'],
+  ['Conversation.','Back-and-forth talk at age 2 predicts language a decade later (Gilkerson et al., 2018).'],
+  ['Deliberate practice.','Focused practice with feedback builds expertise (Ericsson et al., 1993), as guided play before age 6 (Weisberg et al., 2016).'],
+  ['Broad before narrow.','Champions sample widely before they specialize (B. S. Bloom, 1985; Güllich et al., 2022).'],
+  ['Spot and feed sparks.','Early ability matched with deeper learning predicts exceptional achievement (Lubinski & Benbow, 2006).'],
+  ['Mindset and self-control.','Praise for effort builds a growth mindset (Gunderson et al., 2013); games of rising challenge build self-control (Diamond & Lee, 2011).'],
+  ['Number and spatial talk.','Early number talk and puzzle play predict later mathematical skill (Levine et al., 2010, 2012).']
+ ];
+ document.getElementById('eng').innerHTML=eng.map(e=>`<li><span><b>${e[0]}</b> ${e[1]}</span></li>`).join('');
+
+ const wb=['Words and Worlds','Number and Reason','Wonder and Evidence','People and Ideas','How I Learn','Master of Myself','Heart and Others','What Rests Beneath','Strong Body','Make and Play','Build It','Lead and Serve'];
+ document.getElementById('wb').innerHTML=wb.map((t,i)=>`<li><span>${String(i+1).padStart(2,'0')}</span><i>${t}</i></li>`).join('');
+
+ const refs=[
+  'Alberta Education. (n.d.). <i>K to 12 curriculum and programs of study</i>. Government of Alberta. Retrieved December 8, 2026, from https://www.alberta.ca/k-12-curriculum-programs-of-study',
+  'American Psychological Association. (2020). <i>Publication manual of the American Psychological Association</i> (7th ed.). https://doi.org/10.1037/0000165-000',
+  'Bloom, B. S. (1984). The 2 sigma problem: The search for methods of group instruction as effective as one-to-one tutoring. <i>Educational Researcher, 13</i>(6), 4–16. https://doi.org/10.3102/0013189X013006004',
+  'Bloom, B. S. (Ed.). (1985). <i>Developing talent in young people</i>. Ballantine Books.',
+  'Diamond, A., & Lee, K. (2011). Interventions shown to aid executive function development in children 4 to 12 years old. <i>Science, 333</i>(6045), 959–964. https://doi.org/10.1126/science.1204529',
+  'Edge Foundation. (n.d.). <i>Library</i>. Edge. Retrieved December 8, 2026, from https://www.edge.org/library',
+  'Edge Foundation. (1998–2018). <i>Edge annual questions</i> [Collection]. Edge. Retrieved December 8, 2026, from https://www.edge.org/annual-questions',
+  'Ericsson, K. A., Krampe, R. T., & Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. <i>Psychological Review, 100</i>(3), 363–406. https://doi.org/10.1037/0033-295X.100.3.363',
+  'Gilkerson, J., Richards, J. A., Warren, S. F., Oller, D. K., Russo, R., & Vohr, B. (2018). Language experience in the second year of life and language outcomes in late childhood. <i>Pediatrics, 142</i>(4), Article e20174276. https://doi.org/10.1542/peds.2017-4276',
+  'Graham, S., & Perin, D. (2007). A meta-analysis of writing instruction for adolescent students. <i>Journal of Educational Psychology, 99</i>(3), 445–476. https://doi.org/10.1037/0022-0663.99.3.445',
+  'Güllich, A., Macnamara, B. N., & Hambrick, D. Z. (2022). What makes a champion? Early multidisciplinary practice, not early specialization, predicts world-class performance. <i>Perspectives on Psychological Science, 17</i>(1), 6–29. https://doi.org/10.1177/1745691620974772',
+  'Gunderson, E. A., Gripshover, S. J., Romero, C., Dweck, C. S., Goldin-Meadow, S., & Levine, S. C. (2013). Parent praise to 1- to 3-year-olds predicts children’s motivational frameworks 5 years later. <i>Child Development, 84</i>(5), 1526–1541. https://doi.org/10.1111/cdev.12064',
+  'Hochman, J. C., & Wexler, N. (2017). <i>The writing revolution: A guide to advancing thinking through writing in all subjects and grades</i>. Jossey-Bass.',
+  'Lencioni, P. (2022). <i>The 6 types of working genius: A better way to understand your gifts, your frustrations, and your team</i>. Matt Holt Books.',
+  'Levine, S. C., Ratliff, K. R., Huttenlocher, J., & Cannon, J. (2012). Early puzzle play: A predictor of preschoolers’ spatial transformation skill. <i>Developmental Psychology, 48</i>(2), 530–542. https://doi.org/10.1037/a0025913',
+  'Levine, S. C., Suriyakham, L. W., Rowe, M. L., Huttenlocher, J., & Gunderson, E. A. (2010). What counts in the development of young children’s number knowledge? <i>Developmental Psychology, 46</i>(5), 1309–1319. https://doi.org/10.1037/a0019671',
+  'Lubinski, D., & Benbow, C. P. (2006). Study of Mathematically Precocious Youth after 35 years: Uncovering antecedents for the development of math-science expertise. <i>Perspectives on Psychological Science, 1</i>(4), 316–345. https://doi.org/10.1111/j.1745-6916.2006.00019.x',
+  'Makovichuk, L., Hewes, J., Lirette, P., & Thomas, N. (2014). <i>Flight: Alberta’s early learning and care framework</i>. https://flightframework.ca',
+  'Master Key Society. (n.d.). <i>Master Key Society</i> [YouTube channel]. YouTube. Retrieved December 8, 2026, from https://www.youtube.com/@MasterKeySociety',
+  'Rosenshine, B. (2012). Principles of instruction: Research-based strategies that all teachers should know. <i>American Educator, 36</i>(1), 12–19, 39.',
+  'Weisberg, D. S., Hirsh-Pasek, K., Golinkoff, R. M., Kittredge, A. K., & Klahr, D. (2016). Guided play: Principles and practices. <i>Current Directions in Psychological Science, 25</i>(3), 177–182. https://doi.org/10.1177/0963721416645512',
+  'The Yashruti Path. (n.d.). <i>The Yashruti Path: A path of awareness, presence, truth, and return</i>. Retrieved December 8, 2026, from https://www.yashrutipath.com'
+ ];
+ document.getElementById('refs').innerHTML=refs.map(r=>`<p>${r}</p>`).join('');
+
+ const em=document.getElementById('em'),btn=document.getElementById('copy');
+ btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(em.textContent.trim());btn.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(em);const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected, press Ctrl+C'}setTimeout(()=>btn.textContent='Copy email',2400)});
+}
+</script>
+</body>
+</html>
