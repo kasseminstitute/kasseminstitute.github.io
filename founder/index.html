@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the Founder</title>
+<meta name="claude:search" content="An About the Founder page for Kassem Institute, an Alberta academy, profiling its founder and Head Master. A dignified academic-honours design: a royal blue opening with an arched gold-framed portrait and a crest, engraved-style serif lettering and gold hairlines, a fine true-scale timeline, the story in chapters with a list of scholarships and honours, a framed At a Glance panel like a diploma, and a short back-cover biography with a copy button. Reads like a university faculty profile or academy prospectus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal, dignified, honorary: an academy's founder profile, quiet and exact
+   IDEA an engraved honours plate and diploma: crest, small-cap lettering, gold hairlines, framed panels
+   PICTURE a crest over the name, then a fine true-scale timeline engraved in light lines on royal blue
+   COLOUR royal blue field, white paper, restrained gold for rules and marks only
+   TYPE Cormorant Garamond and Cormorant SC display + EB Garamond text
+   LAYOUT centred crest and name, timeline full width beneath; chapters left with framed At a Glance right; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#1a1c22,#ebe8e1);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#e4e1d8,#2a2e35);--panel:light-dark(#f6f7fa,#141922);--blue:#1b3f78;--deep:#102a52;--gold:#b8902f;--gl:#d8b968;--head:light-dark(#1b3f78,#a9c4ec);--goldt:light-dark(#8c6a1c,#d8b968)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+*{font-variant-numeric:lining-nums !important}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+.band{padding-block:clamp(34px,5vw,76px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:radial-gradient(90% 70% at 50% 0%,#24508f 0%,var(--blue) 45%,var(--deep) 100%);color:#fff;text-align:center;border-bottom:1px solid var(--gold)}
+.crest{width:clamp(84px,10vw,112px);height:auto;margin:0 auto 14px;display:block}
+.top{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;text-align:left}
+.por{margin:0;padding:10px;border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.4);outline-offset:6px;border-radius:160px 160px 4px 4px;background:rgba(5,18,40,.35)}
+.por img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:150px 150px 2px 2px}
+.orgl{display:flex;align-items:center;gap:14px}
+.intro .crest{width:58px;margin:0}
+.intro .orn{justify-content:flex-start}
+.intro .orn:before{display:none}
+.intro .lede{margin-left:0}
+.intro .roles{justify-content:flex-start}
+.intro .roles div:first-child{padding-left:0}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr);text-align:center}.por{width:min(260px,70vw);margin:0 auto}.orgl,.intro .orn,.intro .roles{justify-content:center}.intro .orn:before{display:block}.intro .lede{margin-left:auto}.intro .roles div:first-child{padding-left:14px}}
+.org{font:700 clamp(15px,1.6vw,18px)/1 "Cormorant SC",serif;letter-spacing:.04em;color:var(--gl)}
+.hero h1{font:600 clamp(44px,6.6vw,86px)/1 "Cormorant SC",serif;letter-spacing:.01em;margin:14px 0 6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gl);margin:8px auto}
+.orn:before,.orn:after{content:"";height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,var(--gl))}
+.orn:after{background:linear-gradient(90deg,var(--gl),transparent)}
+.orn svg{width:14px;height:14px}
+.role{font:italic 500 clamp(21px,2.6vw,28px)/1.2 "Cormorant Garamond",serif;color:#f1eee6}
+.lede{max-width:60ch;margin:18px auto 0;font-size:clamp(18px,1.7vw,20px);color:#e3e9f3}
+.roles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;margin-top:22px}
+.roles div{padding:4px 26px;border-left:1px solid rgba(216,185,104,.5);text-align:center}
+.roles div:first-child{border-left:0}
+.roles b{display:block;font:700 22px/1.1 "Cormorant SC",serif;color:#fff}
+.roles small{font:italic 16px/1.3 "EB Garamond",serif;color:#c9d6ea}
+.tl{margin-top:clamp(32px,4vw,52px);text-align:left;border:1px solid rgba(216,185,104,.55);outline:1px solid rgba(216,185,104,.25);outline-offset:5px;padding:20px clamp(14px,2.4vw,28px) 16px;background:rgba(5,18,40,.25)}
+.tlh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:10px}
+.tlh h2{font:700 clamp(22px,2.4vw,28px) "Cormorant SC",serif;color:var(--gl)}
+.tlh span{font:italic 15px "EB Garamond",serif;color:#c9d6ea}
+.row{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr);gap:2px 20px;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.08)}
+.row:first-child{border-top:0}
+.lab{font:600 17px/1.15 "Cormorant Garamond",serif}
+.lab small{display:block;font:italic 14px/1.3 "EB Garamond",serif;color:#bccbe2;margin-top:1px}
+.trk{position:relative;height:20px}
+.trk:before{content:"";position:absolute;left:0;right:0;top:9.5px;height:1px;background:rgba(255,255,255,.14)}
+.seg{position:absolute;top:5px;bottom:5px;border-radius:1px;background:var(--c)}
+.seg.fade{background:linear-gradient(90deg,transparent,var(--c) 75%)}
+.dot{position:absolute;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;background:var(--gl);transform:rotate(45deg);box-shadow:0 0 0 2px var(--deep)}
+.nowl{position:absolute;top:-6px;bottom:-4px;width:1px;background:var(--gl);pointer-events:none}
+.axis{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr);gap:20px;margin-top:6px}
+.ticks{position:relative;height:20px;font:600 15px "Cormorant Garamond",serif;color:#bccbe2}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font:15px "EB Garamond",serif;color:#c9d6ea}
+.key i{display:inline-block;width:18px;height:6px;background:var(--c);margin-right:7px;vertical-align:3px}
+.key .s{width:9px;height:9px;background:var(--gl);transform:rotate(45deg);vertical-align:1px}
+.nav{display:flex;justify-content:center;gap:4px 22px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px)}
+.nav a{flex:none;font:700 17px "Cormorant SC",serif;color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--goldt);border-bottom-color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+@media(max-width:1100px){.nav{justify-content:flex-start}}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:start}
+.quote{margin:0 0 10px;font:italic 500 clamp(24px,2.8vw,32px)/1.3 "Cormorant Garamond",serif;max-width:30em;padding-left:22px;border-left:2px solid var(--gold)}
+.ch{display:grid;grid-template-columns:minmax(0,6.5rem) minmax(0,1fr);gap:0 clamp(16px,3vw,32px);padding:clamp(26px,3.5vw,40px) 0;border-top:1px solid var(--rule)}
+.yr{font:italic 600 clamp(34px,4vw,46px)/1 "Cormorant Garamond",serif;color:var(--goldt);padding-top:6px;border-top:1px solid var(--gold);align-self:start}
+.ch h2{font-size:clamp(30px,3.4vw,40px);color:var(--head);margin-bottom:14px}
+.ch p{max-width:64ch}
+.hon{list-style:none;margin:4px 0 22px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));border-block:1px solid var(--gold)}
+.hon li{display:flex;gap:12px;align-items:flex-start;padding:12px 6px;border-top:1px solid var(--rule);font:600 19px/1.25 "Cormorant Garamond",serif}
+.hon svg{width:10px;height:10px;flex:none;margin-top:6px;color:var(--gold)}
+.yr.w{font-size:clamp(24px,2.6vw,30px)}
+.msg{margin:0 0 34px;padding:clamp(22px,3vw,34px);background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-7px;text-align:center}
+.msg h2{font:700 20px "Cormorant SC",serif;color:var(--goldt);margin-bottom:12px}
+.msg blockquote{margin:0 auto;max-width:34em;font:italic 500 clamp(23px,2.6vw,30px)/1.35 "Cormorant Garamond",serif;color:var(--ink)}
+.msg figcaption{margin-top:16px;font-style:italic;color:var(--soft)}
+.msg figcaption b{display:block;font:700 22px "Cormorant SC",serif;font-style:normal;color:var(--head)}
+.yr.w{font-size:clamp(22px,2.3vw,28px)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));margin:8px 0 24px;border-block:1px solid var(--gold)}
+.fig{padding:18px 18px 16px;text-align:center;border-left:1px solid var(--rule)}
+.fig:first-child{border-left:0}
+.fig small{display:block;font:700 15px "Cormorant SC",serif;color:var(--goldt)}
+.fig b{display:block;font:600 clamp(26px,2.5vw,34px)/1.05 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap;margin:4px 0}
+.fig span{display:block;font-size:15px;line-height:1.4;color:var(--soft)}
+aside{background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 45%,transparent);outline-offset:-7px;padding:30px 28px 18px}
+@media(min-width:901px){aside{position:sticky;top:96px}}
+aside h2{font:700 30px "Cormorant SC",serif;color:var(--head);text-align:center}
+aside .orn{color:var(--gold);margin:6px auto 4px}
+aside .orn:before{background:linear-gradient(90deg,transparent,var(--gold))}
+aside .orn:after{background:linear-gradient(90deg,var(--gold),transparent)}
+aside h3{font:700 18px "Cormorant SC",serif;color:var(--goldt);margin:18px 0 4px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{padding:9px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4}
+aside li b{display:block;font:600 18px/1.25 "Cormorant Garamond",serif}
+aside li span{color:var(--soft);font-style:italic}
+.short{background:var(--panel);border-top:1px solid var(--rule)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,64px);align-items:center}
+.short h2{font-size:clamp(34px,3.8vw,46px);color:var(--head)}
+.short .note{color:var(--soft);margin-top:12px;max-width:34ch}
+.cover{background:linear-gradient(160deg,var(--blue),var(--deep));color:#fff;padding:clamp(24px,3.5vw,40px);border:1px solid var(--gold);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;text-align:center}
+.cover svg{width:44px;height:auto;margin-bottom:6px}
+.cover h3{font:700 18px "Cormorant SC",serif;color:var(--gl);margin-bottom:12px}
+.cover p{margin:0 auto;font-size:17px;color:#eef2f8;max-width:56ch;text-align:left}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;font:italic 15px "EB Garamond",serif;color:#c9d6ea}
+button{font:700 17px "Cormorant SC",serif;background:transparent;color:var(--gl);border:1px solid var(--gl);padding:0 22px;min-height:44px;cursor:pointer}
+button:hover{background:var(--gl);color:var(--deep)}
+.cta{background:radial-gradient(90% 120% at 50% 0%,#24508f,var(--deep));color:#fff;text-align:center;border-top:1px solid var(--gold)}
+.cta svg{width:54px;height:auto;margin-bottom:8px}
+.cta h2{font-size:clamp(30px,3.6vw,44px)}
+.cta p{max-width:52ch;margin:12px auto 22px;color:#e3e9f3}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 30px;background:var(--gl);color:var(--deep);font:700 19px "Cormorant SC",serif;text-decoration:none;border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.5);outline-offset:4px}
+.btn:hover{background:#fff}
+footer{font-size:16px;color:var(--soft);text-align:center}
+footer p{margin:0 0 6px}
+.ref{display:inline-block;padding-left:2em;text-indent:-2em;color:var(--ink);text-align:left}
+@media(max-width:900px){.body{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.row,.axis{grid-template-columns:minmax(0,1fr);gap:2px}.axis>div:first-child{display:none}.sgrid{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr)}.yr{margin-bottom:12px;border-top:0}.roles div{padding:6px 0;border-left:0;flex:1 1 100%}.intro .roles div:first-child{padding-left:0}}
+@media(prefers-reduced-motion:no-preference){.seg{animation:grow 1.1s ease-out both}@keyframes grow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 132'%3E%3Cpath d='M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z' fill='%23102a52' stroke='%23d8b968' stroke-width='4'/%3E%3Ctext x='60' y='86' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='54' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
+<style id="site-bar-css">
+.sitebar{background:#102a52;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
+.sitebar .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;max-width:1180px;margin:0 auto;min-height:52px}
+.sitebar .home{font:700 18px "Cormorant SC",Georgia,serif;letter-spacing:.06em;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+.sitebar .home svg{width:22px;height:24px}
+.sitebar ul{display:flex;gap:2px 20px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.sitebar ul a{font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.04em;color:#e9e4d4;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#d8b968;border-bottom-color:#d8b968}
+@media print{.sitebar{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="crest" viewBox="0 0 120 132">
+   <path d="M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z" fill="#102a52" stroke="#d8b968" stroke-width="1.6"/>
+   <path d="M60 17 97 27v33c0 27-16 45-37 54-21-9-37-27-37-54V27z" fill="none" stroke="#d8b968" stroke-width="1"/>
+   <text x="60" y="84" text-anchor="middle" font-family="Cormorant SC,Georgia,serif" font-weight="700" font-size="46" fill="#ffffff">K</text>
+   <path d="M44 94h32" stroke="#d8b968" stroke-width="1.2"/>
+   <path fill="#d8b968" d="m60 30 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/>
+   <g fill="#d8b968"><ellipse cx="10" cy="74" rx="2.6" ry="6" transform="rotate(-12 10 74)"/><ellipse cx="13" cy="88" rx="2.6" ry="6" transform="rotate(-28 13 88)"/><ellipse cx="20" cy="101" rx="2.6" ry="6" transform="rotate(-45 20 101)"/><ellipse cx="30" cy="112" rx="2.6" ry="6" transform="rotate(-60 30 112)"/><ellipse cx="110" cy="74" rx="2.6" ry="6" transform="rotate(12 110 74)"/><ellipse cx="107" cy="88" rx="2.6" ry="6" transform="rotate(28 107 88)"/><ellipse cx="100" cy="101" rx="2.6" ry="6" transform="rotate(45 100 101)"/><ellipse cx="90" cy="112" rx="2.6" ry="6" transform="rotate(60 90 112)"/></g>
+  </symbol>
+  <symbol id="dia" viewBox="0 0 14 14"><path d="M7 0 14 7 7 14 0 7z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+<header class="sitebar" aria-label="Kassem Institute"><div class="in"><a class="home" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>Kassem Institute</a><nav aria-label="Site"><ul><li><a href="../">The Curriculum</a></li><li><a href="../founder/" aria-current="page">The Founder</a></li><li><a href="../workbooks/">The Workbooks</a></li><li><a href="../library/">The Library</a></li></ul></nav></div></header>
+
+
+<header class="hero band">
+ <div class="wrap">
+  <div class="top">
+  <figure class="por"><img src="founder-portrait.jpg" alt="Portrait of Sohaib Kassem" width="995" height="1581"></figure>
+  <div class="intro">
+  <div class="orgl"><svg class="crest" viewBox="0 0 120 132" role="img" aria-label="Kassem Institute crest"><use href="#crest"/></svg><div class="org">Kassem Institute · Founded 2026</div></div>
+  <h1>Sohaib Kassem</h1>
+  <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
+  <div class="role">Founder and Head Master</div>
+  <p class="lede">Sohaib Kassem founded Kassem Institute on one belief: education should develop the whole mind. Born in Calgary, Alberta, in 1998, he has spent nearly a decade working with children as an early childhood educator, program director, early intervention specialist, and youth soccer coach.</p>
+  <div class="roles" aria-label="Three roles">
+   <div><b>Student</b><small>for life</small></div>
+   <div><b>Leader</b><small>in his community</small></div>
+   <div><b>Servant</b><small>to his family and the people around him</small></div>
+  </div>
+  </div>
+  </div>
+
+  <div class="tl" role="img" aria-label="Timeline from 2014 to 2026 of Sohaib Kassem's education, work with children, coaching, volunteering and family milestones">
+   <div class="tlh"><h2>The years so far</h2><span>Drawn to scale. A faded bar marks a period whose start year is not recorded.</span></div>
+   <div id="rows"></div>
+   <div class="axis"><div></div><div class="ticks" id="ticks"></div></div>
+   <div class="key" id="key"></div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#education">Education</a><a href="#honours">Honours</a><a href="#recognition">Recognition</a><a href="#career">Early childhood</a><a href="#field">On the field</a><a href="#support">Supporting every child</a><a href="#why">The Institute</a><a href="#beyond">Beyond the classroom</a><a href="#glance">At a glance</a><a href="#short">Short biography</a>
+</nav>
+
+<div class="band"><div class="wrap body">
+ <main>
+  <figure class="msg">
+   <h2>A message from the founder</h2>
+   <blockquote id="msgtext">“I am grateful for all that I have been given. That gratitude is my mission: to help the children in my communities develop the whole mind and become the best versions of themselves. Kassem Institute is how I give back.”</blockquote>
+   <figcaption><b>Sohaib Kassem</b>Founder and Head Master</figcaption>
+  </figure>
+
+
+  <section class="ch" id="education">
+   <div class="yr" aria-hidden="true">2016</div>
+   <div>
+    <h2>A Calgary education</h2>
+    <p>Sohaib attended Cecil Swanson Elementary and graduated with honours from Western Canada High School in 2016. From 2016 to 2021 he completed a dual degree at the University of Calgary: a Bachelor of Commerce in Finance from the Haskayne School of Business and a Bachelor of Arts in Psychology.</p>
+    <p>In 2024, while working full time, he earned a Master of Arts in Psychology from the University of Saskatchewan, with a focus on cognitive developmental psychology.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="honours">
+   <div class="yr w" aria-hidden="true">Awards</div>
+   <div>
+    <h2>Scholarships and academic recognition</h2>
+    <p>Sohaib’s scholarships and awards recognize academic excellence, leadership, community service, and citizenship:</p>
+    <ul class="hon"><li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg>Alexander Rutherford Scholarship</li><li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg>Jason Lang Scholarship</li><li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg>Jock Abra Scholarship in Psychology and the Arts</li><li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg>Louise McKinney Post-Secondary Scholarship</li><li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg>Alberta Citizenship Award (Premier’s Citizenship Award)</li><li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg>Laurence Decore Awards for Student Leadership</li></ul>
+   </div>
+  </section>
+
+  <section class="ch" id="recognition">
+   <div class="yr w" aria-hidden="true">Honours</div>
+   <div>
+    <h2>Recognition</h2>
+    <p>Sohaib has been recognized for academic excellence, leadership in early childhood education, and the expansion of access to developmental services. His work reflects a synthesis of scholarship, mentorship, cultural values, and service-oriented leadership across both educational and athletic development domains.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="career">
+   <div class="yr" aria-hidden="true">2017</div>
+   <div>
+    <h2>A career in early childhood education</h2>
+    <p>His work with children began with a two-year practicum at Andrew Sibbald Elementary, from 2017 to 2019. In 2019 he joined 1st Class Childcare as Lead Educator at Divine Mercy Elementary School and served through the COVID-19 lockdowns.</p>
+    <p>In 2022 he was promoted to Director of the Divine Mercy before- and after-school program, a licensed and accredited program he still leads. He is its longest-serving active staff member and the only one who has served there since its inaugural year.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="field">
+   <div class="yr" aria-hidden="true">2022</div>
+   <div>
+    <h2>On the field</h2>
+    <p>In January 2022 Sohaib began coaching at SoccerHeroes, a Calgary academy founded by Nick and Charles and focused on physical literacy and children’s physical and social development. Each 12-week season he leads six to eight weekend classes of 12 to 15 children.</p>
+    <p>When Charles retired in the summer of 2024, Sohaib became co-owner and Head Coach.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="support">
+   <div class="yr" aria-hidden="true">2023</div>
+   <div>
+    <h2>Supporting every child</h2>
+    <p>In September 2023, Anita Barron, founder of 1st Class Childcare, launched 1st Class Collaborative Intervention Support Services (CISS) for children with developmental delays and special needs. She hired Sohaib as an Early Intervention Specialist, and he now serves as CISS Treasurer.</p>
+    <div class="figs">
+     <div class="fig"><small>First year</small><b>$450,000</b><span>about $450,000 in government funding for children with special needs</span></div>
+     <div class="fig"><small>By September 2026</small><b>$2.7 million</b><span>more than $2.7 million raised</span></div>
+     <div class="fig"><small>By September 2026</small><b>162</b><span>children supported</span></div>
+    </div>
+    <p>In 2026 he founded IntervenTech, a secure online portal that connects CISS families with their child’s therapy team.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="why">
+   <div class="yr" aria-hidden="true">Today</div>
+   <div>
+    <h2>Why Kassem Institute</h2>
+    <p>Kassem Institute unites these years of work. It serves learners aged 2 to 17, from an introductory program and Pre-K through Grade 12. The Institute follows the Alberta curriculum and extends well beyond it, with the goal of building the most comprehensive curriculum for total development.</p>
+    <p>Sohaib leads as Founder and Head Master, and his wife, Rene, teaches alongside him.</p>
+   </div>
+  </section>
+
+  <section class="ch" id="beyond">
+   <div class="yr" aria-hidden="true">Life</div>
+   <div>
+    <h2>Beyond the classroom</h2>
+    <p>Since 2016 Sohaib has volunteered with the Yashruti Path community, helping run Eid and New Year’s celebrations, sports tournaments, meals for people experiencing homelessness, youth retreats, and family events.</p>
+    <p>His interests include reading, writing, psychology, philosophy, history, mathematics, spirituality, self-improvement, and sports. Sohaib and Rene married in July 2024 and welcomed their daughter in January 2026. He has travelled to nine countries, from Brazil to the UAE, and dreams of seeing the rest of the world with his two girls.</p>
+   </div>
+  </section>
+ </main>
+
+ <aside id="glance" aria-label="At a glance">
+  <h2>At a Glance</h2>
+  <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
+  <h3>Education</h3>
+  <ul>
+   <li><b>Master of Arts, Psychology</b><span>Cognitive developmental psychology, University of Saskatchewan, 2024</span></li>
+   <li><b>Bachelor of Commerce (Finance) and Bachelor of Arts (Psychology)</b><span>University of Calgary, 2016 to 2021</span></li>
+   <li><b>High school diploma with honours</b><span>Western Canada High School, 2016</span></li>
+  </ul>
+  <h3>Honours</h3>
+  <ul>
+   <li><b>Alexander Rutherford Scholarship</b></li>
+   <li><b>Jason Lang Scholarship</b></li>
+   <li><b>Jock Abra Scholarship in Psychology and the Arts</b></li>
+   <li><b>Louise McKinney Post-Secondary Scholarship</b></li>
+   <li><b>Alberta Citizenship Award (Premier’s Citizenship Award)</b></li>
+   <li><b>Laurence Decore Awards for Student Leadership</b></li>
+  </ul>
+  <h3>Roles</h3>
+  <ul>
+   <li><b>Founder and Head Master</b><span>Kassem Institute, founded 2026</span></li>
+   <li><b>Director, Divine Mercy before- and after-school program</b><span>1st Class Childcare, since 2022</span></li>
+   <li><b>Treasurer</b><span>1st Class CISS</span></li>
+   <li><b>Founder</b><span>IntervenTech, 2026</span></li>
+   <li><b>Co-owner and Head Coach</b><span>SoccerHeroes, coaching since 2022</span></li>
+   <li><b>Social committee volunteer</b><span>Yashruti Path, since 2016</span></li>
+  </ul>
+  <h3>Earlier</h3>
+  <ul>
+   <li><b>Lead Educator, Divine Mercy</b><span>1st Class Childcare, 2019 to 2022</span></li>
+   <li><b>Early childhood educator (practicum)</b><span>Andrew Sibbald Elementary, 2017 to 2019</span></li>
+  </ul>
+ </aside>
+</div></div>
+
+<section class="short band" id="short">
+ <div class="wrap sgrid">
+  <div>
+   <h2>Short biography</h2>
+   <p class="note">About 100 words, set as it appears on a workbook back cover. It may also be used in programs and introductions.</p>
+  </div>
+  <div class="cover">
+   <svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>
+   <h3>About the Founder</h3>
+   <p id="bio">Sohaib Kassem is the founder and Head Master of Kassem Institute. Born in Calgary in 1998, he holds a Bachelor of Commerce in Finance and a Bachelor of Arts in Psychology from the University of Calgary and a Master of Arts in Psychology from the University of Saskatchewan. For nearly a decade he has worked with children as an early childhood educator, program director, early intervention specialist, and youth soccer coach. He directs the Divine Mercy before- and after-school program, serves as Treasurer of 1st Class CISS, and co-owns SoccerHeroes, where he is Head Coach. He built Kassem Institute to develop the whole mind.</p>
+   <div class="bar"><span id="wc"></span><button type="button" id="copy">Copy short biography</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="cta band">
+ <div class="wrap">
+  <svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>
+  <h2>See how the vision becomes a program</h2>
+  <p>The Kassem Institute curriculum sets out the strands, levels, and standards that carry each learner from foundations to mastery.</p>
+  <a class="btn" href="../">Explore the curriculum</a>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>How to cite this page (APA 7th edition):</p>
+  <p class="ref">Kassem Institute. (2026). <i>About the founder: Sohaib Kassem</i>.</p>
+  <p>© 2026 Kassem Institute. All rights reserved.</p>
+ </div>
+</footer>
+
+<script>
+{
+ const A=2014,B=2027,NOW=2026.94;
+ const C={learn:'#9cc6ef',kids:'#ffffff',field:'#a9dcc0',comm:'#d8b968',fam:'#d8b968',inst:'#f3e2b0'};
+ const names={inst:'Institute',learn:'Learning',kids:'Work with children',field:'Coaching',comm:'Community'};
+ const rows=[
+  {l:'Kassem Institute',y:'Founder and Head Master, 2026',k:'inst',s:2026.0,e:NOW},
+  {l:'Western Canada High School',y:'Honours, 2016',k:'learn',s:2013,e:2016.5,f:1},
+  {l:'University of Calgary',y:'BComm and BA, 2016 to 2021',k:'learn',s:2016.7,e:2021.4},
+  {l:'University of Saskatchewan',y:'MA Psychology, Jan 2022 to 2024',k:'learn',s:2022.0,e:2024.6},
+  {l:'Andrew Sibbald Elementary',y:'ECE practicum, 2017 to 2019',k:'kids',s:2017.0,e:2019.0},
+  {l:'Lead Educator, Divine Mercy',y:'1st Class Childcare, 2019 to 2022',k:'kids',s:2019.0,e:2022.0},
+  {l:'Director, Divine Mercy program',y:'2022 to now',k:'kids',s:2022.0,e:NOW},
+  {l:'1st Class CISS',y:'Specialist, now Treasurer, Sept 2023 to now',k:'kids',s:2023.67,e:NOW},
+  {l:'IntervenTech',y:'Founder, 2026',k:'kids',s:2026.0,e:NOW},
+  {l:'SoccerHeroes',y:'Coach Jan 2022; co-owner and Head Coach 2024',k:'field',s:2022.0,e:NOW,d:[2024.55]},
+  {l:'Yashruti Path volunteer',y:'2016 to now',k:'comm',s:2016.0,e:NOW},
+  {l:'Family',y:'Married July 2024; daughter Jan 2026',k:'fam',d:[2024.5,2026.05]}
+ ];
+ const p=x=>((Math.max(A,Math.min(B,x))-A)/(B-A)*100).toFixed(2)+'%';
+ const w=(s,e)=>((Math.min(B,e)-Math.max(A,s))/(B-A)*100).toFixed(2)+'%';
+ document.getElementById('rows').innerHTML=rows.map((r,i)=>`<div class="row"><div class="lab">${r.l}<small>${r.y}</small></div><div class="trk" style="--c:${C[r.k]}">${r.s?`<div class="seg${r.f?' fade':''}" style="left:${p(r.s)};width:${w(r.s,r.e)};animation-delay:${i*70}ms"></div>`:''}${(r.d||[]).map(x=>`<span class="dot" style="left:${p(x)}"></span>`).join('')}<span class="nowl" style="left:${p(NOW)}"></span></div></div>`).join('');
+ const t=document.getElementById('ticks');
+ const draw=()=>{const step=t.clientWidth<380?4:2;let h='';for(let y=A;y<B;y+=step)if(NOW-y>(step>2?2.2:1.2))h+=`<span style="left:${p(y)}">${y}</span>`;h+=`<span style="left:${p(NOW)};color:#d8b968;transform:translateX(-100%)">Today</span>`;t.innerHTML=h};
+ const ro=new ResizeObserver(draw);ro.observe(t);
+ document.getElementById('key').innerHTML=Object.keys(names).map(k=>`<span><i style="--c:${C[k]}"></i>${names[k]}</span>`).join('')+'<span><i class="s"></i>Milestone</span>';
+ const bio=document.getElementById('bio');
+ document.getElementById('wc').textContent=bio.textContent.trim().split(/\s+/).length+' words';
+ const btn=document.getElementById('copy');
+ btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(bio.textContent.trim());btn.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(bio);const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected, press Ctrl+C'}setTimeout(()=>btn.textContent='Copy short biography',2400)});
+}
+</script>
+</body>
+</html>

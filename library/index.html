@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mastery Library</title>
+<meta name="claude:search" content="The library page for the Kassem Mastery Workbooks: the complete catalogue of digital workbooks from Kassem Institute Press, with four ways to buy (single volume, strand path, level collection, complete library), a four-step explanation of how PDF editions arrive by email to keep and print for life, and a catalogue browsable by level or by strand. Academic-honours design with a crest, royal blue and gold, and an engraved bookshelf of seventeen bays. Reads like a university press catalogue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal, dignified, honorary: a university press catalogue for a complete series
+   IDEA an engraved honours plate: crest, small-cap lettering, gold hairlines, framed panels
+   PICTURE the whole series as an engraved shelf of seventeen bays, first editions gilded
+   COLOUR royal blue field, white paper, restrained gold for rules and marks only
+   TYPE Cormorant Garamond and Cormorant SC display + EB Garamond text
+   LAYOUT centred crest and shelf; offer plates in a row; catalogue table with level and strand pickers; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#1a1c22,#ebe8e1);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#e4e1d8,#2a2e35);--panel:light-dark(#f6f7fa,#141922);--blue:#1b3f78;--deep:#102a52;--gold:#b8902f;--gl:#d8b968;--head:light-dark(#1b3f78,#a9c4ec);--goldt:light-dark(#8c6a1c,#d8b968)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+*{font-variant-numeric:lining-nums !important}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:var(--head)}
+.band{padding-block:clamp(34px,5vw,76px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:radial-gradient(90% 70% at 50% 0%,#24508f 0%,var(--blue) 45%,var(--deep) 100%);color:#fff;text-align:center;border-bottom:1px solid var(--gold)}
+.crest{width:clamp(84px,10vw,112px);height:auto;margin:0 auto 14px;display:block}
+.org{font:700 clamp(15px,1.6vw,18px)/1 "Cormorant SC",serif;letter-spacing:.04em;color:var(--gl)}
+.hero h1{font:600 clamp(44px,6.6vw,86px)/1 "Cormorant SC",serif;letter-spacing:.01em;margin:14px 0 6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gl);margin:8px auto}
+.orn:before,.orn:after{content:"";height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,var(--gl))}
+.orn:after{background:linear-gradient(90deg,var(--gl),transparent)}
+.orn svg{width:14px;height:14px}
+.role{font:italic 500 clamp(21px,2.6vw,28px)/1.2 "Cormorant Garamond",serif;color:#f1eee6}
+.lede{max-width:60ch;margin:18px auto 0;font-size:clamp(18px,1.7vw,20px);color:#e3e9f3}
+.roles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;margin-top:22px}
+.roles div{padding:4px 30px;border-left:1px solid rgba(216,185,104,.5);text-align:center}
+.roles div:first-child{border-left:0}
+.roles b{display:block;font:600 clamp(34px,4vw,44px)/1 "Cormorant Garamond",serif;color:#fff}
+.roles small{font:italic 16px/1.3 "EB Garamond",serif;color:#c9d6ea}
+.path{margin-top:clamp(32px,4vw,52px);text-align:left;border:1px solid rgba(216,185,104,.55);outline:1px solid rgba(216,185,104,.25);outline-offset:5px;padding:20px clamp(12px,2.4vw,28px) 16px;background:rgba(5,18,40,.25)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:14px}
+.ph h2{font:700 clamp(22px,2.4vw,28px) "Cormorant SC",serif;color:var(--gl)}
+.ph span{font:italic 15px "EB Garamond",serif;color:#c9d6ea}
+.stairs,.codes,.stages{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:clamp(2px,.5vw,6px)}
+.stairs{align-items:end;height:clamp(150px,20vw,210px)}
+.st{position:relative;border:1px solid rgba(216,185,104,.7);border-bottom:0;background:linear-gradient(180deg,rgba(120,160,220,.34),rgba(36,80,143,.12));height:var(--h)}
+.st:before{content:"";position:absolute;left:50%;top:-6px;width:9px;height:9px;margin-left:-4.5px;background:var(--gl);transform:rotate(45deg);box-shadow:0 0 0 2px var(--deep)}
+.codes{border-top:1px solid var(--gl);padding-top:6px;font:600 clamp(12px,1.4vw,16px)/1 "Cormorant Garamond",serif;color:#fff;text-align:center}
+.stages{margin-top:10px}
+.stages div{border-top:1px solid rgba(216,185,104,.5);padding-top:5px;text-align:center;font:italic 14px/1.25 "EB Garamond",serif;color:#c9d6ea}
+.stages b{display:block;font:700 15px/1.15 "Cormorant SC",serif;font-style:normal;color:#fff}
+@media(prefers-reduced-motion:no-preference){.st{animation:rise 1s ease-out both}@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}}
+.nav{display:flex;justify-content:center;gap:4px 22px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px)}
+.nav a{flex:none;font:700 17px "Cormorant SC",serif;color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--goldt);border-bottom-color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+@media(max-width:1100px){.nav{justify-content:flex-start}}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:start}
+.msg{margin:0 0 34px;padding:clamp(22px,3vw,34px);background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-7px}
+.msg h2{font:700 20px "Cormorant SC",serif;color:var(--goldt);margin-bottom:14px;text-align:center}
+.diff{list-style:none;margin:0;padding:0}
+.diff li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;padding:9px 0;border-top:1px solid var(--rule);font-size:17px;line-height:1.5}
+.diff li:first-child{border-top:0}
+.diff svg{width:10px;height:10px;margin-top:8px;color:var(--gold)}
+.diff b{font:600 20px/1.3 "Cormorant Garamond",serif;color:var(--head)}
+.ch{display:grid;grid-template-columns:minmax(0,6.5rem) minmax(0,1fr);gap:0 clamp(16px,3vw,32px);padding:clamp(26px,3.5vw,40px) 0;border-top:1px solid var(--rule)}
+.yr{font:italic 600 clamp(22px,2.3vw,28px)/1 "Cormorant Garamond",serif;color:var(--goldt);padding-top:6px;border-top:1px solid var(--gold);align-self:start}
+.ch h2{font-size:clamp(30px,3.4vw,40px);color:var(--head);margin-bottom:14px}
+.ch p{max-width:64ch}
+.por{list-style:none;margin:6px 0 0;padding:0;border-block:1px solid var(--gold)}
+.por li{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:4px 18px;padding:12px 4px;border-top:1px solid var(--rule)}
+.por li:first-child{border-top:0}
+.por b{font:700 19px/1.3 "Cormorant SC",serif;color:var(--head)}
+.doms{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:8px}
+.dom{border:1px solid var(--rule);border-top:2px solid var(--gold);padding:14px 16px 6px;background:var(--panel)}
+.dom:last-child{grid-column:1/-1}
+.dom h3{margin:0 0 6px;font:700 20px "Cormorant SC",serif;color:var(--goldt)}
+.dom ol{list-style:none;margin:0;padding:0}
+.dom li{padding:8px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4;color:var(--soft)}
+.dom li:first-child{border-top:0}
+.dom li b{display:block;font:600 19px/1.2 "Cormorant Garamond",serif;color:var(--ink)}
+.dom li i{font-style:normal;color:var(--goldt);margin-right:4px}
+.scale{list-style:none;margin:10px 0 20px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:8px}
+.scale li{border:1px solid var(--rule);border-top:2px solid var(--gold);background:var(--panel);padding:12px 12px 10px;font-size:15px;line-height:1.4;color:var(--soft)}
+.scale li:nth-child(1){min-height:150px}.scale li:nth-child(2){min-height:170px}.scale li:nth-child(3){min-height:190px}.scale li:nth-child(4){min-height:210px;border-color:var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-5px}
+.scale b{display:block;font:700 20px/1.1 "Cormorant SC",serif;color:var(--head);margin-bottom:6px}
+.scale small{display:block;font:600 15px "Cormorant Garamond",serif;color:var(--goldt)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));margin:8px 0 24px;border-block:1px solid var(--gold)}
+.fig{padding:18px 16px 16px;text-align:center;border-left:1px solid var(--rule)}
+.fig:first-child{border-left:0}
+.fig small{display:block;font:700 15px "Cormorant SC",serif;color:var(--goldt)}
+.fig b{display:block;font:600 clamp(28px,2.6vw,36px)/1.05 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap;margin:4px 0}
+.fig span{display:block;font-size:15px;line-height:1.4;color:var(--soft)}
+.eng{counter-reset:e;list-style:none;margin:6px 0 0;padding:0}
+.eng li{counter-increment:e;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:0 12px;padding:10px 0;border-top:1px solid var(--rule)}
+.eng li:before{content:counter(e,upper-roman);font:600 22px/1.2 "Cormorant Garamond",serif;color:var(--goldt);text-align:right}
+.eng b{font:600 20px/1.25 "Cormorant Garamond",serif;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4;margin:6px 0 10px;border-block:1px solid var(--gold)}
+th{font:700 16px "Cormorant SC",serif;color:var(--goldt);text-align:left;padding:10px 10px 8px;border-bottom:1px solid var(--gold)}
+td{padding:10px;border-top:1px solid var(--rule);vertical-align:top}
+td:first-child{font:600 18px/1.2 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap}
+td:nth-child(2){white-space:nowrap}
+.wl td:nth-child(2){white-space:normal}
+.cyc{list-style:none;margin:8px 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px 0;border-block:1px solid var(--gold)}
+.cyc li{flex:1 1 7em;padding:10px;border-left:1px solid var(--rule);font-size:15px;line-height:1.35;color:var(--soft)}
+.cyc li:first-child{border-left:0}
+.cyc b{display:block;font:700 18px "Cormorant SC",serif;color:var(--head)}
+.hon{list-style:none;margin:4px 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));border-block:1px solid var(--gold)}
+.hon li{display:flex;gap:12px;align-items:baseline;padding:10px 6px;border-top:1px solid var(--rule);font:600 19px/1.25 "Cormorant Garamond",serif}
+.hon li span{font:600 14px "Cormorant Garamond",serif;color:var(--goldt);flex:none;width:1.6em}
+aside{background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 45%,transparent);outline-offset:-7px;padding:30px 28px 18px}
+@media(min-width:901px){aside{position:sticky;top:96px}}
+aside h2{font:700 30px "Cormorant SC",serif;color:var(--head);text-align:center}
+aside .orn{color:var(--gold);margin:6px auto 4px}
+aside .orn:before{background:linear-gradient(90deg,transparent,var(--gold))}
+aside .orn:after{background:linear-gradient(90deg,var(--gold),transparent)}
+aside h3{font:700 18px "Cormorant SC",serif;color:var(--goldt);margin:18px 0 4px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{padding:9px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4}
+aside li b{display:block;font:600 18px/1.25 "Cormorant Garamond",serif}
+aside li span{color:var(--soft);font-style:italic}
+.cta{background:radial-gradient(90% 120% at 50% 0%,#24508f,var(--deep));color:#fff;border-top:1px solid var(--gold)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:stretch}
+.adm{border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;padding:clamp(24px,3.5vw,40px);background:rgba(5,18,40,.25)}
+.adm .org{display:block;margin-bottom:10px}
+.cta h2{font-size:clamp(30px,3.6vw,44px)}
+.cta p{max-width:52ch;margin:12px 0 0;color:#e3e9f3}
+.steps{list-style:none;margin:18px 0 20px;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid rgba(216,185,104,.35);color:#e3e9f3;font-size:17px;line-height:1.45}
+.steps li:before{content:counter(s,upper-roman);font:600 20px/1.2 "Cormorant Garamond",serif;color:var(--gl);text-align:right}
+.steps b{font:600 19px "Cormorant Garamond",serif;color:#fff}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding-top:16px;border-top:1px solid var(--gl)}
+.mail small{display:block;font:700 15px "Cormorant SC",serif;color:var(--gl)}
+.mail a{font:600 clamp(20px,2.2vw,24px)/1.2 "Cormorant Garamond",serif;color:#fff;overflow-wrap:anywhere}
+button{font:700 17px "Cormorant SC",serif;background:transparent;color:var(--gl);border:1px solid var(--gl);padding:0 22px;min-height:44px;cursor:pointer}
+button:hover{background:var(--gl);color:var(--deep)}
+.fdr{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fdr svg{width:54px;height:auto;margin-bottom:8px}
+.fdr p{text-align:center;margin:12px auto 22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 30px;background:var(--gl);color:var(--deep);font:700 19px "Cormorant SC",serif;text-decoration:none;border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.5);outline-offset:4px}
+.btn:hover{background:#fff}
+footer{font-size:16px;color:var(--soft)}
+footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12px;text-align:center}
+.refs p{padding-left:2em;text-indent:-2em;color:var(--ink);margin:0 0 8px;overflow-wrap:anywhere}
+.cite{text-align:center;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
+.cite p{margin:0 0 6px}
+@media(max-width:900px){.body,.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}.yr{margin-bottom:12px;border-top:0}.roles div{flex:1 1 0;padding:4px 6px}.stages{display:none}.por li{grid-template-columns:minmax(0,1fr)}.scale{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.scale li{min-height:0 !important}
+ table,thead,tbody,tr,td{display:block}thead{display:none}tr{padding:10px 0;border-top:1px solid var(--rule)}td{border:0;padding:2px 0;white-space:normal !important}td:nth-child(2){color:var(--soft);font-style:italic}}
+.shelfx{overflow-x:auto}
+.shelf{display:grid;grid-template-columns:1.4fr repeat(16,minmax(0,1fr));gap:clamp(4px,.8vw,10px);align-items:end;height:clamp(140px,17vw,190px);border-bottom:2px solid var(--gl);min-width:640px;padding:0 2px}
+.bay{display:flex;align-items:end;gap:1px;height:100%}
+.bay i{flex:1;height:var(--h);background:linear-gradient(90deg,rgba(150,185,235,.55),rgba(60,105,175,.35));border:1px solid rgba(216,185,104,.35);border-bottom:0;position:relative}
+.bay i:after{content:"";position:absolute;left:0;right:0;top:14%;height:2px;background:rgba(216,185,104,.45)}
+.bay.ed i{background:linear-gradient(90deg,#e6cd8a,#b8902f);border-color:#f1dfa8}
+.bay.ed i:after{background:#102a52;opacity:.5}
+.bay.roots i{max-width:none}
+.slabels{display:grid;grid-template-columns:1.4fr repeat(16,minmax(0,1fr));gap:clamp(4px,.8vw,10px);min-width:640px;padding-top:6px;font:600 15px/1 "Cormorant Garamond",serif;color:#fff;text-align:center}
+.key{display:inline-block;width:10px;height:10px;background:var(--gl);margin-right:8px;vertical-align:middle}
+@media(prefers-reduced-motion:no-preference){.bay{animation:rise 1s ease-out both}}
+.sec{padding-block:clamp(22px,3vw,36px);border-top:1px solid var(--rule)}
+.sec:first-child{border-top:0}
+.sh{display:grid;grid-template-columns:minmax(0,6.5rem) minmax(0,1fr);gap:0 clamp(16px,3vw,32px);margin-bottom:18px}
+.sh h2{font-size:clamp(30px,3.4vw,40px);color:var(--head);margin-bottom:10px}
+.sh p{max-width:70ch}
+.offers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.offer{display:flex;flex-direction:column;border:1px solid var(--rule);border-top:2px solid var(--gold);background:var(--panel);padding:18px 18px 14px}
+.offer.hero2{border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 45%,transparent);outline-offset:-6px}
+.offer small{font:700 15px "Cormorant SC",serif;color:var(--goldt)}
+.offer h3{font:600 28px/1.1 "Cormorant Garamond",serif;color:var(--head);margin:2px 0 8px}
+.offer p{font-size:16px;line-height:1.45;color:var(--soft)}
+.offer dl{margin:auto 0 0;border-top:1px solid var(--gold)}
+.offer dl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.offer dt{font:italic 15px "EB Garamond",serif;color:var(--soft)}
+.offer dd{margin:0;text-align:right}
+.offer dd b{display:block;font:600 22px/1.1 "Cormorant Garamond",serif;color:var(--ink);white-space:nowrap}
+.offer dd span{font-size:14px;color:var(--soft);white-space:nowrap}
+.offer .tag{margin:10px 0 0;font:italic 15px "EB Garamond",serif;color:var(--goldt)}
+@media(max-width:1100px){.offers{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.offers{grid-template-columns:minmax(0,1fr)}}
+.slabels div{font-size:clamp(11px,1.2vw,15px);line-height:1.05}
+.note{font-size:15px;color:var(--soft);font-style:italic;margin-top:12px}
+.fe{margin-block:clamp(16px,3vw,30px);background:radial-gradient(90% 120% at 50% 0%,#24508f,var(--deep));color:#fff;border:1px solid var(--gold);padding:clamp(10px,1.5vw,14px)}
+.fein{border:1px solid rgba(216,185,104,.6);padding:clamp(22px,3.5vw,40px);text-align:center}
+.fe h2{font:600 clamp(34px,4.4vw,52px)/1.05 "Cormorant SC",serif;margin:8px 0 12px}
+.fe p{max-width:62ch;margin:0 auto 14px;color:#e3e9f3}
+.diff.light{max-width:640px;margin:0 auto;text-align:left}
+.diff.light li{border-top-color:rgba(216,185,104,.3);color:#e3e9f3}
+.diff.light svg{color:var(--gl)}
+.arr{list-style:none;counter-reset:a;margin:18px auto 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;text-align:left;border-block:1px solid rgba(216,185,104,.5)}
+.arr li{counter-increment:a;padding:16px 16px 14px;border-left:1px solid rgba(216,185,104,.3)}
+.arr li:first-child{border-left:0}
+.arr li:before{content:counter(a,upper-roman);display:block;font:600 24px/1 "Cormorant Garamond",serif;color:var(--gl);margin-bottom:6px}
+.arr b{display:block;font:700 19px/1.2 "Cormorant SC",serif;color:#fff;margin-bottom:4px}
+.arr span{font-size:15.5px;line-height:1.45;color:#d6e0ef}
+@media(max-width:900px){.arr{grid-template-columns:repeat(2,minmax(0,1fr))}.arr li:nth-child(3){border-left:0}}
+@media(max-width:520px){.arr{grid-template-columns:minmax(0,1fr)}.arr li{border-left:0;border-top:1px solid rgba(216,185,104,.3)}.arr li:first-child{border-top:0}}
+.buy{display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:12px;background:var(--blue);color:#fff;font:700 17px "Cormorant SC",serif;text-decoration:none;border:1px solid var(--gold)}
+.buy:hover{background:var(--deep)}
+.buy[aria-disabled=true]{background:transparent;color:var(--goldt);border-style:dashed}
+.feprice{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:center;align-items:center;margin-top:20px}
+.feprice b{display:block;font:600 clamp(34px,4vw,46px)/1 "Cormorant Garamond",serif}
+.feprice small{font:italic 16px "EB Garamond",serif;color:#c9d6ea}
+.tabs{display:flex;gap:0;margin:0 0 12px;border-bottom:1px solid var(--gold)}
+.tabs button,.pick button{color:var(--ink);border-color:var(--rule)}
+.tabs button{border:0;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:19px}
+.tabs button[aria-selected=true]{color:var(--head);border-bottom-color:var(--gold)}
+.tabs button:hover,.pick button:hover{background:var(--panel);color:var(--head)}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.pick button{font:600 16px "Cormorant Garamond",serif;padding:0 12px;min-height:40px;border:1px solid var(--rule)}
+.pick button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--gold)}
+.cat td:nth-child(2){white-space:normal}
+#catalogue td:first-child,#formats td:first-child{white-space:nowrap}
+td.s{font:italic 15px "EB Garamond",serif;color:var(--soft);white-space:nowrap}
+td.s.ok{color:var(--goldt);font-weight:600}
+.soft{color:var(--soft);font-style:italic}
+@media(max-width:640px){.sh{grid-template-columns:minmax(0,1fr)}.sh .yr{margin-bottom:10px;border-top:0}td:first-child{white-space:normal !important}}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;list-style:none;margin:18px 0 0;padding:14px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font:600 16px "Cormorant SC",serif;color:var(--ink)}
+.trust li::before{content:"\25C6";color:var(--gold);font-size:10px;margin-right:8px;vertical-align:2px}
+.sample{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin-top:22px;padding:18px 22px;border:1px solid var(--gold);background:var(--panel,transparent)}
+.sample b{font:600 22px "Cormorant Garamond",serif;color:var(--head)}
+.sample span{display:block;color:var(--soft);font-size:16px}
+.faq details{border-bottom:1px solid var(--rule);padding:14px 0}
+.faq summary{cursor:pointer;font:600 21px "Cormorant Garamond",serif;color:var(--head);min-height:44px;display:flex;align-items:center}
+.faq details p{margin:6px 0 4px;max-width:70ch}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 132'%3E%3Cpath d='M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z' fill='%23102a52' stroke='%23d8b968' stroke-width='4'/%3E%3Ctext x='60' y='86' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='54' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
+<style id="site-bar-css">
+.sitebar{background:#102a52;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
+.sitebar .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;max-width:1180px;margin:0 auto;min-height:52px}
+.sitebar .home{font:700 18px "Cormorant SC",Georgia,serif;letter-spacing:.06em;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+.sitebar .home svg{width:22px;height:24px}
+.sitebar ul{display:flex;gap:2px 20px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.sitebar ul a{font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.04em;color:#e9e4d4;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#d8b968;border-bottom-color:#d8b968}
+@media print{.sitebar{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="crest" viewBox="0 0 120 132">
+   <path d="M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z" fill="#102a52" stroke="#d8b968" stroke-width="1.6"/>
+   <path d="M60 17 97 27v33c0 27-16 45-37 54-21-9-37-27-37-54V27z" fill="none" stroke="#d8b968" stroke-width="1"/>
+   <text x="60" y="84" text-anchor="middle" font-family="Cormorant SC,Georgia,serif" font-weight="700" font-size="46" fill="#ffffff">K</text>
+   <path d="M44 94h32" stroke="#d8b968" stroke-width="1.2"/>
+   <path fill="#d8b968" d="m60 30 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/>
+   <g fill="#d8b968"><ellipse cx="10" cy="74" rx="2.6" ry="6" transform="rotate(-12 10 74)"/><ellipse cx="13" cy="88" rx="2.6" ry="6" transform="rotate(-28 13 88)"/><ellipse cx="20" cy="101" rx="2.6" ry="6" transform="rotate(-45 20 101)"/><ellipse cx="30" cy="112" rx="2.6" ry="6" transform="rotate(-60 30 112)"/><ellipse cx="110" cy="74" rx="2.6" ry="6" transform="rotate(12 110 74)"/><ellipse cx="107" cy="88" rx="2.6" ry="6" transform="rotate(28 107 88)"/><ellipse cx="100" cy="101" rx="2.6" ry="6" transform="rotate(45 100 101)"/><ellipse cx="90" cy="112" rx="2.6" ry="6" transform="rotate(60 90 112)"/></g>
+  </symbol>
+  <symbol id="dia" viewBox="0 0 14 14"><path d="M7 0 14 7 7 14 0 7z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+<header class="sitebar" aria-label="Kassem Institute"><div class="in"><a class="home" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>Kassem Institute</a><nav aria-label="Site"><ul><li><a href="../">The Curriculum</a></li><li><a href="../founder/">The Founder</a></li><li><a href="../workbooks/">The Workbooks</a></li><li><a href="../library/" aria-current="page">The Library</a></li></ul></nav></div></header>
+
+
+<header class="hero band">
+ <div class="wrap">
+  <svg class="crest" viewBox="0 0 120 132" role="img" aria-label="Kassem Institute crest"><use href="#crest"/></svg>
+  <div class="org">Kassem Institute Press</div>
+  <h1>The Mastery Library</h1>
+  <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
+  <div class="role">Twelve strands. Sixteen levels. One standard.</div>
+  <p class="lede">The complete series of Kassem Mastery Workbooks, delivered as PDF editions to keep and print for life: 209 original volumes that carry a learner from Intro 1 to Grade 12, every one ending at a measured gate of mastery.</p>
+  <div class="path" role="img" aria-label="A shelf of seventeen bays: the Roots playbook, then sixteen levels of thirteen volumes each from Intro 1 to Grade 12. Roots and Intro 1 are marked as the first release.">
+   <div class="ph"><h2>The shelf, complete</h2><span><i class="key"></i>First release, 2027: Roots and Intro 1</span></div>
+   <div class="shelfx"><div class="shelf" id="shelf"></div><div class="slabels" id="slabels"></div></div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections">
+ <a href="#ways">Four ways to build</a><a href="#arrives">How it arrives</a><a href="#catalogue">The catalogue</a><a href="#formats">Formats</a><a href="#assurance">Assurance</a><a href="#faq">Questions</a><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="#enquire">Enquire</a>
+</nav>
+
+<div class="band"><div class="wrap">
+ <section id="ways" class="sec">
+  <div class="sh"><div class="yr" aria-hidden="true">Collections</div><div><h2>Four ways to build a library</h2><p>Every purchase is a PDF edition sent to your email, to download and print for life. Begin with a single volume or open the entire series; every collection follows the same standard, so a family can grow from one to the next.</p></div></div>
+  <div class="offers" id="offers"></div>
+  <p class="note">Every order includes <i>Roots</i>, the foundation-year playbook, as a gift. Prices in Canadian dollars. Each edition is licensed to one household, to print as often as it needs. Digital downloads are final sale; a faulty or missing file is always replaced or refunded (<a href="#terms">terms of sale</a>). Schools, micro-schools, and learning pods: licences on enquiry.</p>
+  <ul class="trust" aria-label="Buying with confidence"><li>Secure checkout by Payhip</li><li>Files by email in minutes</li><li>Yours for life, one household</li><li>Canadian publisher, prices in CAD</li></ul>
+  <div class="sample"><div><b>See a volume before you choose</b><span>Eight real pages from <i>Heart and Others: Intro 1</i>: the start-here page, a complete unit with its check, and the mastery gate. Free, no email needed.</span></div><a class="btn" href="../sample/Heart-and-Others-Intro1-Free-Sample.pdf" download>Download the free sample</a></div>
+ </section>
+
+ <section id="arrives" class="fe">
+  <div class="fein">
+   <span class="org">Yours for life</span>
+   <h2>How your library arrives</h2>
+   <p>Every collection is delivered the same way: as beautifully set PDF editions sent to your email, to download, keep, and print as often as your family needs, for life.</p>
+   <ol class="arr">
+    <li><b>Choose</b><span>Select a volume, a strand, a level, or the complete library.</span></li>
+    <li><b>Enter your email and pay</b><span>On a secure hosted checkout. Card details go only to the payment provider; the Institute never sees or stores them.</span></li>
+    <li><b>Receive your PDFs</b><span>A download email arrives within minutes, in US Letter and A4, with <i>Roots</i> included as a gift.</span></li>
+    <li><b>Print for life</b><span>Download again at any time. Lose the email, and the Press will send it again.</span></li>
+   </ol>
+  </div>
+ </section>
+
+ <section id="catalogue" class="sec">
+  <div class="sh"><div class="yr" aria-hidden="true">Catalogue</div><div><h2>The complete catalogue</h2><p>Browse the library by level, to see the thirteen volumes a learner uses in one year, or by strand, to follow one subject from age 2 to 17.</p></div></div>
+  <div class="tabs" role="tablist" aria-label="Browse the catalogue">
+   <button type="button" role="tab" id="tLevel" aria-selected="true">By level</button>
+   <button type="button" role="tab" id="tStrand" aria-selected="false">By strand</button>
+  </div>
+  <div class="pick" id="pick" role="group" aria-label="Choose"></div>
+  <div class="cat"><table class="stack"><thead id="cHead"></thead><tbody id="cBody"></tbody></table></div>
+  <p class="note" id="cNote"></p>
+ </section>
+
+ <section id="formats" class="sec">
+  <div class="sh"><div class="yr" aria-hidden="true">Formats</div><div><h2>Editions and formats</h2><p>One edition, one standard of design, delivered to your email and kept for life.</p></div></div>
+  <table class="stack">
+   <thead><tr><th>Edition</th><th>Format</th><th>Best for</th></tr></thead>
+   <tbody>
+    <tr><td>Edition</td><td>PDF, full colour, in US Letter and A4, with clickable contents and bookmarks</td><td>Printing practice pages at home, every year</td></tr>
+    <tr><td>Delivery</td><td>A download email within minutes of payment</td><td>Starting the same day</td></tr>
+    <tr><td>Licence</td><td>One household, for life; print as often as needed</td><td>Siblings who follow the same path years later</td></tr>
+    <tr><td>Schools and pods</td><td>Site licences priced per learner</td><td>Micro-schools, learning pods, and private schools</td></tr>
+   </tbody>
+  </table>
+ </section>
+
+ <section id="assurance" class="sec">
+  <div class="sh"><div class="yr" aria-hidden="true">Assurance</div><div><h2>The Institute’s assurance</h2></div></div>
+  <ol class="eng" id="assure"></ol>
+ </section>
+
+ <section id="faq" class="sec">
+  <div class="sh"><div class="yr" aria-hidden="true">Questions</div><div><h2>Questions families ask</h2></div></div>
+  <div class="faq">
+   <details><summary>Which level is right for my child?</summary><p>Start from age: Intro 1 at 2, Intro 2 at 3, Pre-K at 4, Kindergarten at 5, then one grade a year. Each volume opens with a starting check, so a child who is ahead in one strand simply begins further along. Write to the Institute for a free placement suggestion in each strand.</p></details>
+   <details><summary>Do I need to print everything?</summary><p>No. Print the practice pages you will use this week, and read the coach notes on a screen. Every file comes in US Letter and A4, in full colour, and prints well in black and white.</p></details>
+   <details><summary>What device do I need?</summary><p>Any computer, tablet, or phone that opens a PDF. The contents page and bookmarks are clickable.</p></details>
+   <details><summary>Can I use one copy for my other children?</summary><p>Yes. The licence covers your whole household for life, so younger siblings can follow the same path years later.</p></details>
+   <details><summary>When do future volumes arrive with a Strand Path or Complete Library?</summary><p>Each volume is emailed to you the day it is released. Intro 1 and <i>Roots</i> come first in 2027; later levels follow on a published schedule.</p></details>
+   <details><summary>Can I pay by Interac e-Transfer?</summary><p>Yes, for the Level Collection, Strand Path, and Complete Library. Write to the Institute for an invoice. Once your e-Transfer arrives, you receive a private code that releases your order at no charge, with the same receipt and download email as a card order.</p></details>
+   <details><summary>Can I get a refund?</summary><p>Because the files arrive at once, all sales are final. Download the free sample first to be sure. If a file is faulty or never arrives, it is replaced or refunded in full (<a href="#terms">terms of sale</a>).</p></details>
+   <details><summary>Do you license schools and learning pods?</summary><p>Yes. Site licences are priced per learner. Write to the Institute with the number of learners and levels.</p></details>
+  </div>
+ </section>
+
+ <section id="terms" class="sec">
+  <div class="sh"><div class="yr" aria-hidden="true">Terms</div><div><h2>Terms of sale</h2><p>Everything you need to know before you buy. Please save or print this section; a link to it arrives with your receipt.</p></div></div>
+  <table class="stack">
+   <thead><tr><th>Term</th><th>Details</th></tr></thead>
+   <tbody>
+    <tr><td>Seller</td><td>Sohaib Kassem, publishing as Kassem Institute Press. 111 Rainbow Falls Gate, Chestermere, Alberta T1X 0Z4, Canada. Telephone <a href="tel:+15874333571">587-433-3571</a>. Email <a href="mailto:sohaibkassem2@gmail.com">sohaibkassem2@gmail.com</a>.</td></tr>
+    <tr><td>What you buy</td><td>Digital workbooks in PDF, full colour, in US Letter and A4 sizes, as described for each offer above. Every order includes Roots, the Foundation Year parent playbook, at no charge. No printed copy is shipped.</td></tr>
+    <tr><td>Price and currency</td><td>All prices are in Canadian dollars. The price shown at checkout is the full price: no shipping, customs, or other charges apply. The seller is a small supplier and does not charge GST.</td></tr>
+    <tr><td>Payment</td><td>By credit card or PayPal through the Payhip secure checkout. The Institute never sees or stores your card details. You review your order, and may correct it or cancel, before you pay. For the Level Collection, Strand Path, or Complete Library you may instead ask for an invoice and pay by Interac e-Transfer. When payment arrives, you are emailed a private code that releases your order on the Payhip checkout at no charge, with the same receipt, download link, and licence as a card order, usually the same day.</td></tr>
+    <tr><td>Delivery</td><td>A receipt and a download link are emailed to the address you give at checkout within minutes of payment. If an email does not arrive, write to the Institute and it will be sent again.</td></tr>
+    <tr><td>Licence</td><td>For one household, for life. You may download and print as often as your household needs. Each page carries your email address and purchase date. Copying for, sharing with, or reselling to anyone outside your household is not permitted. Schools and pods may ask for a site licence.</td></tr>
+    <tr><td>Refunds</td><td>Because the files can be downloaded the moment you pay, all sales are final and there are no returns or refunds for a change of mind. Please read the description of each offer before you buy. If a file is faulty, cannot be opened, or never arrives, write to the Institute: it will send a working copy, or refund you in full to your original payment method within 15 days of your request. This does not limit any right you have under Alberta's Consumer Protection Act.</td></tr>
+    <tr><td>Your copy</td><td>Your emailed receipt records your name, the date, what you bought, and the price, and links to these terms.</td></tr>
+   </tbody>
+  </table>
+ </section>
+
+ <section id="privacy" class="sec">
+  <div class="sh"><div class="yr" aria-hidden="true">Privacy</div><div><h2>Privacy policy</h2><p>How the Institute handles your information, under Alberta's Personal Information Protection Act and Canada's anti-spam law.</p></div></div>
+  <table class="stack">
+   <thead><tr><th>Topic</th><th>Details</th></tr></thead>
+   <tbody>
+    <tr><td>Who is responsible</td><td>Sohaib Kassem, publishing as Kassem Institute Press, 111 Rainbow Falls Gate, Chestermere, Alberta T1X 0Z4. Questions or requests: <a href="mailto:sohaibkassem2@gmail.com">sohaibkassem2@gmail.com</a> or <a href="tel:+15874333571">587-433-3571</a>.</td></tr>
+    <tr><td>What is collected</td><td>Your name, email address, the order, and its date and price. If you write to the Institute, your message. Nothing about your child is needed to buy.</td></tr>
+    <tr><td>Why</td><td>To process payment, email your receipt and download link, send replacement files and released volumes you have paid for, answer your questions, and keep the tax and business records the law requires.</td></tr>
+    <tr><td>Card details</td><td>Entered only on the Payhip checkout and handled by Stripe or PayPal. The Institute never sees or stores your card number.</td></tr>
+    <tr><td>Service providers outside Canada</td><td>Payhip, Stripe, and PayPal may store and process your information outside Canada, including in the United States, where it may be accessed under local law. Questions about this may be sent to the contact above.</td></tr>
+    <tr><td>Marketing email</td><td>News of new volumes is sent only if you tick the box at checkout or ask to be told. Every such email names the Institute and has a one-click unsubscribe, honoured within 10 business days. Receipts and download emails are not marketing and are always sent.</td></tr>
+    <tr><td>Sharing</td><td>Your information is never sold, rented, or shared, except with the service providers above to complete your order, or where the law requires.</td></tr>
+    <tr><td>Keeping and access</td><td>Order records are kept for six years, as the Canada Revenue Agency requires, then deleted. You may ask to see or correct the information held about you at any time.</td></tr>
+   </tbody>
+  </table>
+ </section>
+</div></div>
+
+<section class="cta band" id="enquire">
+ <div class="wrap cgrid">
+  <div class="adm">
+   <span class="org">Enquiries</span>
+   <h2>Reserve your library</h2>
+   <p>The first editions open in 2027. Write to the Institute to be told the day checkout opens, to request a placement in each strand, or to ask about licences for schools and learning pods.</p>
+   <ol class="steps">
+    <li><span><b>Write.</b> Share your child’s age and the collection you have in mind.</span></li>
+    <li><span><b>Place.</b> Receive a recommended level in each strand.</span></li>
+    <li><span><b>Receive.</b> Your PDFs arrive by email, ready for the January start.</span></li>
+   </ol>
+   <div class="mail">
+    <div><small>Library enquiries</small><a id="em" href="mailto:sohaibkassem2@gmail.com">sohaibkassem2@gmail.com</a></div>
+    <button type="button" id="copy">Copy email</button>
+   </div>
+  </div>
+  <div class="fdr">
+   <svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>
+   <h2>The idea behind the books</h2>
+   <p>Why the Institute writes its own workbooks, and the six principles on every page.</p>
+   <a class="btn" href="../workbooks/">Read the idea</a>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <div class="cite">
+   <p>How to cite this page (APA 7th edition):</p>
+   <p><span class="refs"><span>Kassem Institute Press. (2026). <i>The Mastery Library: Complete catalogue of the Kassem Mastery Workbooks</i>. Kassem Institute.</span></span></p>
+   <p>Kassem Mastery Workbooks are original works. © 2026 Kassem Institute. All rights reserved.</p>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+ /* Hosted checkout links: paste each product's Shopify or Payhip checkout URL. Empty = checkout not yet open. */
+ const CHECKOUT={single:'',strand:'',level:'',complete:''};
+ const LV=[['F0','Foundation','Under 2'],['I1','Intro 1','2'],['I2','Intro 2','3'],['PK','Pre-K','4'],['K','Kindergarten','5']];
+ for(let g=1;g<=12;g++)LV.push(['G'+g,'Grade '+g,String(g+5)]);
+ const ST=[['Language, Literature and Rhetoric','Mind'],['Mathematics and Logic','Mind'],['Science and Nature','Mind'],['Humanities and Philosophy','Mind'],['Learning to Learn','Self'],['Character and Self-Mastery','Self'],['Emotional Intelligence and Relationships','Self'],['Spiritual Development','Spirit'],['Body, Health and Movement','Body'],['Arts and Music','Creation and the World'],['Making, Technology and Engineering','Creation and the World'],['Leadership, Service and Enterprise','Creation and the World']];
+ const I1T=['Words and Worlds','Number and Reason','Wonder and Evidence','People and Ideas','How I Learn','Master of Myself','Heart and Others','Quiet Heart','Strong Body','Make and Play','Build It','Lead and Serve'];
+ const first=c=>c==='F0'||c==='I1';
+ const status=c=>first(c)?'First release, 2027':'Forthcoming';
+
+ const sh=document.getElementById('shelf'),sl=document.getElementById('slabels');
+ sh.innerHTML=LV.map((l,i)=>{
+  const n=l[0]==='F0'?1:13;
+  const sp=Array.from({length:n},(_,j)=>`<i style="--h:${l[0]==='F0'?92:70+((j*7+i*3)%5)*5}%"></i>`).join('');
+  return `<div class="bay${first(l[0])?' ed':''}${l[0]==='F0'?' roots':''}" style="animation-delay:${i*.05}s">${sp}</div>`}).join('');
+ sl.innerHTML=LV.map(l=>`<div>${l[0]==='F0'?'Roots':l[0]==='I1'?'Intro 1':l[0]==='I2'?'Intro 2':l[0]==='PK'?'Pre-K':l[0]==='K'?'K':l[0].replace('G','')}</div>`).join('');
+
+ const offers=[
+  ['single','Single Volume','One workbook','One strand for one year, with its own checks, tracker, and references.',[['Strand workbook','C$27.40'],['Parent Guide','C$17.70']],'Begin with one strand'],
+  ['strand','Strand Path','One strand, every level','A single subject from age 2 to 17: sixteen volumes, each sent as it is released.',[['Sixteen volumes','C$340']],'For a family focused on one strand'],
+  ['level','Level Collection','Thirteen volumes','All twelve strand workbooks and the Parent Guide for one level, with a printable mastery tracker and certificate.',[['Thirteen volumes','C$290']],'The complete year: recommended'],
+  ['complete','Complete Library','All 209 volumes','<i>Roots</i> and every level from Intro 1 to Grade 12, each sent the day it is released.',[['209 volumes','C$2,470']],'The whole journey, in one decision']
+ ];
+ document.getElementById('offers').innerHTML=offers.map((o,i)=>{const u=CHECKOUT[o[0]];return `<article class="offer${i===2?' hero2':''}"><small>${o[2]}</small><h3>${o[1]}</h3><p>${o[3]}</p><dl>${o[4].map(p=>`<div><dt>${p[0]}</dt><dd><b>${p[1]}</b></dd></div>`).join('')}</dl><p class="tag">${o[5]}</p>${u?`<a class="buy" href="${u}">Buy with email and card</a>`:`<a class="buy" href="#enquire" aria-disabled="true">Checkout opens in 2027</a>`}</article>`}).join('');
+
+
+ const as=[['Mastery, not mileage.','Every volume ends at a gate: 90% on two checks at least a week apart.'],['Wholly original.','Every word, activity, and illustration is written for the series and owned by the Institute.'],['Fully cited.','Every source is referenced in APA Style, 7th edition.'],['Built on Alberta, raised beyond.','Each level secures the Alberta Programs of Study, then reaches for Excellence.'],['Delivered, or made right.','If a file is faulty or never arrives, the Institute replaces it at once or refunds you in full.']];
+ document.getElementById('assure').innerHTML=as.map(a=>`<li><span><b>${a[0]}</b> ${a[1]}</span></li>`).join('');
+
+ let mode='level',sel='I1';
+ const pick=document.getElementById('pick'),head=document.getElementById('cHead'),body=document.getElementById('cBody'),note=document.getElementById('cNote');
+ const tL=document.getElementById('tLevel'),tS=document.getElementById('tStrand');
+ function render(){
+  tL.setAttribute('aria-selected',mode==='level');tS.setAttribute('aria-selected',mode==='strand');
+  if(mode==='level'){
+   pick.innerHTML=LV.map(l=>`<button type="button" data-k="${l[0]}" aria-pressed="${l[0]===sel}">${l[0]==='F0'?'Roots':l[1]}</button>`).join('');
+   head.innerHTML='<tr><th>Code</th><th>Title</th><th>Strand</th><th>Domain</th><th>Status</th></tr>';
+   if(sel==='F0'){
+    body.innerHTML=`<tr><td>KMW-00-F0</td><td><i>Roots: The Foundation Year Parent Playbook</i></td><td>All twelve strands</td><td>All five domains</td><td class="s ok">Free with every order</td></tr>`;
+    note.textContent='Roots is one combined playbook for parents in the year before Intro 1, sent free with every order, as the first volume of every family’s library.';
+   }else{
+    const L=LV.find(l=>l[0]===sel);
+    const rows=ST.map((s,i)=>[`KMW-${String(i+1).padStart(2,'0')}-${sel}`,sel==='I1'?`<i>${I1T[i]}</i>`:'<span class="soft">Title to be announced</span>',s[0],s[1]]);
+    rows.push([`KMW-00-${sel}`,`<i>The ${L[1]} Parent Guide</i>`,'All twelve strands','Guide']);
+    body.innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td class="s${first(sel)?' ok':''}">${status(sel)}</td></tr>`).join('');
+    note.textContent=`${L[1]}, age ${L[2]}: thirteen volumes, one for each strand and a Parent Guide.`;
+   }
+  }else{
+   const si=Number(sel)||0;
+   pick.innerHTML=ST.map((s,i)=>`<button type="button" data-k="${i}" aria-pressed="${i===si}">${String(i+1).padStart(2,'0')} ${s[0]}</button>`).join('');
+   head.innerHTML='<tr><th>Code</th><th>Level</th><th>Age</th><th>Title</th><th>Status</th></tr>';
+   body.innerHTML=LV.slice(1).map(l=>`<tr><td>KMW-${String(si+1).padStart(2,'0')}-${l[0]}</td><td>${l[1]}</td><td>${l[2]}</td><td>${l[0]==='I1'?`<i>${I1T[si]}</i>`:'<span class="soft">Title to be announced</span>'}</td><td class="s${first(l[0])?' ok':''}">${status(l[0])}</td></tr>`).join('');
+   note.textContent=`${ST[si][0]} (${ST[si][1]}): sixteen volumes from Intro 1 to Grade 12.`;
+  }
+ }
+ pick.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=b.dataset.k;render()});
+ tL.addEventListener('click',()=>{mode='level';sel='I1';render()});
+ tS.addEventListener('click',()=>{mode='strand';sel='0';render()});
+ render();
+
+ const em=document.getElementById('em'),btn=document.getElementById('copy');
+ btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(em.textContent.trim());btn.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(em);const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected, press Ctrl+C'}setTimeout(()=>btn.textContent='Copy email',2400)});
+}
+</script>
+<script>
+(()=>{const links=document.querySelectorAll('a[href$="Free-Sample.pdf"]');
+links.forEach(a=>{a.removeAttribute('download');a.target='_blank';a.rel='noopener';
+a.addEventListener('click',async e=>{
+ const use=window.claude&&window.claude.use; if(!use) return;
+ e.preventDefault();
+ const label=a.textContent;
+ try{
+  const [d,res]=await Promise.all([use('downloads'),fetch(a.getAttribute('href'))]);
+  if(!d||!res.ok) throw {code:'unavailable'};
+  await d.save({filename:'Heart-and-Others-Intro1-Free-Sample.pdf',data:await res.blob()});
+ }catch(err){ if(!err||err.code!=='declined'){a.textContent='Sample unavailable here; please write to the Institute';setTimeout(()=>{a.textContent=label},5000);} }
+});});})();
+</script>
+</body>
+</html>
