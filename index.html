@@ -163,7 +163,16 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .explore .ttl{text-align:center;margin:0 auto 34px;max-width:640px}
 .explore .ttl h2{font:600 clamp(30px,4vw,40px)/1.1 "Cormorant Garamond",serif;color:var(--head);margin:0 0 10px}
 .explore .ttl p{margin:0;color:var(--soft);font:italic 19px/1.5 "EB Garamond",serif}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pact{padding:56px 0 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0;border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px}
+.two>div{padding:clamp(24px,3.5vw,40px);text-align:center}
+.two>div+div{border-left:1px solid var(--rule)}
+@media(max-width:700px){.two>div+div{border-left:0;border-top:1px solid var(--rule)}}
+.two small{font:700 15px "Cormorant SC",serif;letter-spacing:.1em;color:var(--goldt)}
+.two h3{margin:6px 0 12px;font:600 clamp(28px,3.4vw,36px)/1.1 "Cormorant Garamond",serif;color:var(--head)}
+.two p{margin:0 auto;max-width:460px;font:18px/1.6 "EB Garamond",serif;color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;gap:10px;padding:26px 24px 22px;background:var(--panel);border:1px solid var(--rule);border-top:3px solid var(--gold);border-radius:4px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
 .card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:0 10px 26px rgba(16,42,82,.14)}
 .card small{font:700 14px "Cormorant SC",serif;letter-spacing:.08em;color:var(--goldt)}
@@ -175,7 +184,7 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .hfoot{padding:28px 0;text-align:center;font:15px/1.6 "EB Garamond",serif;color:var(--soft)}
 .hfoot a{color:inherit}
 </style>
-<meta name="description" content="Kassem Institute is an Alberta academy for the whole person, for learners aged 2 to 17: sixteen levels, twelve strands, mastery at every step, and the Alberta curriculum as the floor, never the ceiling.">
+<meta name="description" content="Kassem Institute is a private Alberta institute for the full development of the person, its students selected by the Head Master. Its curriculum, method, and practice are given freely, with consultations, free resources, and the Kassem Mastery Workbooks.">
 <link rel="canonical" href="https://kasseminstitute.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 132'%3E%3Cpath d='M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z' fill='%23102a52' stroke='%23d8b968' stroke-width='4'/%3E%3Ctext x='60' y='86' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='54' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#102a52">
@@ -183,17 +192,17 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 <meta property="og:site_name" content="Kassem Institute">
 <meta property="og:locale" content="en_CA">
 <meta property="og:title" content="Kassem Institute">
-<meta property="og:description" content="Kassem Institute is an Alberta academy for the whole person, for learners aged 2 to 17: sixteen levels, twelve strands, mastery at every step, and the Alberta curriculum as the floor, never the ceiling.">
+<meta property="og:description" content="Kassem Institute is a private Alberta institute for the full development of the person, its students selected by the Head Master. Its curriculum, method, and practice are given freely, with consultations, free resources, and the Kassem Mastery Workbooks.">
 <meta property="og:url" content="https://kasseminstitute.github.io/">
 <meta property="og:image" content="https://kasseminstitute.github.io/img/share/home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kassem Institute: From foundations to mastery, and beyond. Kassem Institute crest on royal blue.">
+<meta property="og:image:alt" content="Kassem Institute: A private institute · From foundations to mastery. Kassem Institute crest on royal blue.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kassem Institute">
-<meta name="twitter:description" content="Kassem Institute is an Alberta academy for the whole person, for learners aged 2 to 17: sixteen levels, twelve strands, mastery at every step, and the Alberta curriculum as the floor, never the ceiling.">
+<meta name="twitter:description" content="Kassem Institute is a private Alberta institute for the full development of the person, its students selected by the Head Master. Its curriculum, method, and practice are given freely, with consultations, free resources, and the Kassem Mastery Workbooks.">
 <meta name="twitter:image" content="https://kasseminstitute.github.io/img/share/home.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Kassem Institute", "url": "https://kasseminstitute.github.io/", "logo": "https://kasseminstitute.github.io/img/share/home.png", "foundingDate": "2026", "description": "Kassem Institute is an Alberta academy for the whole person, for learners aged 2 to 17: sixteen levels, twelve strands, mastery at every step, and the Alberta curriculum as the floor, never the ceiling.", "address": {"@type": "PostalAddress", "addressRegion": "AB", "addressCountry": "CA"}, "founder": {"@type": "Person", "name": "Sohaib Kassem", "jobTitle": "Founder and Head Master", "url": "https://kasseminstitute.github.io/founder/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "Kassem Institute", "url": "https://kasseminstitute.github.io/", "logo": "https://kasseminstitute.github.io/img/share/home.png", "foundingDate": "2026", "description": "Kassem Institute is a private Alberta institute for the full development of the person, its students selected by the Head Master. Its curriculum, method, and practice are given freely, with consultations, free resources, and the Kassem Mastery Workbooks.", "address": {"@type": "PostalAddress", "addressRegion": "AB", "addressCountry": "CA"}, "founder": {"@type": "Person", "name": "Sohaib Kassem", "jobTitle": "Founder and Head Master", "url": "https://kasseminstitute.github.io/founder/"}}</script>
 <style id="site-bar-css">
 .sitebar{background:#102a52;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
 .sitebar .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;max-width:1180px;margin:0 auto;min-height:52px}
@@ -226,13 +235,13 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 <header class="hero band home-hero">
  <div class="wrap">
   <svg class="crest" viewBox="0 0 120 132" role="img" aria-label="Kassem Institute crest"><use href="#crest"/></svg>
-  <div class="org">Founded 2026 · Alberta, Canada</div>
+  <div class="org">A private institute · Founded 2026 · Alberta, Canada</div>
   <h1>Kassem Institute</h1>
   <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
   <div class="role">From foundations to mastery, and beyond</div>
-  <p class="lede">An academy for the whole person, for learners aged 2 to 17. Every skill is practised until it is mastered, and every learner is carried toward excellence in mind, self, spirit, body, and the world. The Alberta curriculum is our floor, never our ceiling.</p>
+  <p class="lede">A private institute devoted to one aim: the full development of the person, in mind, self, spirit, body, and the world. Its students are chosen by the Head Master alone. Its philosophy, method, and practice are given freely, so that every child can become a better student and a better person.</p>
   <div class="roles" aria-label="The Institute in three numbers">
-   <div><b>16</b><small>levels, ages 2 to 17</small></div>
+   <div><b>16</b><small>levels, foundations to thesis</small></div>
    <div><b>12</b><small>strands, every week</small></div>
    <div><b>209</b><small>original workbooks</small></div>
   </div>
@@ -240,15 +249,25 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 </header>
 
 <main>
+<section class="pact" aria-labelledby="pact">
+ <div class="wrap">
+  <h2 id="pact" class="vh">The Institute in two principles</h2>
+  <div class="two">
+   <div><small>By selection</small><h3>A private institute</h3><p>Kassem Institute does not advertise places or accept applications. The Head Master personally selects each student, and teaches every one to mastery, one skill and one level at a time, until excellence becomes a habit.</p></div>
+   <div><small>Freely given</small><h3>An open method</h3><p>What the Institute knows, it shares. The complete curriculum, the science behind it, consultation with the Head Master, and a library of free resources are open to every family, wherever their child learns.</p></div>
+  </div>
+ </div>
+</section>
+
 <section class="explore" aria-labelledby="explore">
  <div class="wrap">
-  <div class="ttl"><h2 id="explore">Explore the Institute</h2><p>Five doors into one standard of education.</p></div>
+  <div class="ttl"><h2 id="explore">What the Institute gives</h2><p>Everything a family needs to raise a better student and a better person.</p></div>
   <div class="cards">
-   <a class="card" href="curriculum/"><small>The program</small><h3>The Curriculum</h3><p>Sixteen levels and twelve strands, from first words at age 2 to a research thesis defended in Grade 12.</p><span>Read the curriculum</span></a>
-   <a class="card" href="founder/"><small>The person</small><h3>The Founder</h3><p>Sohaib Kassem, Founder and Head Master, and the belief that education should develop the whole mind.</p><span>Meet the Founder</span></a>
-   <a class="card" href="workbooks/"><small>The idea</small><h3>The Workbooks</h3><p>Original workbooks for every strand at every level, each one climbing to a measured gate of mastery.</p><span>See the workbooks</span></a>
-   <a class="card" href="library/"><small>For families</small><h3>The Library</h3><p>The complete catalogue, collections, and a free eight-page sample to see a volume before you choose.</p><span>Browse the library</span></a>
-   <a class="card" href="resources/"><small>Free for every family</small><h3>Free Resources</h3><p>Every free resource for Alberta families in one place: learning, health, therapy access, funding, and community.</p><span>Find free resources</span></a>
+   <a class="card" href="curriculum/"><small>Free · The philosophy and method</small><h3>The Curriculum</h3><p>The whole program in the open: sixteen levels, twelve strands, the mastery standard, and the practice that builds it, from first words to a defended thesis.</p><span>Study the method</span></a>
+   <a class="card" href="#supports"><small>With the Head Master</small><h3>Consultation</h3><p>A personal conversation about your child: development, therapies, IPP goals, funding, and schooling in Alberta, with a clear plan to leave with.</p><span>Book a consultation</span></a>
+   <a class="card" href="resources/"><small>Free · For every family</small><h3>Free Resources</h3><p>Every free resource for Alberta families in one place: learning, health, therapy access, funding, and community.</p><span>Find free resources</span></a>
+   <a class="card" href="workbooks/"><small>Free preview · The practice</small><h3>The Workbooks</h3><p>Original workbooks for every strand at every level, each climbing from Foundation to a measured gate of mastery.</p><span>See the workbooks</span></a>
+   <a class="card" href="library/"><small>Free sample · Purchase</small><h3>The Library</h3><p>Preview eight real pages free, then choose a single volume, a level, a strand, or the complete library, yours for life.</p><span>Browse the library</span></a>
   </div>
  </div>
 </section>
@@ -256,9 +275,10 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 <section class="home-apart" aria-labelledby="apart">
  <div class="wrap">
   <div class="msg">
-   <h2 id="apart">What sets the Institute apart</h2>
+   <h2 id="apart">The standard</h2>
    <ul class="diff">
-    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>One-to-one mastery.</b> Every skill is taught until it is secure, and every learner advances the moment they master it.</span></li>
+    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>Development first.</b> Every strand serves one aim: self-mastery and developmental mastery, in every part of a life.</span></li>
+    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>Mastery, not mileage.</b> A skill is mastered at 90% on two separate days, and a learner advances the moment it is secure.</span></li>
     <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>The whole person.</b> Twelve strands across mind, self, spirit, body, and the world, every week, at every level.</span></li>
     <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>Beyond Alberta.</b> Every provincial outcome is secured at the right age, then carried to Excellence.</span></li>
     <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>More reps, more success.</b> Abundant practice at a high success rate, crowned by a research thesis defended in Grade 12.</span></li>
