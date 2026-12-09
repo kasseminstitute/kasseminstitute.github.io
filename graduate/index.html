@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portrait of a Graduate | Kassem Institute</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+
+/* VOICE formal, dignified, honorary: an academy prospectus, quiet and exact
+   IDEA an engraved honours plate and diploma: crest, small-cap lettering, gold hairlines, framed panels
+   PICTURE sixteen levels engraved as a rising staircase on royal blue, grouped into stages
+   COLOUR royal blue field, white paper, restrained gold for rules and marks only
+   TYPE Cormorant Garamond and Cormorant SC display + EB Garamond text
+   LAYOUT centred crest and title, staircase full width beneath; chapters left with framed At a Glance right; phone stacks */
+:root{color-scheme:light dark;--bg:#fcfaf5;--ink:#151412;--soft:#5d574c;--rule:#e6dfcf;--panel:#f6f2e8;--blue:#151412;--deep:#0a0a0a;--gold:#b8902f;--gl:#d8b968;--head:#151412;--goldt:#7a5c15}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+*{font-variant-numeric:lining-nums !important}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:var(--head)}
+.band{padding-block:clamp(34px,5vw,76px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:radial-gradient(90% 70% at 50% 0%,#2b2720 0%,var(--blue) 45%,var(--deep) 100%);color:#fff;text-align:center;border-bottom:1px solid var(--gold)}
+.crest{width:clamp(84px,10vw,112px);height:auto;margin:0 auto 14px;display:block}
+.org{font:700 clamp(15px,1.6vw,18px)/1 "Cormorant SC",serif;letter-spacing:.04em;color:var(--gl)}
+.hero h1{font:600 clamp(44px,6.6vw,86px)/1 "Cormorant SC",serif;letter-spacing:.01em;margin:14px 0 6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gl);margin:8px auto}
+.orn:before,.orn:after{content:"";height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,var(--gl))}
+.orn:after{background:linear-gradient(90deg,var(--gl),transparent)}
+.orn svg{width:14px;height:14px}
+.role{font:italic 500 clamp(21px,2.6vw,28px)/1.2 "Cormorant Garamond",serif;color:#f1eee6}
+.lede{max-width:60ch;margin:18px auto 0;font-size:clamp(18px,1.7vw,20px);color:#ede6d6}
+.roles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;margin-top:22px}
+.roles div{padding:4px 30px;border-left:1px solid rgba(216,185,104,.5);text-align:center}
+.roles div:first-child{border-left:0}
+.roles b{display:block;font:600 clamp(34px,4vw,44px)/1 "Cormorant Garamond",serif;color:#fff}
+.roles small{font:italic 16px/1.3 "EB Garamond",serif;color:#cfc5ae}
+.path{margin-top:clamp(32px,4vw,52px);text-align:left;border:1px solid rgba(216,185,104,.55);outline:1px solid rgba(216,185,104,.25);outline-offset:5px;padding:20px clamp(12px,2.4vw,28px) 16px;background:rgba(0,0,0,.25)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:14px}
+.ph h2{font:700 clamp(22px,2.4vw,28px) "Cormorant SC",serif;color:var(--gl)}
+.ph span{font:italic 15px "EB Garamond",serif;color:#cfc5ae}
+.stairs,.codes,.stages{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:clamp(2px,.5vw,6px)}
+.stairs{align-items:end;height:clamp(150px,20vw,210px)}
+.st{position:relative;border:1px solid rgba(216,185,104,.7);border-bottom:0;background:linear-gradient(180deg,rgba(216,185,104,.20),rgba(216,185,104,.12));height:var(--h)}
+.st:before{content:"";position:absolute;left:50%;top:-6px;width:9px;height:9px;margin-left:-4.5px;background:var(--gl);transform:rotate(45deg);box-shadow:0 0 0 2px var(--deep)}
+.codes{border-top:1px solid var(--gl);padding-top:6px;font:600 clamp(12px,1.4vw,16px)/1 "Cormorant Garamond",serif;color:#fff;text-align:center}
+.stages{margin-top:10px}
+.stages div{border-top:1px solid rgba(216,185,104,.5);padding-top:5px;text-align:center;font:italic 14px/1.25 "EB Garamond",serif;color:#cfc5ae}
+.stages b{display:block;font:700 15px/1.15 "Cormorant SC",serif;font-style:normal;color:#fff}
+@media(prefers-reduced-motion:no-preference){.st{animation:rise 1s ease-out both}@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}}
+.nav{display:flex;justify-content:center;gap:4px 22px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px)}
+.nav a{flex:none;font:700 17px "Cormorant SC",serif;color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--goldt);border-bottom-color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+@media(max-width:1100px){.nav{justify-content:flex-start}}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:start}
+.msg{margin:0 0 34px;padding:clamp(22px,3vw,34px);background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-7px}
+.msg h2{font:700 20px "Cormorant SC",serif;color:var(--goldt);margin-bottom:14px;text-align:center}
+.diff{list-style:none;margin:0;padding:0}
+.diff li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;padding:9px 0;border-top:1px solid var(--rule);font-size:17px;line-height:1.5}
+.diff li:first-child{border-top:0}
+.diff svg{width:10px;height:10px;margin-top:8px;color:var(--gold)}
+.diff b{font:600 20px/1.3 "Cormorant Garamond",serif;color:var(--head)}
+.ch{display:grid;grid-template-columns:minmax(0,6.5rem) minmax(0,1fr);gap:0 clamp(16px,3vw,32px);padding:clamp(26px,3.5vw,40px) 0;border-top:1px solid var(--rule)}
+.yr{font:italic 600 clamp(22px,2.3vw,28px)/1 "Cormorant Garamond",serif;color:var(--goldt);padding-top:6px;border-top:1px solid var(--gold);align-self:start}
+.ch h2{font-size:clamp(30px,3.4vw,40px);color:var(--head);margin-bottom:14px}
+.ch p{max-width:64ch}
+.por{list-style:none;margin:6px 0 0;padding:0;border-block:1px solid var(--gold)}
+.por li{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:4px 18px;padding:12px 4px;border-top:1px solid var(--rule)}
+.por li:first-child{border-top:0}
+.por b{font:700 19px/1.3 "Cormorant SC",serif;color:var(--head)}
+.doms{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:8px}
+.dom{border:1px solid var(--rule);border-top:2px solid var(--gold);padding:14px 16px 6px;background:var(--panel)}
+.dom:last-child{grid-column:1/-1}
+.dom h3{margin:0 0 6px;font:700 20px "Cormorant SC",serif;color:var(--goldt)}
+.dom ol{list-style:none;margin:0;padding:0}
+.dom li{padding:8px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4;color:var(--soft)}
+.dom li:first-child{border-top:0}
+.dom li b{display:block;font:600 19px/1.2 "Cormorant Garamond",serif;color:var(--ink)}
+.dom li i{font-style:normal;color:var(--goldt);margin-right:4px}
+.scale{list-style:none;margin:10px 0 20px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:8px}
+.scale li{border:1px solid var(--rule);border-top:2px solid var(--gold);background:var(--panel);padding:12px 12px 10px;font-size:15px;line-height:1.4;color:var(--soft)}
+.scale li:nth-child(1){min-height:150px}.scale li:nth-child(2){min-height:170px}.scale li:nth-child(3){min-height:190px}.scale li:nth-child(4){min-height:210px;border-color:var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-5px}
+.scale b{display:block;font:700 20px/1.1 "Cormorant SC",serif;color:var(--head);margin-bottom:6px}
+.scale small{display:block;font:600 15px "Cormorant Garamond",serif;color:var(--goldt)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));margin:8px 0 24px;border-block:1px solid var(--gold)}
+.fig{padding:18px 16px 16px;text-align:center;border-left:1px solid var(--rule)}
+.fig:first-child{border-left:0}
+.fig small{display:block;font:700 15px "Cormorant SC",serif;color:var(--goldt)}
+.fig b{display:block;font:600 clamp(28px,2.6vw,36px)/1.05 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap;margin:4px 0}
+.fig span{display:block;font-size:15px;line-height:1.4;color:var(--soft)}
+.eng{counter-reset:e;list-style:none;margin:6px 0 0;padding:0}
+.eng li{counter-increment:e;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:0 12px;padding:10px 0;border-top:1px solid var(--rule)}
+.eng li:before{content:counter(e,upper-roman);font:600 22px/1.2 "Cormorant Garamond",serif;color:var(--goldt);text-align:right}
+.eng b{font:600 20px/1.25 "Cormorant Garamond",serif;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4;margin:6px 0 10px;border-block:1px solid var(--gold)}
+th{font:700 16px "Cormorant SC",serif;color:var(--goldt);text-align:left;padding:10px 10px 8px;border-bottom:1px solid var(--gold)}
+td{padding:10px;border-top:1px solid var(--rule);vertical-align:top}
+td:first-child{font:600 18px/1.2 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap}
+td:nth-child(2){white-space:nowrap}
+.wl td:nth-child(2){white-space:normal}
+.cyc{list-style:none;margin:8px 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px 0;border-block:1px solid var(--gold)}
+.cyc li{flex:1 1 7em;padding:10px;border-left:1px solid var(--rule);font-size:15px;line-height:1.35;color:var(--soft)}
+.cyc li:first-child{border-left:0}
+.cyc b{display:block;font:700 18px "Cormorant SC",serif;color:var(--head)}
+.hon{list-style:none;margin:4px 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));border-block:1px solid var(--gold)}
+.hon li{display:flex;gap:12px;align-items:baseline;padding:10px 6px;border-top:1px solid var(--rule);font:600 19px/1.25 "Cormorant Garamond",serif}
+.hon li span{font:600 14px "Cormorant Garamond",serif;color:var(--goldt);flex:none;width:1.6em}
+aside{background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 45%,transparent);outline-offset:-7px;padding:30px 28px 18px}
+@media(min-width:901px){aside{position:sticky;top:96px}}
+aside h2{font:700 30px "Cormorant SC",serif;color:var(--head);text-align:center}
+aside .orn{color:var(--gold);margin:6px auto 4px}
+aside .orn:before{background:linear-gradient(90deg,transparent,var(--gold))}
+aside .orn:after{background:linear-gradient(90deg,var(--gold),transparent)}
+aside h3{font:700 18px "Cormorant SC",serif;color:var(--goldt);margin:18px 0 4px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{padding:9px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4}
+aside li b{display:block;font:600 18px/1.25 "Cormorant Garamond",serif}
+aside li span{color:var(--soft);font-style:italic}
+.cta{background:radial-gradient(90% 120% at 50% 0%,#2b2720,var(--deep));color:#fff;border-top:1px solid var(--gold)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:stretch}
+.adm{border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;padding:clamp(24px,3.5vw,40px);background:rgba(0,0,0,.25)}
+.adm .org{display:block;margin-bottom:10px}
+.cta h2{font-size:clamp(30px,3.6vw,44px)}
+.cta p{max-width:52ch;margin:12px 0 0;color:#ede6d6}
+.steps{list-style:none;margin:18px 0 20px;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid rgba(216,185,104,.35);color:#ede6d6;font-size:17px;line-height:1.45}
+.steps li:before{content:counter(s,upper-roman);font:600 20px/1.2 "Cormorant Garamond",serif;color:var(--gl);text-align:right}
+.steps b{font:600 19px "Cormorant Garamond",serif;color:#fff}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding-top:16px;border-top:1px solid var(--gl)}
+.mail small{display:block;font:700 15px "Cormorant SC",serif;color:var(--gl)}
+.mail a{font:600 clamp(20px,2.2vw,24px)/1.2 "Cormorant Garamond",serif;color:#fff;overflow-wrap:anywhere}
+button{font:700 17px "Cormorant SC",serif;background:transparent;color:var(--gl);border:1px solid var(--gl);padding:0 22px;min-height:44px;cursor:pointer}
+button:hover{background:var(--gl);color:var(--deep)}
+.fdr{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fdr svg{width:54px;height:auto;margin-bottom:8px}
+.fdr p{text-align:center;margin:12px auto 22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 30px;background:var(--gl);color:var(--deep);font:700 19px "Cormorant SC",serif;text-decoration:none;border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.5);outline-offset:4px}
+.btn:hover{background:#fff}
+footer{font-size:16px;color:var(--soft)}
+footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12px;text-align:center}
+.refs p{padding-left:2em;text-indent:-2em;color:var(--ink);margin:0 0 8px;overflow-wrap:anywhere}
+.cite{text-align:center;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
+.cite p{margin:0 0 6px}
+@media(max-width:900px){.body,.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}.yr{margin-bottom:12px;border-top:0}.roles div{flex:1 1 0;padding:4px 6px}.stages{display:none}.por li{grid-template-columns:minmax(0,1fr)}.scale{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.scale li{min-height:0 !important}
+ table,thead,tbody,tr,td{display:block}thead{display:none}tr{padding:10px 0;border-top:1px solid var(--rule)}td{border:0;padding:2px 0;white-space:normal !important}td:nth-child(2){color:var(--soft);font-style:italic}}
+.topics{list-style:none;margin:18px 0 20px;padding:0}
+.topics li{position:relative;padding:10px 0 10px 24px;border-top:1px solid rgba(216,185,104,.35);color:#ede6d6;font-size:17px;line-height:1.45}
+.topics li:before{content:"";position:absolute;left:3px;top:18px;width:8px;height:8px;background:var(--gl);transform:rotate(45deg)}
+.topics b{font:600 19px "Cormorant Garamond",serif;color:#fff}
+
+.g-hero{padding-bottom:60px}
+.g-hero .lede{max-width:680px}
+.sec{padding:clamp(48px,6vw,76px) 0 0}
+.sec .ttl{text-align:center;margin:0 auto 30px;max-width:720px}
+.sec .ttl small{display:block;font:700 15px "Cormorant SC",serif;letter-spacing:.12em;color:var(--goldt);margin-bottom:6px}
+.sec .ttl h2{font:600 clamp(32px,4.2vw,44px)/1.1 "Cormorant Garamond",serif;color:var(--head);margin:0 0 12px}
+.sec .ttl p{margin:0;color:var(--soft);font:italic 19px/1.55 "EB Garamond",serif}
+/* portrait at 18 */
+.p18{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px}
+@media(max-width:980px){.p18{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.p18{grid-template-columns:1fr}}
+.p18>div{padding:28px 20px;text-align:center;border-left:1px solid var(--rule)}
+.p18>div:first-child{border-left:0}
+.p18 small{font:700 13px "Cormorant SC",serif;letter-spacing:.1em;color:var(--goldt)}
+.p18 h3{font:600 28px/1.1 "Cormorant Garamond",serif;color:var(--head);margin:4px 0 10px}
+.p18 p{margin:0;font:16.5px/1.55 "EB Garamond",serif}
+/* explorer */
+.ex{border:1px solid var(--rule);border-radius:4px;background:var(--panel);padding:clamp(16px,3vw,32px)}
+.dgroups{display:grid;gap:14px}
+.dg{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;align-items:start}
+@media(max-width:700px){.dg{grid-template-columns:1fr}}
+.dg>span{font:700 15px/2.4 "Cormorant SC",serif;letter-spacing:.08em;color:var(--goldt)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:500 16px/1.2 "EB Garamond",serif;color:var(--head);background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.chips button:hover{border-color:var(--gold)}
+.chips button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chips button b{font:700 14px "Cormorant SC",serif;color:var(--goldt);margin-right:6px}
+.chips button[aria-pressed=true] b{color:var(--gl)}
+.sel{margin:28px 0 6px;text-align:center}
+.sel small{font:700 14px "Cormorant SC",serif;letter-spacing:.1em;color:var(--goldt)}
+.sel h3{font:600 clamp(28px,3.6vw,38px)/1.1 "Cormorant Garamond",serif;color:var(--head);margin:4px 0 6px}
+.sel p{margin:0;font:italic 17px "EB Garamond",serif;color:var(--soft)}
+.slide{max-width:880px;margin:22px auto 6px}
+.slide input{width:100%;accent-color:var(--gold);height:30px;cursor:pointer}
+.stops{position:relative;height:44px;font:700 14px "Cormorant SC",serif;letter-spacing:.05em;color:var(--soft)}
+.stops button{position:absolute;top:0;background:none;border:0;padding:6px 2px;min-height:44px;font:inherit;color:inherit;cursor:pointer;white-space:nowrap}
+.stops button[aria-current=step]{color:var(--head)}
+.jpath{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px;position:relative}
+@media(max-width:820px){.jpath{grid-template-columns:1fr}}
+.jst{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:20px 18px;opacity:.75;transition:opacity .25s,transform .25s,box-shadow .25s,border-color .25s;cursor:pointer}
+.jst.on{opacity:1;border-color:var(--gold);box-shadow:0 10px 28px rgba(0,0,0,.14);transform:translateY(-3px)}
+.jst small{display:block;font:700 13px "Cormorant SC",serif;letter-spacing:.08em;color:var(--goldt)}
+.jst h4{margin:2px 0 8px;font:600 22px/1.15 "Cormorant Garamond",serif;color:var(--head)}
+.jst p{margin:0;font:16px/1.55 "EB Garamond",serif}
+.jst.grad{background:var(--blue);border-color:var(--gl)}
+.jst.grad small{color:var(--gl)}.jst.grad h4{color:#fff}.jst.grad p{color:#ede6d6}
+.beyond{margin:20px auto 0;max-width:880px;padding:16px 20px;border-left:3px solid var(--gold);background:var(--bg);font:16.5px/1.55 "EB Garamond",serif}
+.beyond b{font:700 15px "Cormorant SC",serif;letter-spacing:.06em;color:var(--goldt);margin-right:6px}
+.method{margin:18px auto 0;max-width:880px;text-align:center;font:italic 16px/1.5 "EB Garamond",serif;color:var(--soft)}
+/* full table */
+details.all{margin-top:26px}
+details.all summary{cursor:pointer;font:700 17px "Cormorant SC",serif;letter-spacing:.05em;color:var(--head);text-align:center;min-height:44px;list-style:none;display:flex;align-items:center;justify-content:center;gap:8px}
+details.all summary::-webkit-details-marker{display:none}
+details.all summary:after{content:"+";color:var(--goldt);font-size:22px}
+details.all[open] summary:after{content:"–"}
+.tw{overflow-x:auto;margin-top:14px}
+.tw table{border-collapse:collapse;min-width:900px;width:100%;font:15.5px/1.45 "EB Garamond",serif}
+.tw th,.tw td{border:1px solid var(--rule);padding:10px 12px;vertical-align:top;text-align:left}
+.tw thead th{background:var(--blue);color:#fff;font:700 14px "Cormorant SC",serif;letter-spacing:.06em}
+.tw tbody th{font:600 17px/1.2 "Cormorant Garamond",serif;color:var(--head);min-width:150px}
+.tw td.g{background:rgba(216,185,104,.12)}
+/* arc */
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.arc div{padding:22px;border:1px solid var(--rule);border-top:3px solid var(--gold);border-radius:4px}
+.arc small{font:700 13px "Cormorant SC",serif;letter-spacing:.08em;color:var(--goldt)}
+.arc h3{font:600 24px/1.1 "Cormorant Garamond",serif;color:var(--head);margin:4px 0 8px}
+.arc p{margin:0;font:16.5px/1.55 "EB Garamond",serif}
+.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.links a{font:700 16px "Cormorant SC",serif;letter-spacing:.05em;text-decoration:none;padding:12px 22px;border:1px solid var(--gold);color:var(--head);border-radius:3px;min-height:44px;display:inline-flex;align-items:center}
+.links a.pri{background:var(--blue);color:#fff;border-color:var(--blue)}
+.hfoot{margin-top:clamp(48px,6vw,76px);padding:28px 0;text-align:center;font:15px/1.6 "EB Garamond",serif;color:var(--soft);border-top:1px solid var(--rule)}
+.hfoot a{color:inherit}
+@media(prefers-reduced-motion:reduce){.jst{transition:none}.jst.on{transform:none}}
+@media print{.slide,.dgroups,.sel,.jpath,.beyond,.method{display:none}details.all .tw{display:block}}
+</style>
+<meta name="description" content="Portrait of a Graduate: who a Kassem Institute learner becomes by 18, in mind, self, spirit, body, and the world, and how each of the twelve strands develops from age 2 to that portrait.">
+<link rel="canonical" href="https://kasseminstitute.github.io/graduate/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 132'%3E%3Cpath d='M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z' fill='%230a0a0a' stroke='%23d8b968' stroke-width='4'/%3E%3Ctext x='60' y='86' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='54' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kassem Institute">
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="Portrait of a Graduate | Kassem Institute">
+<meta property="og:description" content="Portrait of a Graduate: who a Kassem Institute learner becomes by 18, in mind, self, spirit, body, and the world, and how each of the twelve strands develops from age 2 to that portrait.">
+<meta property="og:url" content="https://kasseminstitute.github.io/graduate/">
+<meta property="og:image" content="https://kasseminstitute.github.io/img/share/graduate.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait of a Graduate: Who a Kassem learner becomes by 18. Kassem Institute crest on royal blue.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Portrait of a Graduate | Kassem Institute">
+<meta name="twitter:description" content="Portrait of a Graduate: who a Kassem Institute learner becomes by 18, in mind, self, spirit, body, and the world, and how each of the twelve strands develops from age 2 to that portrait.">
+<meta name="twitter:image" content="https://kasseminstitute.github.io/img/share/graduate.png">
+<style id="site-bar-css">
+.sitebar{background:#0a0a0a;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
+.sitebar .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;max-width:1180px;margin:0 auto;min-height:52px}
+.sitebar .home{font:700 18px "Cormorant SC",Georgia,serif;letter-spacing:.06em;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.sitebar .home svg{width:22px;height:24px}
+.sitebar ul{display:flex;gap:2px 20px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.sitebar ul a{font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.04em;color:#e9e4d4;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#d8b968;border-bottom-color:#d8b968}
+#terms td:nth-child(2),#privacy td:nth-child(2){white-space:normal}
+@media print{.sitebar{display:none}}
+</style>
+<style id="kassem-dark">@media (prefers-color-scheme:dark){:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
+<style id="kassem-theme">
+/* Kassem Institute: black and gold */
+::selection{background:#d8b968;color:#0a0a0a}
+body{background:var(--bg);text-rendering:optimizeLegibility;font-feature-settings:"liga","kern","onum"}
+/* Dark bands: deep black with a warm lamp-light glow, an engraved texture and a gold double frame */
+.hero,.cta{position:relative;isolation:isolate;
+ background:
+  repeating-linear-gradient(135deg,rgba(255,255,255,.014) 0 1px,transparent 1px 7px),
+  radial-gradient(80% 70% at 50% -10%,rgba(216,185,104,.16) 0%,rgba(216,185,104,0) 60%),
+  radial-gradient(90% 80% at 50% 0%,#24211b 0%,#121110 55%,#0a0a0a 100%) !important}
+.hero:before,.cta:before{content:"";position:absolute;inset:14px;border:1px solid rgba(216,185,104,.42);outline:1px solid rgba(216,185,104,.16);outline-offset:4px;pointer-events:none;z-index:-1}
+.hero{border-bottom:0 !important;box-shadow:inset 0 -1px 0 #b8902f,inset 0 -4px 0 #0a0a0a,inset 0 -5px 0 rgba(216,185,104,.55)}
+.cta{border-top:0 !important;box-shadow:inset 0 1px 0 #b8902f,inset 0 4px 0 #0a0a0a,inset 0 5px 0 rgba(216,185,104,.55)}
+.hero h1{letter-spacing:.015em;text-shadow:0 1px 0 rgba(0,0,0,.6),0 0 40px rgba(216,185,104,.12)}
+.hero .org,.cta .org{letter-spacing:.16em}
+.hero .crest{filter:drop-shadow(0 6px 18px rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(216,185,104,.18))}
+/* Gold as metal, not paint */
+.btn{background:linear-gradient(180deg,#ecd592 0%,#d8b968 45%,#b8902f 100%) !important;color:#0a0a0a !important;border-color:#b8902f !important;text-shadow:0 1px 0 rgba(255,255,255,.35);box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 6px 18px rgba(0,0,0,.25)}
+.btn:hover{filter:brightness(1.06)}
+/* Headings: black ink, gold small-caps eyebrows */
+
+.nav{background:color-mix(in srgb,var(--bg) 92%,transparent) !important;border-bottom:1px solid var(--rule)}
+.nav a:hover{color:var(--goldt) !important}
+/* Section rules become gold hairlines with a centred lozenge where pages use them */
+hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#b8902f,transparent)}
+/* Panels and cards on parchment, trimmed in gold */
+.msg{border-color:#b8902f !important}
+.card{background:linear-gradient(180deg,var(--panel),var(--bg)) !important;border-top:3px solid #b8902f !important}
+.card:hover,.card:focus-visible{box-shadow:0 14px 34px rgba(0,0,0,.14),0 0 0 1px rgba(184,144,47,.45) !important}
+/* Site bar: black lacquer with a double gold rule */
+.sitebar{background:linear-gradient(180deg,#141311,#0a0a0a) !important;border-bottom:1px solid #b8902f !important;box-shadow:0 3px 0 -2px #0a0a0a,0 4px 0 -2px rgba(216,185,104,.5)}
+.sitebar .home{color:#f3ead2 !important;letter-spacing:.1em}
+.sitebar ul a{color:#d9d0bb !important}
+.sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#e6c977 !important;border-bottom-color:#d8b968 !important}
+footer{border-top:1px solid #b8902f}
+@media (prefers-color-scheme:dark){.card{background:var(--panel) !important}}
+/* ---- Quality pass: cross-browser, mobile, accessibility ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{max-width:100%;height:auto}
+:focus-visible{outline:2px solid #d8b968;outline-offset:3px;border-radius:2px}
+.nav{-webkit-backdrop-filter:blur(8px);background:rgba(252,250,245,.94)}
+@supports (background:color-mix(in srgb,red 50%,blue)){.nav{background:color-mix(in srgb,var(--bg) 92%,transparent) !important}}
+.mail a{display:inline-block;padding:8px 0}
+.hfoot a,footer .cite a{display:inline-block;padding:12px 6px;margin:-12px -2px}
+@media (max-width:640px){.stages div,.codes span{font-size:13px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+@media (max-width:480px){.roles small{font-size:14px;line-height:1.3}.roles b{font-size:30px}.hero .org{letter-spacing:.09em;line-height:1.5}.hero:before,.cta:before{inset:8px}}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 16px;background:#d8b968;color:#0a0a0a;font:700 16px "Cormorant SC",Georgia,serif;text-decoration:none}
+.skip:focus{top:10px}
+.wrap:not(.band .wrap):not(.band.wrap){padding-inline:max(5vw,16px)}
+@media (max-width:560px){.bar{height:auto;min-height:58px}.bar div{writing-mode:vertical-rl;transform:rotate(180deg);padding:8px 0;font-size:12px;letter-spacing:.08em;min-height:74px}}
+/* Mobile menu: one tidy bar, links in a gold-ruled drawer */
+.sitebar .mtog{display:none}
+@media (max-width:820px){
+ .sitebar .in{flex-wrap:nowrap;min-height:58px}
+ .sitebar.js .mtog{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;background:transparent;border:1px solid rgba(216,185,104,.6);color:#e6c977;font:700 15px "Cormorant SC",Georgia,serif;letter-spacing:.12em;cursor:pointer;border-radius:0}
+ .sitebar.js .mtog i{display:block;width:16px;height:1px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor;transition:transform .2s}
+ .sitebar.js.open .mtog i{background:transparent;box-shadow:none}
+ .sitebar.js.open .mtog i:before,.sitebar.js.open .mtog i:after{content:"";position:absolute;width:16px;height:1px;background:currentColor;transform:rotate(45deg)}
+ .sitebar.js.open .mtog i:after{transform:rotate(-45deg)}
+ .sitebar.js .mtog i{position:relative}
+ .sitebar.js nav{position:absolute;left:0;right:0;top:100%;z-index:50;background:linear-gradient(180deg,#121110,#0a0a0a);border-bottom:1px solid #b8902f;box-shadow:0 18px 40px rgba(0,0,0,.45);display:none}
+ .sitebar.js.open nav{display:block}
+ .sitebar.js nav ul{flex-direction:column;gap:0;padding:6px max(5vw,16px) 14px}
+ .sitebar.js nav li+li{border-top:1px solid rgba(216,185,104,.2)}
+ .sitebar.js nav ul a{display:flex;min-height:50px;font-size:18px;border-bottom:0 !important}
+ .sitebar{position:relative}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="crest" viewBox="0 0 120 132">
+   <path d="M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z" fill="#0a0a0a" stroke="#d8b968" stroke-width="1.6"/>
+   <path d="M60 17 97 27v33c0 27-16 45-37 54-21-9-37-27-37-54V27z" fill="none" stroke="#d8b968" stroke-width="1"/>
+   <text x="60" y="84" text-anchor="middle" font-family="Cormorant SC,Georgia,serif" font-weight="700" font-size="46" fill="#ffffff">K</text>
+   <path d="M44 94h32" stroke="#d8b968" stroke-width="1.2"/>
+   <path fill="#d8b968" d="m60 30 2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/>
+   <g fill="#d8b968"><ellipse cx="10" cy="74" rx="2.6" ry="6" transform="rotate(-12 10 74)"/><ellipse cx="13" cy="88" rx="2.6" ry="6" transform="rotate(-28 13 88)"/><ellipse cx="20" cy="101" rx="2.6" ry="6" transform="rotate(-45 20 101)"/><ellipse cx="30" cy="112" rx="2.6" ry="6" transform="rotate(-60 30 112)"/><ellipse cx="110" cy="74" rx="2.6" ry="6" transform="rotate(12 110 74)"/><ellipse cx="107" cy="88" rx="2.6" ry="6" transform="rotate(28 107 88)"/><ellipse cx="100" cy="101" rx="2.6" ry="6" transform="rotate(45 100 101)"/><ellipse cx="90" cy="112" rx="2.6" ry="6" transform="rotate(60 90 112)"/></g>
+  </symbol>
+  <symbol id="dia" viewBox="0 0 14 14"><path d="M7 0 14 7 7 14 0 7z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a><header class="sitebar"><div class="in"><a class="home" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>Kassem Institute</a><button class="mtog" type="button" aria-expanded="false" aria-controls="sitenav"><i aria-hidden="true"></i>Menu</button><nav aria-label="Site" id="sitenav"><ul><li><a href="../method/">The Method</a></li><li><a href="../graduate/" aria-current="page">The Graduate</a></li><li><a href="../curriculum/">The Curriculum</a></li><li><a href="../founder/">The Founder</a></li><li><a href="../workbooks/">The Workbooks</a></li><li><a href="../library/">The Library</a></li><li><a href="../resources/">Resources</a></li></ul></nav></div></header>
+<main id="main">
+
+
+<header class="hero band g-hero">
+ <div class="wrap">
+  <svg class="crest" viewBox="0 0 120 132" role="img" aria-label="Kassem Institute crest"><use href="#crest"/></svg>
+  <div class="org">Kassem Institute · The aim of every lesson</div>
+  <h1>Portrait of a Graduate</h1>
+  <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
+  <div class="role">Who a Kassem learner becomes by 18</div>
+  <p class="lede">Every part of the curriculum serves one aim: self-mastery and developmental mastery in every part of life. This page shows the whole person the Institute works toward, and how each of the twelve strands grows, step by step, from age 2 to that portrait.</p>
+ </div>
+</header>
+
+<div class="mainc">
+<section class="sec" aria-labelledby="at18">
+ <div class="wrap">
+  <div class="ttl"><small>The portrait</small><h2 id="at18">At 18, a Kassem graduate</h2><p>Five domains of the person, developed together. A better student, and a better person.</p></div>
+  <div class="p18">
+   <div><small>Domain I</small><h3>Mind</h3><p>Reads, writes, and argues at university level; is fluent in mathematics through calculus and formal logic; thinks like a scientist; and knows the great ideas of history and philosophy.</p></div>
+   <div><small>Domain II</small><h3>Self</h3><p>Runs their own practice, keeps their commitments, manages their emotions, and builds strong, honest relationships.</p></div>
+   <div><small>Domain III</small><h3>Spirit</h3><p>Lives with presence, gratitude, and honesty, on a path they have examined and chosen.</p></div>
+   <div><small>Domain IV</small><h3>Body</h3><p>Is fit and strong, swims and plays sport with skill, and keeps lifelong habits of sleep, food, and movement.</p></div>
+   <div><small>Domain V</small><h3>Creation and the World</h3><p>Plays an instrument, makes art, builds with tools and code, leads, serves, and manages money wisely.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="journey">
+ <div class="wrap">
+  <div class="ttl"><small>The journey</small><h2 id="journey">Follow any strand from age 2 to 18</h2><p>Choose a strand, then move along the path to see how it develops, stage by stage, toward the portrait.</p></div>
+  <div class="ex">
+   <div class="dgroups" id="groups" role="group" aria-label="Choose a strand"></div>
+   <div class="sel" aria-live="polite"><small id="sDom"></small><h3 id="sName"></h3><p id="sAlb"></p></div>
+   <div class="slide">
+    <input type="range" id="rng" min="0" max="3" step="1" value="3" aria-label="Stage of development" aria-valuetext="">
+    <div class="stops" id="stops"></div>
+   </div>
+   <div class="jpath" id="path"></div>
+   <p class="beyond" id="beyond"></p>
+   <p class="method">At every stage, each skill passes through the same four steps, Foundation, Developing, Mastery, and Excellence, and moves on only at 90% on two separate days.</p>
+  </div>
+  <details class="all">
+   <summary>See all twelve strands on one table</summary>
+   <div class="tw"><table><thead><tr><th scope="col">Strand</th><th scope="col">Ages 2 to 4</th><th scope="col">Ages 5 to 11</th><th scope="col">Ages 12 to 17</th><th scope="col">At 18</th></tr></thead><tbody id="tb"></tbody></table></div>
+  </details>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="arc">
+ <div class="wrap">
+  <div class="ttl"><small>The developmental arc</small><h2 id="arc">How the whole person grows</h2><p>The strands rise together. Each stage builds the foundations the next one needs.</p></div>
+  <div class="arc">
+   <div><small>Ages 2 to 4 · Intro 1 to Pre-K</small><h3>Foundations</h3><p>The language explosion, movement, the senses, routines, and first self-control, all through guided play. The strands blend into one rich day.</p></div>
+   <div><small>Ages 5 to 11 · Kindergarten to Grade 6</small><h3>Fluency</h3><p>Fluent reading and arithmetic, habits, and friendship skills. From Grade 1 each strand becomes its own subject, and the first essays and science fairs begin.</p></div>
+   <div><small>Ages 12 to 17 · Grades 7 to 12</small><h3>Depth</h3><p>Algebra to calculus, the sciences by discipline, debate, whole foundational books, research, and real projects in the world.</p></div>
+   <div><small>At 18 · The graduate</small><h3>Mastery and beyond</h3><p>A defended thesis, an enterprise project, university courses, and a person who can run their own practice for life.</p></div>
+  </div>
+  <div class="links">
+   <a class="pri" href="../curriculum/">Study the full curriculum</a>
+   <a href="../method/">The Kassem Method</a>
+   <a href="mailto:sohaibkassem2@gmail.com?subject=Consultation%20request">Book a consultation</a>
+  </div>
+ </div>
+</section>
+<section class="sec" aria-labelledby="refs" style="padding-top:40px">
+ <div class="wrap" style="font:16px/1.55 'EB Garamond',serif">
+  <h2 id="refs" style="font:600 28px 'Cormorant Garamond',serif;color:var(--head);margin-bottom:10px">References</h2>
+  <p style="padding-left:2em;text-indent:-2em;margin:0 0 8px">Clason, G. S. (2002). <i>The richest man in Babylon</i>. Berkley. (Original work published 1926)</p>
+  <p style="padding-left:2em;text-indent:-2em;margin:0 0 8px">Kassem Institute. (2026). <i>The Kassem Institute curriculum</i>. https://kasseminstitute.github.io/curriculum/</p>
+  <p style="padding-left:2em;text-indent:-2em;margin:0 0 8px">Lencioni, P. (2022). <i>The 6 types of working genius: A better way to understand your gifts, your frustrations, and your team</i>. Matt Holt Books.</p>
+ </div>
+</section>
+</div>
+
+</main>
+<footer class="hfoot"><div class="wrap">© 2026 Kassem Institute. All rights reserved. · <a href="../library/#terms">Terms of sale</a> · <a href="../library/#privacy">Privacy</a></div></footer>
+
+<script>
+const STAGES=[['Ages 2 to 4','Intro 1 to Pre-K','Foundations'],['Ages 5 to 11','Kindergarten to Grade 6','Fluency'],['Ages 12 to 17','Grades 7 to 12','Depth'],['At 18','The graduate','The portrait']];
+const S=[
+ ['Mind',1,'Language, Literature and Rhetoric','English Language Arts and Literature',
+  'Daily read-alouds, vocabulary, rhymes, conversation, and sound games, then phonics.',
+  'Phonics to fluency, grammar, copywork to composition, narration, and recitation; the five-paragraph essay.',
+  'Literary analysis, essays, research writing, rhetoric, debate, and public speaking.',
+  'Reads, writes, and argues at university level, and defends a research thesis of 8,000 to 10,000 words before an outside panel.',
+  'A memorized canon of poetry and speeches, and the classical grammar, logic, and rhetoric sequence.'],
+ ['Mind',2,'Mathematics and Logic','Mathematics, Math 10 to 31',
+  'Counting, shapes, patterns, sorting, and more and less.',
+  'Number sense, arithmetic fluency, fractions, geometry, pre-algebra, and logic puzzles.',
+  'Algebra, proofs, functions, calculus, statistics, and formal logic.',
+  'Is fluent in mathematics through calculus and formal logic.',
+  'Montessori materials, mental math, contests, and acceleration to university courses.'],
+ ['Mind',3,'Science and Nature','Science, Biology, Chemistry, Physics',
+  'Nature walks, the senses, animals, weather, and cause and effect.',
+  'Observation journals, experiments, and earth, life, and physical science; a science fair every year from Grade 3.',
+  'Lab sciences by discipline, the scientific method, and independent research.',
+  'Thinks like a scientist, and has designed and carried out an original study.',
+  'Edge.org science texts, field work, and a science fair project every year from Grade 3.'],
+ ['Mind',4,'Humanities and Philosophy','Social Studies',
+  'Family, community, seasons, and maps of home.',
+  'History as a story from ancient to modern, geography, civics, and philosophy discussions for children.',
+  'World and Canadian history, economics, government, philosophy, and the great ideas.',
+  'Knows the great ideas of history and philosophy, and can weigh them in their own argument.',
+  'A chronological history cycle, primary sources, Socratic seminars, and the Edge Annual Questions from Grade 7.'],
+ ['Self',5,'Learning to Learn','Supports every Alberta subject',
+  'Short focus games, and repeating and remembering songs and routines.',
+  'Attention training, memory techniques, self-testing, and keeping a practice log.',
+  'Study planning, deliberate practice, spaced review run by the learner, and exam strategy.',
+  'Runs their own practice: plans, practises, checks, and reviews without being told.',
+  'The learner is taught the Kassem Method itself, so they can run it on themselves for life.'],
+ ['Self',6,'Character and Self-Mastery','Wellness and citizenship outcomes',
+  'Patience, sharing, tidying up, finishing what was started, and virtue stories.',
+  'Habits, goal setting, resilience, delayed gratification, and a weekly self-review.',
+  'Discipline systems, long-term goals, journaling, and mentoring others.',
+  'Keeps their commitments, and directs their own habits toward long-term goals.',
+  'The Master Key Society texts, adapted by age.'],
+ ['Self',7,'Emotional Intelligence and Relationships','Physical Education and Wellness, CALM',
+  'Naming feelings, calming with help, taking turns, and saying sorry.',
+  'Empathy, listening, friendship skills, solving conflicts, and teamwork.',
+  'Communication, negotiation, and leading and supporting teams.',
+  'Manages their emotions, and builds strong, honest relationships.',
+  'Working Genius roles in every team project (Lencioni, 2022).'],
+ ['Spirit',8,'Spiritual Development','Supports Wellness and citizenship outcomes',
+  'Quiet moments of presence, gratitude and remembrance, and kindness to all creation.',
+  'Daily stillness, honesty and forgiveness practice, and stories of harmony across traditions.',
+  'Reflection writing, examining what was inherited, and service.',
+  'Lives with presence, gratitude, and honesty, on a path they have examined and chosen.',
+  'The Yashruti Path, woven through every stage: invited, never compelled.'],
+ ['Body',9,'Body, Health and Movement','Physical Education and Wellness, CALM',
+  'Running, climbing, balance, swimming, and sleep and meal routines.',
+  'Sport skills, swimming, gymnastics, a martial art, nutrition, and safety.',
+  'Fitness training, team sport, health science, and recovery.',
+  'Is fit and strong, swims and plays sport with skill, and keeps lifelong habits of sleep, food, and movement.',
+  'Outdoor time every day, with sleep and nutrition treated as part of training.'],
+ ['Creation and the World',10,'Arts and Music','Fine Arts: Music, Art, Drama',
+  'Singing, rhythm, drawing, painting, and clay.',
+  'An instrument, drawing technique, art history, and drama.',
+  'An advanced instrument or ensemble, a portfolio, and composition.',
+  'Plays an instrument and makes art with skill and a voice of their own.',
+  'Daily music from age 2, and a featured composer and artist each month.'],
+ ['Creation and the World',11,'Making, Technology and Engineering','Career and Technology Foundations and Studies',
+  'Practical life: pouring, buttoning, cleaning up, and cooking with help.',
+  'Building, simple machines, block then text coding, and design projects.',
+  'Programming, robotics, engineering, AI literacy, and capstone builds.',
+  'Builds with tools and code, and uses technology as a tool, never a master.',
+  'Real projects with real tools.'],
+ ['Creation and the World',12,'Leadership, Service and Enterprise','Career and Life Management, Social Studies economics',
+  'Helping at home, and a coin jar for saving and giving.',
+  'Earning, saving, and giving; small business projects; and community service.',
+  'Financial literacy, investing basics, entrepreneurship, leading a team, and career exploration.',
+  'Leads, serves, and manages money wisely, with an enterprise project completed before graduation.',
+  'The Richest Man in Babylon (Clason, 1926/2002) and an enterprise project before graduation.']
+];
+const $=id=>document.getElementById(id);
+let cur=0,stage=3;
+const doms=[...new Set(S.map(s=>s[0]))];
+$('groups').innerHTML=doms.map(d=>`<div class="dg"><span>${d}</span><div class="chips">${S.map((s,i)=>s[0]==d?`<button type="button" data-i="${i}" aria-pressed="false"><b>${s[1]}</b>${s[2]}</button>`:'').join('')}</div></div>`).join('');
+$('stops').innerHTML=STAGES.map((s,i)=>`<button type="button" data-s="${i}" style="left:${i/3*100}%;transform:translateX(-${i/3*100}%)">${s[0]}</button>`).join('');
+function render(){
+ const s=S[cur];
+ document.querySelectorAll('.chips button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===cur));
+ $('sDom').textContent=`${s[0]} · Strand ${s[1]}`;$('sName').textContent=s[2];$('sAlb').textContent=`Alberta floor: ${s[3]}`;
+ $('path').innerHTML=STAGES.map((st,i)=>`<div class="jst${i===3?' grad':''}${i===stage?' on':''}" data-s="${i}"><small>${st[0]} · ${st[1]}</small><h4>${st[2]}</h4><p>${s[4+i]}</p></div>`).join('');
+ $('beyond').innerHTML=`<b>Beyond Alberta</b>${s[8]}`;
+ $('rng').value=stage;$('rng').setAttribute('aria-valuetext',STAGES[stage][0]+': '+s[4+stage]);
+ document.querySelectorAll('.stops button').forEach(b=>{if(+b.dataset.s===stage)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+}
+$('groups').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;render()}});
+$('rng').addEventListener('input',e=>{stage=+e.target.value;render()});
+$('stops').addEventListener('click',e=>{const b=e.target.closest('button');if(b){stage=+b.dataset.s;render()}});
+$('path').addEventListener('click',e=>{const d=e.target.closest('.jst');if(d){stage=+d.dataset.s;render()}});
+$('tb').innerHTML=S.map(s=>`<tr><th scope="row">${s[1]}. ${s[2]}</th><td>${s[4]}</td><td>${s[5]}</td><td>${s[6]}</td><td class="g">${s[7]}</td></tr>`).join('');
+render();
+</script>
+<script>(()=>{const b=document.querySelector('.sitebar');if(!b)return;const t=b.querySelector('.mtog');b.classList.add('js');
+t.addEventListener('click',()=>{const o=b.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false');t.focus()}});
+document.addEventListener('click',e=>{if(!b.contains(e.target)&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false')}});})();</script>
+</body>
+</html>
