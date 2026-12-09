@@ -243,6 +243,15 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .refs li{padding-left:2em;text-indent:-2em;margin-bottom:10px;font:16px/1.55 "EB Garamond",serif;overflow-wrap:anywhere}
 .hfoot{padding:28px 0;text-align:center;font:15px/1.6 "EB Garamond",serif;color:var(--soft);border-top:1px solid var(--rule)}
 .hfoot a{color:inherit}
+.guide{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;margin:34px auto 28px;max-width:900px;padding:clamp(20px,3vw,32px);border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;background:var(--panel)}
+.guide img{width:100%;height:auto;border:1px solid var(--rule);box-shadow:0 16px 34px rgba(0,0,0,.18);transform:rotate(-1.5deg)}
+.guide small{display:block;font:700 15px "Cormorant SC",serif;letter-spacing:.12em;color:var(--goldt)}
+.guide h3{font:600 clamp(26px,3vw,34px)/1.1 "Cormorant Garamond",serif;color:var(--head);margin:4px 0 10px}
+.guide p{margin:0 0 16px;color:var(--ink)}
+.guide .gnote{margin:12px 0 0;font:italic 15px/1.5 "EB Garamond",serif;color:var(--soft)}
+.gbtn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:var(--gl);color:var(--deep);font:700 18px "Cormorant SC",serif;text-decoration:none;border:1px solid var(--gold);outline:1px solid rgba(216,185,104,.5);outline-offset:4px}
+.gbtn[aria-disabled=true]{background:transparent;color:var(--goldt);border-style:dashed;outline:0;cursor:default}
+@media(max-width:640px){.guide{grid-template-columns:1fr;text-align:center}.guide img{max-width:240px;margin:0 auto}}
 </style>
 <meta name="description" content="The Kassem Method: a holistic system of human development for better students and better people. Teach briefly, practise abundantly, prove mastery twice, and carry every skill to Excellence, across mind, self, spirit, body, and the world.">
 <link rel="canonical" href="https://kasseminstitute.github.io/method/">
@@ -509,6 +518,16 @@ img{max-width:100%;height:auto}
    <li><b>Check it on two days a week apart.</b> If your child gets 9 of 10 alone both times, it is mastered. Bring it back now and then so it stays.</li>
    <li><b>Carry it further.</b> Ask your child to use it somewhere new, make something with it, or teach it to you.</li>
   </ol>
+  <div class="guide" id="guide">
+   <img src="img/method-at-home-preview.jpg" width="520" height="673" alt="The Kassem Method at Home: a one-page printable guide with the four movements, five steps, the twenty-minute session, the ten rules, and a mastery tracker." loading="lazy">
+   <div>
+    <small>Free one-page guide</small>
+    <h3>The Kassem Method at Home</h3>
+    <p>The whole method on one printable page: the four movements, five steps to start tonight, the twenty-minute session, the ten rules, praise that builds the mind, and a mastery tracker to fill in.</p>
+    <a class="gbtn" id="mahBtn" href="#guide" aria-disabled="true">Free guide opens soon</a>
+    <p class="gnote">Free. Enter your email and the PDF arrives in minutes, in US Letter and A4. Updates from the Institute only if you tick the box at checkout.</p>
+   </div>
+  </div>
   <div class="links">
    <a class="pri" href="../curriculum/">Study the full curriculum</a>
    <a href="../workbooks/">See the workbooks</a>
@@ -541,6 +560,12 @@ img{max-width:100%;height:auto}
 
 </main>
 <footer class="hfoot"><div class="wrap">© 2026 Kassem Institute. All rights reserved. · <a href="../library/#terms">Terms of sale</a> · <a href="../library/#privacy">Privacy</a></div></footer>
+<script>
+/* Free "Method at home" guide: paste the Payhip free-product link between the quotes to switch the button on. */
+const METHOD_AT_HOME_URL = '';
+(()=>{const b=document.getElementById('mahBtn');if(!b||!METHOD_AT_HOME_URL)return;
+b.href=METHOD_AT_HOME_URL;b.removeAttribute('aria-disabled');b.textContent='Get the free guide';b.target='_blank';b.rel='noopener';})();
+</script>
 <script>(()=>{const b=document.querySelector('.sitebar');if(!b)return;const t=b.querySelector('.mtog');b.classList.add('js');
 t.addEventListener('click',()=>{const o=b.classList.toggle('open');t.setAttribute('aria-expanded',o)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false');t.focus()}});
