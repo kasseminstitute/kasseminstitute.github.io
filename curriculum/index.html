@@ -61,6 +61,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 @media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
 @media(max-width:1100px){.nav{justify-content:flex-start}}
 .body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:start}
+.brief{margin:0 0 34px}
+.brief h2{font:700 20px "Cormorant SC",serif;color:var(--goldt);text-align:center;margin:0 0 4px}
+.brief>p{text-align:center;color:var(--soft);font:italic 17px/1.45 "EB Garamond",serif;margin:0 0 16px}
+.brief ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.brief a{display:flex;flex-direction:column;gap:4px;height:100%;padding:16px 18px;background:var(--panel);border:1px solid var(--rule);border-top:2px solid var(--gold);text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.brief a:hover,.brief a:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.13)}
+.brief small{font:700 13px "Cormorant SC",serif;letter-spacing:.08em;color:var(--goldt)}
+.brief b{font:600 21px/1.2 "Cormorant Garamond",serif;color:var(--head)}
+.brief span{font-size:16px;line-height:1.45;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.brief a{transition:none}.brief a:hover{transform:none}}
 .msg{margin:0 0 34px;padding:clamp(22px,3vw,34px);background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-7px}
 .msg h2{font:700 20px "Cormorant SC",serif;color:var(--goldt);margin-bottom:14px;text-align:center}
 .diff{list-style:none;margin:0;padding:0}
@@ -304,6 +314,12 @@ img{max-width:100%;height:auto}
 
 <div class="band"><div class="wrap body">
  <div class="mainc">
+  <section class="brief" aria-labelledby="brief-h">
+   <h2 id="brief-h">The curriculum in brief</h2>
+   <p>Six facts to know before you read on. Each opens its full section.</p>
+   <ul><li><a href="#strands"><small>The whole person</small><b>Twelve strands, five domains</b><span>Mind, self, spirit, body, and the world, every week at every level.</span></a></li><li><a href="#levels"><small>The path</small><b>Sixteen levels</b><span>Intro 1 to Grade 12, one level a year, each built on mastery of the last.</span></a></li><li><a href="#mastery"><small>The bar</small><b>90%, twice</b><span>Mastered means 90% on two separate checks at least a week apart.</span></a></li><li><a href="#practice"><small>The method</small><b>More reps, more success</b><span>Short, frequent practice at a high success rate, every day.</span></a></li><li><a href="#alberta"><small>The floor</small><b>Alberta, then beyond</b><span>Every provincial outcome secured at the right age, then carried to Excellence.</span></a></li><li><a href="#writing"><small>The summit</small><b>The Kassem Thesis</b><span>An 8,000 to 10,000 word research thesis, defended in Grade 12 before an outside panel.</span></a></li></ul>
+  </section>
+
   <section class="msg" aria-labelledby="apart">
    <h2 id="apart">What sets the Institute apart</h2>
    <ul class="diff">
