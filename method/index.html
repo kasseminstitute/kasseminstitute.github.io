@@ -15,7 +15,7 @@
    COLOUR royal blue field, white paper, restrained gold for rules and marks only
    TYPE Cormorant Garamond and Cormorant SC display + EB Garamond text
    LAYOUT centred crest and title, staircase full width beneath; chapters left with framed At a Glance right; phone stacks */
-:root{color-scheme:light dark;--bg:light-dark(#fcfaf5,#0b0a09);--ink:light-dark(#151412,#ebe8e1);--soft:light-dark(#5d574c,#b3ab9a);--rule:light-dark(#e6dfcf,#2f2a21);--panel:light-dark(#f6f2e8,#15130f);--blue:#151412;--deep:#0a0a0a;--gold:#b8902f;--gl:#d8b968;--head:light-dark(#151412,#e0c27a);--goldt:light-dark(#8c6a1c,#d8b968)}
+:root{color-scheme:light dark;--bg:#fcfaf5;--ink:#151412;--soft:#5d574c;--rule:#e6dfcf;--panel:#f6f2e8;--blue:#151412;--deep:#0a0a0a;--gold:#b8902f;--gl:#d8b968;--head:#151412;--goldt:#7a5c15}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 *{font-variant-numeric:lining-nums !important}
@@ -273,6 +273,7 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 #terms td:nth-child(2),#privacy td:nth-child(2){white-space:normal}
 @media print{.sitebar{display:none}}
 </style>
+<style id="kassem-dark">@media (prefers-color-scheme:dark){:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
 <style id="kassem-theme">
 /* Kassem Institute: black and gold */
 ::selection{background:#d8b968;color:#0a0a0a}
@@ -293,7 +294,7 @@ body{background:var(--bg);text-rendering:optimizeLegibility;font-feature-setting
 .btn{background:linear-gradient(180deg,#ecd592 0%,#d8b968 45%,#b8902f 100%) !important;color:#0a0a0a !important;border-color:#b8902f !important;text-shadow:0 1px 0 rgba(255,255,255,.35);box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 6px 18px rgba(0,0,0,.25)}
 .btn:hover{filter:brightness(1.06)}
 /* Headings: black ink, gold small-caps eyebrows */
-h2,h3{color:var(--head)}
+
 .nav{background:color-mix(in srgb,var(--bg) 92%,transparent) !important;border-bottom:1px solid var(--rule)}
 .nav a:hover{color:var(--goldt) !important}
 /* Section rules become gold hairlines with a centred lozenge where pages use them */
@@ -309,6 +310,38 @@ hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#b8902f,tran
 .sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#e6c977 !important;border-bottom-color:#d8b968 !important}
 footer{border-top:1px solid #b8902f}
 @media (prefers-color-scheme:dark){.card{background:var(--panel) !important}}
+/* ---- Quality pass: cross-browser, mobile, accessibility ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{max-width:100%;height:auto}
+:focus-visible{outline:2px solid #d8b968;outline-offset:3px;border-radius:2px}
+.nav{-webkit-backdrop-filter:blur(8px);background:rgba(252,250,245,.94)}
+@supports (background:color-mix(in srgb,red 50%,blue)){.nav{background:color-mix(in srgb,var(--bg) 92%,transparent) !important}}
+.mail a{display:inline-block;padding:8px 0}
+.hfoot a,footer .cite a{display:inline-block;padding:12px 6px;margin:-12px -2px}
+@media (max-width:640px){.stages div,.codes span{font-size:13px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+@media (max-width:480px){.roles small{font-size:14px;line-height:1.3}.roles b{font-size:30px}.hero .org{letter-spacing:.09em;line-height:1.5}.hero:before,.cta:before{inset:8px}}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 16px;background:#d8b968;color:#0a0a0a;font:700 16px "Cormorant SC",Georgia,serif;text-decoration:none}
+.skip:focus{top:10px}
+.wrap:not(.band .wrap):not(.band.wrap){padding-inline:max(5vw,16px)}
+@media (max-width:560px){.bar{height:auto;min-height:58px}.bar div{writing-mode:vertical-rl;transform:rotate(180deg);padding:8px 0;font-size:12px;letter-spacing:.08em;min-height:74px}}
+/* Mobile menu: one tidy bar, links in a gold-ruled drawer */
+.sitebar .mtog{display:none}
+@media (max-width:820px){
+ .sitebar .in{flex-wrap:nowrap;min-height:58px}
+ .sitebar.js .mtog{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;background:transparent;border:1px solid rgba(216,185,104,.6);color:#e6c977;font:700 15px "Cormorant SC",Georgia,serif;letter-spacing:.12em;cursor:pointer;border-radius:0}
+ .sitebar.js .mtog i{display:block;width:16px;height:1px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor;transition:transform .2s}
+ .sitebar.js.open .mtog i{background:transparent;box-shadow:none}
+ .sitebar.js.open .mtog i:before,.sitebar.js.open .mtog i:after{content:"";position:absolute;width:16px;height:1px;background:currentColor;transform:rotate(45deg)}
+ .sitebar.js.open .mtog i:after{transform:rotate(-45deg)}
+ .sitebar.js .mtog i{position:relative}
+ .sitebar.js nav{position:absolute;left:0;right:0;top:100%;z-index:50;background:linear-gradient(180deg,#121110,#0a0a0a);border-bottom:1px solid #b8902f;box-shadow:0 18px 40px rgba(0,0,0,.45);display:none}
+ .sitebar.js.open nav{display:block}
+ .sitebar.js nav ul{flex-direction:column;gap:0;padding:6px max(5vw,16px) 14px}
+ .sitebar.js nav li+li{border-top:1px solid rgba(216,185,104,.2)}
+ .sitebar.js nav ul a{display:flex;min-height:50px;font-size:18px;border-bottom:0 !important}
+ .sitebar{position:relative}
+}
 </style>
 </head>
 <body>
@@ -325,7 +358,8 @@ footer{border-top:1px solid #b8902f}
   <symbol id="dia" viewBox="0 0 14 14"><path d="M7 0 14 7 7 14 0 7z" fill="currentColor"/></symbol>
  </defs>
 </svg>
-<header class="sitebar" aria-label="Kassem Institute"><div class="in"><a class="home" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>Kassem Institute</a><nav aria-label="Site"><ul><li><a href="../method/" aria-current="page">The Method</a></li><li><a href="../curriculum/">The Curriculum</a></li><li><a href="../founder/">The Founder</a></li><li><a href="../workbooks/">The Workbooks</a></li><li><a href="../library/">The Library</a></li><li><a href="../resources/">Resources</a></li></ul></nav></div></header>
+<a class="skip" href="#main">Skip to content</a><header class="sitebar"><div class="in"><a class="home" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>Kassem Institute</a><button class="mtog" type="button" aria-expanded="false" aria-controls="sitenav"><i aria-hidden="true"></i>Menu</button><nav aria-label="Site" id="sitenav"><ul><li><a href="../method/" aria-current="page">The Method</a></li><li><a href="../curriculum/">The Curriculum</a></li><li><a href="../founder/">The Founder</a></li><li><a href="../workbooks/">The Workbooks</a></li><li><a href="../library/">The Library</a></li><li><a href="../resources/">Resources</a></li></ul></nav></div></header>
+<main id="main">
 
 
 <header class="hero band m-hero">
@@ -341,7 +375,7 @@ footer{border-top:1px solid #b8902f}
  </div>
 </header>
 
-<main>
+<div class="mainc">
 <section class="sec" aria-labelledby="total">
  <div class="wrap">
   <div class="ttl"><small>The aim</small><h2 id="total">Total development, in five domains at once</h2><p>Schooling often develops only a narrow slice of the child. The Kassem Method develops every domain of the person together, every week, from age 2 to the end of Grade 12, because each one strengthens the others.</p></div>
@@ -503,8 +537,13 @@ footer{border-top:1px solid #b8902f}
   </ol>
  </div>
 </section>
-</main>
+</div>
 
+</main>
 <footer class="hfoot"><div class="wrap">© 2026 Kassem Institute. All rights reserved. · <a href="../library/#terms">Terms of sale</a> · <a href="../library/#privacy">Privacy</a></div></footer>
+<script>(()=>{const b=document.querySelector('.sitebar');if(!b)return;const t=b.querySelector('.mtog');b.classList.add('js');
+t.addEventListener('click',()=>{const o=b.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false');t.focus()}});
+document.addEventListener('click',e=>{if(!b.contains(e.target)&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false')}});})();</script>
 </body>
 </html>
