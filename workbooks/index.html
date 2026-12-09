@@ -15,7 +15,7 @@
    COLOUR royal blue field, white paper, restrained gold for rules and marks only
    TYPE Cormorant Garamond and Cormorant SC display + EB Garamond text
    LAYOUT centred crest and title, staircase beneath; chapters left with framed At a Glance right; phone stacks */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1117);--ink:light-dark(#1a1c22,#ebe8e1);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#e4e1d8,#2a2e35);--panel:light-dark(#f6f7fa,#141922);--blue:#1b3f78;--deep:#102a52;--gold:#b8902f;--gl:#d8b968;--head:light-dark(#1b3f78,#a9c4ec);--goldt:light-dark(#8c6a1c,#d8b968)}
+:root{color-scheme:light dark;--bg:light-dark(#fcfaf5,#0b0a09);--ink:light-dark(#151412,#ebe8e1);--soft:light-dark(#5d574c,#b3ab9a);--rule:light-dark(#e6dfcf,#2f2a21);--panel:light-dark(#f6f2e8,#15130f);--blue:#151412;--deep:#0a0a0a;--gold:#b8902f;--gl:#d8b968;--head:light-dark(#151412,#e0c27a);--goldt:light-dark(#8c6a1c,#d8b968)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 *{font-variant-numeric:lining-nums !important}
@@ -26,7 +26,7 @@ p{margin:0 0 1em}
 a{color:var(--head)}
 .band{padding-block:clamp(34px,5vw,76px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
-.hero{background:radial-gradient(90% 70% at 50% 0%,#24508f 0%,var(--blue) 45%,var(--deep) 100%);color:#fff;text-align:center;border-bottom:1px solid var(--gold)}
+.hero{background:radial-gradient(90% 70% at 50% 0%,#2b2720 0%,var(--blue) 45%,var(--deep) 100%);color:#fff;text-align:center;border-bottom:1px solid var(--gold)}
 .crest{width:clamp(84px,10vw,112px);height:auto;margin:0 auto 14px;display:block}
 .org{font:700 clamp(15px,1.6vw,18px)/1 "Cormorant SC",serif;letter-spacing:.04em;color:var(--gl)}
 .hero h1{font:600 clamp(44px,6.6vw,86px)/1 "Cormorant SC",serif;letter-spacing:.01em;margin:14px 0 6px}
@@ -35,23 +35,23 @@ a{color:var(--head)}
 .orn:after{background:linear-gradient(90deg,var(--gl),transparent)}
 .orn svg{width:14px;height:14px}
 .role{font:italic 500 clamp(21px,2.6vw,28px)/1.2 "Cormorant Garamond",serif;color:#f1eee6}
-.lede{max-width:60ch;margin:18px auto 0;font-size:clamp(18px,1.7vw,20px);color:#e3e9f3}
+.lede{max-width:60ch;margin:18px auto 0;font-size:clamp(18px,1.7vw,20px);color:#ede6d6}
 .roles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;margin-top:22px}
 .roles div{padding:4px 30px;border-left:1px solid rgba(216,185,104,.5);text-align:center}
 .roles div:first-child{border-left:0}
 .roles b{display:block;font:600 clamp(34px,4vw,44px)/1 "Cormorant Garamond",serif;color:#fff}
-.roles small{font:italic 16px/1.3 "EB Garamond",serif;color:#c9d6ea}
-.path{margin-top:clamp(32px,4vw,52px);text-align:left;border:1px solid rgba(216,185,104,.55);outline:1px solid rgba(216,185,104,.25);outline-offset:5px;padding:20px clamp(12px,2.4vw,28px) 16px;background:rgba(5,18,40,.25)}
+.roles small{font:italic 16px/1.3 "EB Garamond",serif;color:#cfc5ae}
+.path{margin-top:clamp(32px,4vw,52px);text-align:left;border:1px solid rgba(216,185,104,.55);outline:1px solid rgba(216,185,104,.25);outline-offset:5px;padding:20px clamp(12px,2.4vw,28px) 16px;background:rgba(0,0,0,.25)}
 .ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:14px}
 .ph h2{font:700 clamp(22px,2.4vw,28px) "Cormorant SC",serif;color:var(--gl)}
-.ph span{font:italic 15px "EB Garamond",serif;color:#c9d6ea}
+.ph span{font:italic 15px "EB Garamond",serif;color:#cfc5ae}
 .stairs,.codes,.stages{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:clamp(2px,.5vw,6px)}
 .stairs{align-items:end;height:clamp(150px,20vw,210px)}
-.st{position:relative;border:1px solid rgba(216,185,104,.7);border-bottom:0;background:linear-gradient(180deg,rgba(120,160,220,.34),rgba(36,80,143,.12));height:var(--h)}
+.st{position:relative;border:1px solid rgba(216,185,104,.7);border-bottom:0;background:linear-gradient(180deg,rgba(216,185,104,.20),rgba(216,185,104,.12));height:var(--h)}
 .st:before{content:"";position:absolute;left:50%;top:-6px;width:9px;height:9px;margin-left:-4.5px;background:var(--gl);transform:rotate(45deg);box-shadow:0 0 0 2px var(--deep)}
 .codes{border-top:1px solid var(--gl);padding-top:6px;font:600 clamp(12px,1.4vw,16px)/1 "Cormorant Garamond",serif;color:#fff;text-align:center}
 .stages{margin-top:10px}
-.stages div{border-top:1px solid rgba(216,185,104,.5);padding-top:5px;text-align:center;font:italic 14px/1.25 "EB Garamond",serif;color:#c9d6ea}
+.stages div{border-top:1px solid rgba(216,185,104,.5);padding-top:5px;text-align:center;font:italic 14px/1.25 "EB Garamond",serif;color:#cfc5ae}
 .stages b{display:block;font:700 15px/1.15 "Cormorant SC",serif;font-style:normal;color:#fff}
 @media(prefers-reduced-motion:no-preference){.st{animation:rise 1s ease-out both}@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}}
 .nav{display:flex;justify-content:center;gap:4px 22px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px)}
@@ -124,14 +124,14 @@ aside ul{list-style:none;margin:0;padding:0}
 aside li{padding:9px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4}
 aside li b{display:block;font:600 18px/1.25 "Cormorant Garamond",serif}
 aside li span{color:var(--soft);font-style:italic}
-.cta{background:radial-gradient(90% 120% at 50% 0%,#24508f,var(--deep));color:#fff;border-top:1px solid var(--gold)}
+.cta{background:radial-gradient(90% 120% at 50% 0%,#2b2720,var(--deep));color:#fff;border-top:1px solid var(--gold)}
 .cgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:stretch}
-.adm{border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;padding:clamp(24px,3.5vw,40px);background:rgba(5,18,40,.25)}
+.adm{border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;padding:clamp(24px,3.5vw,40px);background:rgba(0,0,0,.25)}
 .adm .org{display:block;margin-bottom:10px}
 .cta h2{font-size:clamp(30px,3.6vw,44px)}
-.cta p{max-width:52ch;margin:12px 0 0;color:#e3e9f3}
+.cta p{max-width:52ch;margin:12px 0 0;color:#ede6d6}
 .steps{list-style:none;margin:18px 0 20px;padding:0;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid rgba(216,185,104,.35);color:#e3e9f3;font-size:17px;line-height:1.45}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid rgba(216,185,104,.35);color:#ede6d6;font-size:17px;line-height:1.45}
 .steps li:before{content:counter(s,upper-roman);font:600 20px/1.2 "Cormorant Garamond",serif;color:var(--gl);text-align:right}
 .steps b{font:600 19px "Cormorant Garamond",serif;color:#fff}
 .mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding-top:16px;border-top:1px solid var(--gl)}
@@ -157,7 +157,7 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .gal{margin-top:8px}
 .gtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:thin}
 .gtrack figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start}
-.gtrack img{display:block;width:100%;height:auto;border:1px solid var(--gold);box-shadow:0 10px 28px rgba(16,42,82,.18);background:#fff}
+.gtrack img{display:block;width:100%;height:auto;border:1px solid var(--gold);box-shadow:0 10px 28px rgba(0,0,0,.18);background:#fff}
 .gtrack figcaption{font:italic 16px/1.4 "EB Garamond",serif;color:var(--soft);margin-top:10px}
 .gtrack figcaption b{font:700 17px "Cormorant SC",serif;font-style:normal;color:var(--head);margin-right:6px}
 .gctl{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
@@ -182,9 +182,9 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .way p{font-size:16px;line-height:1.45;color:var(--soft);margin-bottom:14px}
 .way .pr{margin-top:auto;padding-top:10px;border-top:1px solid var(--gold);font:italic 15px "EB Garamond",serif;color:var(--soft)}
 .way .pr b{display:block;font:600 30px/1.1 "Cormorant Garamond",serif;font-style:normal;color:var(--ink);white-space:nowrap}
-.fband{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:18px 22px;background:radial-gradient(90% 140% at 50% 0%,#24508f,var(--deep));color:#fff;border:1px solid var(--gold)}
+.fband{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:18px 22px;background:radial-gradient(90% 140% at 50% 0%,#2b2720,var(--deep));color:#fff;border:1px solid var(--gold)}
 .fband b{font:700 20px "Cormorant SC",serif;color:var(--gl)}
-.fband span{color:#e3e9f3;font-size:16px}
+.fband span{color:#ede6d6;font-size:16px}
 .fband strong{font:600 28px "Cormorant Garamond",serif;white-space:nowrap;margin-right:16px}
 .wcta{display:flex;justify-content:center;gap:14px;margin-top:20px;flex-wrap:wrap}
 .btn2{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:1px solid var(--gold);color:var(--head);font:700 18px "Cormorant SC",serif;text-decoration:none}
@@ -194,8 +194,8 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 </style>
 <meta name="description" content="The Kassem Mastery Workbooks: 209 original volumes, a workbook for every strand at every level, each climbing from Foundation to a measured gate of mastery.">
 <link rel="canonical" href="https://kasseminstitute.github.io/workbooks/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 132'%3E%3Cpath d='M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z' fill='%23102a52' stroke='%23d8b968' stroke-width='4'/%3E%3Ctext x='60' y='86' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='54' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#102a52">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 132'%3E%3Cpath d='M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z' fill='%230a0a0a' stroke='%23d8b968' stroke-width='4'/%3E%3Ctext x='60' y='86' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='54' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0a0a0a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kassem Institute">
 <meta property="og:locale" content="en_CA">
@@ -211,7 +211,7 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 <meta name="twitter:description" content="The Kassem Mastery Workbooks: 209 original volumes, a workbook for every strand at every level, each climbing from Foundation to a measured gate of mastery.">
 <meta name="twitter:image" content="https://kasseminstitute.github.io/img/share/workbooks.png">
 <style id="site-bar-css">
-.sitebar{background:#102a52;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
+.sitebar{background:#0a0a0a;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
 .sitebar .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;max-width:1180px;margin:0 auto;min-height:52px}
 .sitebar .home{font:700 18px "Cormorant SC",Georgia,serif;letter-spacing:.06em;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
 .sitebar .home svg{width:22px;height:24px}
@@ -221,12 +221,49 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 #terms td:nth-child(2),#privacy td:nth-child(2){white-space:normal}
 @media print{.sitebar{display:none}}
 </style>
+<style id="kassem-theme">
+/* Kassem Institute: black and gold */
+::selection{background:#d8b968;color:#0a0a0a}
+body{background:var(--bg);text-rendering:optimizeLegibility;font-feature-settings:"liga","kern","onum"}
+/* Dark bands: deep black with a warm lamp-light glow, an engraved texture and a gold double frame */
+.hero,.cta{position:relative;isolation:isolate;
+ background:
+  repeating-linear-gradient(135deg,rgba(255,255,255,.014) 0 1px,transparent 1px 7px),
+  radial-gradient(80% 70% at 50% -10%,rgba(216,185,104,.16) 0%,rgba(216,185,104,0) 60%),
+  radial-gradient(90% 80% at 50% 0%,#24211b 0%,#121110 55%,#0a0a0a 100%) !important}
+.hero:before,.cta:before{content:"";position:absolute;inset:14px;border:1px solid rgba(216,185,104,.42);outline:1px solid rgba(216,185,104,.16);outline-offset:4px;pointer-events:none;z-index:-1}
+.hero{border-bottom:0 !important;box-shadow:inset 0 -1px 0 #b8902f,inset 0 -4px 0 #0a0a0a,inset 0 -5px 0 rgba(216,185,104,.55)}
+.cta{border-top:0 !important;box-shadow:inset 0 1px 0 #b8902f,inset 0 4px 0 #0a0a0a,inset 0 5px 0 rgba(216,185,104,.55)}
+.hero h1{letter-spacing:.015em;text-shadow:0 1px 0 rgba(0,0,0,.6),0 0 40px rgba(216,185,104,.12)}
+.hero .org,.cta .org{letter-spacing:.16em}
+.hero .crest{filter:drop-shadow(0 6px 18px rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(216,185,104,.18))}
+/* Gold as metal, not paint */
+.btn{background:linear-gradient(180deg,#ecd592 0%,#d8b968 45%,#b8902f 100%) !important;color:#0a0a0a !important;border-color:#b8902f !important;text-shadow:0 1px 0 rgba(255,255,255,.35);box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 6px 18px rgba(0,0,0,.25)}
+.btn:hover{filter:brightness(1.06)}
+/* Headings: black ink, gold small-caps eyebrows */
+h2,h3{color:var(--head)}
+.nav{background:color-mix(in srgb,var(--bg) 92%,transparent) !important;border-bottom:1px solid var(--rule)}
+.nav a:hover{color:var(--goldt) !important}
+/* Section rules become gold hairlines with a centred lozenge where pages use them */
+hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#b8902f,transparent)}
+/* Panels and cards on parchment, trimmed in gold */
+.msg{border-color:#b8902f !important}
+.card{background:linear-gradient(180deg,var(--panel),var(--bg)) !important;border-top:3px solid #b8902f !important}
+.card:hover,.card:focus-visible{box-shadow:0 14px 34px rgba(0,0,0,.14),0 0 0 1px rgba(184,144,47,.45) !important}
+/* Site bar: black lacquer with a double gold rule */
+.sitebar{background:linear-gradient(180deg,#141311,#0a0a0a) !important;border-bottom:1px solid #b8902f !important;box-shadow:0 3px 0 -2px #0a0a0a,0 4px 0 -2px rgba(216,185,104,.5)}
+.sitebar .home{color:#f3ead2 !important;letter-spacing:.1em}
+.sitebar ul a{color:#d9d0bb !important}
+.sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#e6c977 !important;border-bottom-color:#d8b968 !important}
+footer{border-top:1px solid #b8902f}
+@media (prefers-color-scheme:dark){.card{background:var(--panel) !important}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
   <symbol id="crest" viewBox="0 0 120 132">
-   <path d="M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z" fill="#102a52" stroke="#d8b968" stroke-width="1.6"/>
+   <path d="M60 10 104 22v38c0 32-20 52-44 62-24-10-44-30-44-62V22z" fill="#0a0a0a" stroke="#d8b968" stroke-width="1.6"/>
    <path d="M60 17 97 27v33c0 27-16 45-37 54-21-9-37-27-37-54V27z" fill="none" stroke="#d8b968" stroke-width="1"/>
    <text x="60" y="84" text-anchor="middle" font-family="Cormorant SC,Georgia,serif" font-weight="700" font-size="46" fill="#ffffff">K</text>
    <path d="M44 94h32" stroke="#d8b968" stroke-width="1.2"/>
