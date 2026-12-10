@@ -397,7 +397,7 @@ aside.unstick{position:static !important}
   <div class="offers" id="offers"></div>
   <p class="note">Every order includes <i>Roots</i>, the foundation-year playbook, as a gift. Prices in Canadian dollars. Each edition is licensed to one household, to print as often as it needs. Digital downloads are final sale; a faulty or missing file is always replaced or refunded (<a href="#terms">terms of sale</a>). Schools, micro-schools, and learning pods: licences on enquiry.</p>
   <ul class="trust" aria-label="Buying with confidence"><li>Secure checkout by Payhip</li><li>Files by email in minutes</li><li>Yours for life, one household</li><li>Canadian publisher, prices in CAD</li></ul>
-  <div class="sample"><div><b>See a volume before you choose</b><span>Eight real pages from <i>Heart and Others: Intro 1</i>: the start-here page, a complete unit with its check, and the mastery gate. Free, no email needed.</span></div><a class="btn" href="../sample/Heart-and-Others-Intro1-Free-Sample.pdf" download>Download the free sample</a></div>
+  <div class="sample"><div><b>See a volume before you choose</b><span>Eight real pages from <i>Words and Worlds · Intro 1: First Words</i>: the cover, the start-here page, a unit opener, a worked example, a practice page, an original story and the mastery gate. Free, no email needed.</span></div><a class="btn" href="../sample/Words-and-Worlds-Intro1-Free-Sample.pdf" download>Download the free sample</a></div>
  </section>
 
  <section id="arrives" class="fe">
@@ -603,7 +603,7 @@ a.addEventListener('click',async e=>{
  try{
   const [d,res]=await Promise.all([use('downloads'),fetch(a.getAttribute('href'))]);
   if(!d||!res.ok) throw {code:'unavailable'};
-  await d.save({filename:'Heart-and-Others-Intro1-Free-Sample.pdf',data:await res.blob()});
+  await d.save({filename:'Words-and-Worlds-Intro1-Free-Sample.pdf',data:await res.blob()});
  }catch(err){ if(!err||err.code!=='declined'){a.textContent='Sample unavailable here; please write to the Institute';setTimeout(()=>{a.textContent=label},5000);} }
 });});})();
 </script>

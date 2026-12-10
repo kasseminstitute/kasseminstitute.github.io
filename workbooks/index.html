@@ -520,7 +520,7 @@ aside.unstick{position:static !important}
    <article class="way"><small>The whole journey</small><h3>Complete Library</h3><p><i>Roots</i> and every level from Intro 1 to Grade 12, each sent the day it is released.</p><div class="pr"><b>C$2,470</b>all 209 volumes</div></article>
   </div>
   <div class="fband"><div><b>Yours for life</b><br><span>Enter your email and pay on a secure checkout. Your PDFs arrive by email, to download and print for life.</span></div><div><a class="btn" href="../library/#arrives">How it arrives</a></div></div>
-  <div class="wcta"><a class="btn2" href="../sample/Heart-and-Others-Intro1-Free-Sample.pdf" download>Download a free 8-page sample</a> <a class="btn2" href="../library/">Browse the full library</a></div>
+  <div class="wcta"><a class="btn2" href="../sample/Words-and-Worlds-Intro1-Free-Sample.pdf" download>Download a free 8-page sample</a> <a class="btn2" href="../library/">Browse the full library</a></div>
  </div>
 </section>
 
@@ -634,7 +634,7 @@ a.addEventListener('click',async e=>{
  try{
   const [d,res]=await Promise.all([use('downloads'),fetch(a.getAttribute('href'))]);
   if(!d||!res.ok) throw {code:'unavailable'};
-  await d.save({filename:'Heart-and-Others-Intro1-Free-Sample.pdf',data:await res.blob()});
+  await d.save({filename:'Words-and-Worlds-Intro1-Free-Sample.pdf',data:await res.blob()});
  }catch(err){ if(!err||err.code!=='declined'){a.textContent='Sample unavailable here; please write to the Institute';setTimeout(()=>{a.textContent=label},5000);} }
 });});})();
 </script>
