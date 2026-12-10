@@ -303,11 +303,12 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .sitefree b{font:700 15px "Cormorant SC",Georgia,serif;letter-spacing:.08em;color:#d8b968;margin-right:8px}
 .sitefree a{color:#f0d89a;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;min-height:32px}
 .sitefree a:hover,.sitefree a:focus-visible{color:#fff}
-.sitefoot{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px;max-width:1080px;margin:0 auto 14px;padding:0 0 14px;border-bottom:1px solid rgba(216,185,104,.35);font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.03em}
+.sitefoot{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px;max-width:min(1080px,100%);box-sizing:border-box;margin:0 auto 14px;padding:0 14px 14px;border-bottom:1px solid rgba(216,185,104,.35);font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.03em}
 .sitefoot b{width:100%;text-align:center;color:inherit;font-size:15px;letter-spacing:.12em}
 .sitefoot a{color:inherit;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .sitefoot a:hover,.sitefoot a:focus-visible{text-decoration:underline}
 @media print{.sitefree{display:none}}
+@media(max-width:600px){.sitefree .sfx{display:none}.sitefree{font-size:15px;padding:6px 14px}}
 </style>
 <style id="kassem-dark">@media (prefers-color-scheme:dark){:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
 <style id="kassem-theme">
@@ -378,6 +379,12 @@ img{max-width:100%;height:auto}
  .sitebar.js nav ul a{display:flex;min-height:50px;font-size:18px;border-bottom:0 !important}
  .sitebar{position:relative}
 }
+/* QA pass 2 (Dec 10) */
+.slabels div{font-size:clamp(12.5px,1.2vw,15px) !important}
+.stages small{font-size:12.5px}
+aside.unstick{position:static !important}
+.stairs .st{background:linear-gradient(180deg,rgba(216,185,104,.62),rgba(216,185,104,.18)) !important;border-color:#d8b968 !important}
+.stairs .st:hover{background:linear-gradient(180deg,rgba(236,213,146,.8),rgba(216,185,104,.25)) !important}
 </style>
 </head>
 <body>
@@ -597,6 +604,7 @@ b.href=METHOD_AT_HOME_URL;b.removeAttribute('aria-disabled');b.textContent='Get 
 <script>(()=>{const b=document.querySelector('.sitebar');if(!b)return;const t=b.querySelector('.mtog');b.classList.add('js');
 t.addEventListener('click',()=>{const o=b.classList.toggle('open');t.setAttribute('aria-expanded',o)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false');t.focus()}});
-document.addEventListener('click',e=>{if(!b.contains(e.target)&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false')}});})();</script>
+document.addEventListener('click',e=>{if(!b.contains(e.target)&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false')}});})();
+(()=>{const fit=()=>document.querySelectorAll('aside').forEach(a=>{a.classList.remove('unstick');if(getComputedStyle(a).position==='sticky'&&a.offsetHeight>innerHeight-110)a.classList.add('unstick')});addEventListener('load',fit);addEventListener('resize',fit);fit()})();</script>
 </body>
 </html>

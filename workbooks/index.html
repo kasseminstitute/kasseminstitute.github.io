@@ -231,11 +231,12 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .sitefree b{font:700 15px "Cormorant SC",Georgia,serif;letter-spacing:.08em;color:#d8b968;margin-right:8px}
 .sitefree a{color:#f0d89a;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;min-height:32px}
 .sitefree a:hover,.sitefree a:focus-visible{color:#fff}
-.sitefoot{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px;max-width:1080px;margin:0 auto 14px;padding:0 0 14px;border-bottom:1px solid rgba(216,185,104,.35);font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.03em}
+.sitefoot{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px;max-width:min(1080px,100%);box-sizing:border-box;margin:0 auto 14px;padding:0 14px 14px;border-bottom:1px solid rgba(216,185,104,.35);font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.03em}
 .sitefoot b{width:100%;text-align:center;color:inherit;font-size:15px;letter-spacing:.12em}
 .sitefoot a{color:inherit;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .sitefoot a:hover,.sitefoot a:focus-visible{text-decoration:underline}
 @media print{.sitefree{display:none}}
+@media(max-width:600px){.sitefree .sfx{display:none}.sitefree{font-size:15px;padding:6px 14px}}
 </style>
 <style id="kassem-dark">@media (prefers-color-scheme:dark){:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
 <style id="kassem-theme">
@@ -306,6 +307,12 @@ img{max-width:100%;height:auto}
  .sitebar.js nav ul a{display:flex;min-height:50px;font-size:18px;border-bottom:0 !important}
  .sitebar{position:relative}
 }
+/* QA pass 2 (Dec 10) */
+.slabels div{font-size:clamp(12.5px,1.2vw,15px) !important}
+.stages small{font-size:12.5px}
+aside.unstick{position:static !important}
+.stairs .st{background:linear-gradient(180deg,rgba(216,185,104,.62),rgba(216,185,104,.18)) !important;border-color:#d8b968 !important}
+.stairs .st:hover{background:linear-gradient(180deg,rgba(236,213,146,.8),rgba(216,185,104,.25)) !important}
 </style>
 </head>
 <body>
@@ -324,7 +331,7 @@ img{max-width:100%;height:auto}
 </svg>
 <a class="skip" href="#main">Skip to content</a><header class="sitebar"><div class="in"><a class="home" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>Kassem Institute</a><button class="mtog" type="button" aria-expanded="false" aria-controls="sitenav"><i aria-hidden="true"></i>Menu</button><nav aria-label="Site" id="sitenav"><ul><li><a href="../method/">The Method</a></li><li><a href="../graduate/">The Graduate</a></li><li><a href="../curriculum/">The Curriculum</a></li><li><a href="../founder/">The Founder</a></li><li><a href="../workbooks/" aria-current="page">The Workbooks</a></li><li><a href="../library/">The Library</a></li><li><a href="../resources/">Resources</a></li></ul></nav></div></header>
 <main id="main">
-<aside class="sitefree" aria-label="Free guide"><b>Free</b>The Kassem Method at Home: the whole method on one printable page. <a href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener">Get the free guide&nbsp;&rarr;</a></aside>
+<div class="sitefree" role="region" aria-label="Free guide"><b>Free</b>The Kassem Method at Home<span class="sfx">: the whole method on one printable page</span>. <a href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener">Get the free guide&nbsp;&rarr;</a></div>
 
 
 <header class="hero band">
@@ -401,12 +408,12 @@ img{max-width:100%;height:auto}
    <div class="yr" aria-hidden="true">The pages</div>
    <div>
     <h2>See the pages</h2>
-    <p>Three spreads from <i>Heart and Others</i>, the Intro 1 workbook for Emotional Intelligence and Relationships, exactly as they print at home.</p>
+    <p>Three spreads from <i>Words and Worlds · Intro 1: First Words</i>, the flagship volume for language and literature, exactly as they print at home. First Edition, 2027.</p>
     <div class="gal">
      <div class="gtrack" id="gtrack" tabindex="0" aria-label="Sample spreads">
-      <figure><img loading="lazy" decoding="async" src="img/spread-cover.jpg" width="1878" height="1210" alt="The cover of Heart and Others, Intro 1, beside the Start here page that explains the three steps of the book."><figcaption><b>Cover and Start here.</b>Every volume opens with three plain steps: the starting check, the Daily Dozen, and counting reps.</figcaption></figure>
-      <figure><img src="img/spread-unit.jpg" width="1878" height="1210" alt="Unit E1, Happy and sad: the unit opener with goal, adult moves and daily dose, beside a practice page with steps, words to say, reps, and easier and harder versions." loading="lazy"><figcaption><b>A unit opener and a practice page.</b>Each page gives the steps, the words to say, what to look for, the reps, and an easier and a harder version.</figcaption></figure>
-      <figure><img src="img/spread-gate.jpg" width="1878" height="1210" alt="The Mastery gate page with checks on two separate days, beside the Excellence quest page." loading="lazy"><figcaption><b>The mastery gate and the Excellence quest.</b>The year ends with the goal checked on two separate days, then a challenge to apply, create, or teach.</figcaption></figure>
+      <figure><img loading="lazy" decoding="async" src="img/spread-cover.jpg" width="1878" height="1210" alt="The black and gold cover of Words and Worlds, Intro 1: First Words, beside the How this book works page with its four-line routine and kinds of pages."><figcaption><b>Cover and How this book works.</b>Every volume opens with a short routine the coach can start the same day: a 30-second game, small reps, and an outcome check each month.</figcaption></figure>
+      <figure><img src="img/spread-unit.jpg" width="1878" height="1210" alt="Unit 1, Name it: the unit opener with the goal and a picture of Celine asking What's that?, beside a Watch me first page with a worked example, words to say, and reps." loading="lazy"><figcaption><b>A unit opener and a Watch me first page.</b>Each page gives the goal, a worked example, the exact words to say, what to look for, the reps, and an easier and a harder version.</figcaption></figure>
+      <figure><img src="img/spread-gate.jpg" width="1878" height="1210" alt="The Mastery gate page with Form A and Form B checks on two separate days, beside the Excellence quest page, My first show." loading="lazy"><figcaption><b>The mastery gate and the Excellence quest.</b>The year ends with the goal checked on two days at least a week apart, then a quest to apply, create, or teach.</figcaption></figure>
      </div>
      <div class="gctl"><button type="button" id="gprev" aria-label="Previous spread">Previous</button><span class="gdots" id="gdots">1 of 3</span><button type="button" id="gnext" aria-label="Next spread">Next</button></div>
     </div>
@@ -634,6 +641,7 @@ a.addEventListener('click',async e=>{
 <script>(()=>{const b=document.querySelector('.sitebar');if(!b)return;const t=b.querySelector('.mtog');b.classList.add('js');
 t.addEventListener('click',()=>{const o=b.classList.toggle('open');t.setAttribute('aria-expanded',o)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false');t.focus()}});
-document.addEventListener('click',e=>{if(!b.contains(e.target)&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false')}});})();</script>
+document.addEventListener('click',e=>{if(!b.contains(e.target)&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false')}});})();
+(()=>{const fit=()=>document.querySelectorAll('aside').forEach(a=>{a.classList.remove('unstick');if(getComputedStyle(a).position==='sticky'&&a.offsetHeight>innerHeight-110)a.classList.add('unstick')});addEventListener('load',fit);addEventListener('resize',fit);fit()})();</script>
 </body>
 </html>
