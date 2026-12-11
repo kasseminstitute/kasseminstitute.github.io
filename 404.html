@@ -15,8 +15,8 @@
    COLOUR royal blue field, white paper, restrained gold for rules and marks only
    TYPE Cormorant Garamond and Cormorant SC display + EB Garamond text
    LAYOUT centred crest and title, staircase full width beneath; chapters left with framed At a Glance right; phone stacks */
-:root{color-scheme:light dark;--bg:#fcfaf5;--ink:#151412;--soft:#5d574c;--rule:#e6dfcf;--panel:#f6f2e8;--blue:#151412;--deep:#0a0a0a;--gold:#b8902f;--gl:#d8b968;--head:#151412;--goldt:#7a5c15}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#fcfaf5;--ink:#151412;--soft:#5d574c;--rule:#e6dfcf;--panel:#f6f2e8;--blue:#151412;--deep:#0a0a0a;--gold:#b8902f;--gl:#d8b968;--head:#151412;--goldt:#7a5c15}
+:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 *{font-variant-numeric:lining-nums !important}
 html{scroll-padding-top:80px}
@@ -401,7 +401,7 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .kld .kld-note{font:italic 14px/1.4 "EB Garamond",Georgia,serif;color:#998d72;margin-top:12px}
 .kld .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
-<style id="kassem-dark">@media (prefers-color-scheme:dark){:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
+<style id="kassem-dark">@media all{:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
 <style id="kassem-theme">
 /* Kassem Institute: black and gold */
 ::selection{background:#d8b968;color:#0a0a0a}
@@ -437,12 +437,12 @@ hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#b8902f,tran
 .sitebar ul a{color:#d9d0bb !important}
 .sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#e6c977 !important;border-bottom-color:#d8b968 !important}
 footer{border-top:1px solid #b8902f}
-@media (prefers-color-scheme:dark){.card{background:var(--panel) !important}}
+@media all{.card{background:var(--panel) !important}}
 /* ---- Quality pass: cross-browser, mobile, accessibility ---- */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 img{max-width:100%;height:auto}
 :focus-visible{outline:2px solid #d8b968;outline-offset:3px;border-radius:2px}
-.nav{-webkit-backdrop-filter:blur(8px);background:rgba(252,250,245,.94)}
+.nav{-webkit-backdrop-filter:blur(8px);background:rgba(11,10,9,.94)}
 @supports (background:color-mix(in srgb,red 50%,blue)){.nav{background:color-mix(in srgb,var(--bg) 92%,transparent) !important}}
 .mail a{display:inline-block;padding:8px 0}
 .hfoot a,footer .cite a{display:inline-block;padding:12px 6px;margin:-12px -2px}
@@ -490,7 +490,7 @@ html,.shelfx,.gtrack,.tw,[class*=scroll],nav{scrollbar-color:rgba(201,164,92,.6)
  background-size:1600px 900px,auto,auto,auto !important;background-position:center top,0 0,0 0,0 0 !important;background-repeat:no-repeat,repeat,no-repeat,no-repeat !important}
 @media (max-width:640px){.hero:after,.cta:after{inset:3px;background-size:40px 40px}.hero{background-size:1100px 620px,auto,auto,auto !important}}
 /* Gold leaf on section headings (dark mode, where the site is read most) */
-@media (prefers-color-scheme:dark){
+@media all{
  .ttl h2,.ch h2,.sec>h2,.sec .wrap>h2,section>.wrap>h2,.kldh h2{background:linear-gradient(176deg,#f6e7b8 0%,#e2c47c 38%,#c49a3e 72%,#e9d18e 100%);-webkit-background-clip:text;background-clip:text;color:transparent !important;-webkit-text-fill-color:transparent}
  .ttl h2 *,.ch h2 *{-webkit-text-fill-color:transparent}
 }
@@ -533,7 +533,7 @@ aside.scrolly{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
 .colo .cn{font:700 22px "Cormorant SC",Georgia,serif;letter-spacing:.16em;color:#f3ead2}
 .colo .cs{font:italic 16px "EB Garamond",Georgia,serif;letter-spacing:0;color:var(--soft,#b3ab9a);text-transform:none}
 .colo i{display:block;width:120px;height:12px;margin-top:8px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 12%22%3E%3Cg stroke=%22%23b8902f%22 stroke-width=%22.8%22 fill=%22none%22%3E%3Cpath d=%22M0 6h46M74 6h46%22/%3E%3C/g%3E%3Cpath d=%22M60 1l5 5-5 5-5-5z%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2250%22 cy=%226%22 r=%221.4%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2270%22 cy=%226%22 r=%221.4%22 fill=%22%23d8b968%22/%3E%3C/svg%3E") center/contain no-repeat}
-@media (prefers-color-scheme:light){.colo .cn{color:inherit}}
+@media not all{.colo .cn{color:inherit}}
 /* Phone bar: brand on one line, compact controls; drawer links numbered like chapters */
 @media (max-width:440px){
  .sitebar .home{font-size:15.5px;letter-spacing:.05em;white-space:nowrap;gap:7px}
