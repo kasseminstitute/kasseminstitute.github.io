@@ -211,6 +211,8 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .hcta .ghost{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;font:700 19px "Cormorant SC",serif;color:#f4efe3;text-decoration:none;border:1px solid rgba(216,185,104,.7)}
 .hcta .ghost:hover,.hcta .ghost:focus-visible{background:rgba(216,185,104,.14)}
 .hnote{margin:14px auto 0;max-width:560px;font:italic 17px/1.45 "EB Garamond",serif;color:#e9e4d4;opacity:.92}
+.kldband{background:radial-gradient(90% 80% at 70% 10%,#241f16 0%,#100e0b 55%,#080706 100%);border-block:1px solid rgba(217,180,90,.45);padding:clamp(48px,7vw,96px) 0;color:#e9e2d2}
+.kldband .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
 </style>
 <meta name="robots" content="noindex">
 <meta name="description" content="A private Alberta institute for the full development of the child. Its curriculum, method, and 166 free family resources are open to every family.">
@@ -255,6 +257,128 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .sitefoot a:hover,.sitefoot a:focus-visible{text-decoration:underline}
 @media print{.sitefree{display:none}}
 @media(max-width:600px){.sitefree .sfx{display:none}.sitefree{font-size:15px;padding:6px 14px}}
+</style>
+<style id="kld-css">
+.kld{--kg:#d9b45a;--kgl:#f1dc9c;--kink:#e9e2d2;--ksoft:#b9ae96;--kline:#3a3326;color:var(--kink);font-family:"EB Garamond","Cormorant Garamond",Georgia,serif;text-align:left}
+.kld *{box-sizing:border-box;min-width:0}
+.kld button{font:inherit;color:inherit;cursor:pointer}
+.kld :focus-visible{outline:2px solid var(--kg);outline-offset:3px}
+.kld .kld-board{position:relative;background:radial-gradient(120% 90% at 50% 0%,#221d14 0%,#100e0b 60%,#090807 100%);border:1px solid #3d3322;outline:1px solid rgba(217,180,90,.22);outline-offset:5px;border-radius:6px;padding:clamp(14px,2.6vw,30px);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.kld .kld-k{font:700 12px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--kg)}
+/* level picker */
+.kld .kld-lv{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin;scrollbar-color:#6b5a32 transparent}
+.kld .kld-lv button{flex:none;min-width:44px;min-height:44px;padding:0 10px;border:1px solid #4a3d22;background:#14110c;border-radius:999px;font:700 15px "Cormorant Garamond",Georgia,serif;color:#e9dcb8;transition:background .2s,color .2s,border-color .2s}
+.kld .kld-lv button:hover{border-color:var(--kg)}
+.kld .kld-lv button[aria-pressed=true]{background:var(--kg);color:#0b0b0c;border-color:var(--kg)}
+.kld .kld-lv button.kld-first:not([aria-pressed=true]){border-color:var(--kg);box-shadow:inset 0 0 0 1px rgba(217,180,90,.5)}
+.kld .kld-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:6px}
+.kld .kld-play{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--kg);background:transparent;border-radius:999px;font:700 15px "Cormorant Garamond",Georgia,serif!important;letter-spacing:.04em;color:var(--kgl)!important}
+.kld .kld-play:hover{background:rgba(217,180,90,.14)}
+.kld .kld-play svg{width:12px;height:12px;fill:currentColor}
+/* stage */
+.kld .kld-stage{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center;margin-top:8px}
+@media(max-width:820px){.kld .kld-stage{grid-template-columns:1fr}}
+.kld .kld-shelfbox{container-type:inline-size}
+.kld .kld-shelf{position:relative;aspect-ratio:620/372}
+.kld .kld-row{position:absolute;inset:0 0 3.2% 0;display:grid;grid-template-columns:repeat(13,1fr);column-gap:.65%;align-items:end}
+.kld .kld-plank{position:absolute;left:-1.5%;right:-1.5%;bottom:0;height:3.2%;background:linear-gradient(180deg,#6d5a33,#2a2214 55%,#0d0b08);border-radius:2px;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.kld .kld-sp{position:relative;height:100%;min-height:0;display:flex;flex-direction:column;align-items:center;padding:2.2cqw 0 1.6cqw;border:1px solid #2c2a26;border-radius:2px;background:linear-gradient(90deg,#050505,#1c1b19 42%,#0b0b0b);overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;box-shadow:inset 0 0 0 1px rgba(217,180,90,.06)}
+.kld .kld-sp:hover{transform:translateY(-1.2cqw)}
+.kld .kld-sp[aria-current=true]{transform:translateY(-2.4cqw);border-color:var(--kg);box-shadow:0 0 0 1px var(--kg),0 10px 24px rgba(217,180,90,.18)}
+.kld .kld-sp .d{color:var(--kg);font-size:1.7cqw;line-height:1}
+.kld .kld-sp .l{font:700 1.9cqw/1 system-ui,sans-serif;color:#fff;margin-top:1.1cqw;white-space:nowrap}
+.kld .kld-sp .t{writing-mode:vertical-rl;text-orientation:sideways;transform:rotate(180deg);font:600 2.15cqw/1 "Cormorant Garamond",Georgia,serif;color:var(--kg);margin:1.5cqw 0;white-space:nowrap;overflow:hidden;max-height:26cqw}
+.kld .kld-sp .z{flex:1}
+.kld .kld-sp .b{width:100%;height:2cqw;background:var(--d);margin:1cqw 0}
+.kld .kld-sp .n{font:600 1.5cqw/1 system-ui,sans-serif;color:#a5956f}
+.kld .kld-sp.kld-empty{border:1px dashed #3b3426;background:transparent;box-shadow:none;cursor:default}
+.kld .kld-sp.kld-empty:hover{transform:none}
+.kld .kld-tree{position:absolute;left:0;top:0;width:100%;height:96.8%;pointer-events:none;overflow:visible}
+.kld .kld-tree path{stroke-dasharray:1;stroke-dashoffset:0}
+.kld .kld-tree circle{opacity:1}
+.kld .kld-anim .kld-tree path{stroke-dashoffset:1;animation:kldDraw .55s ease-out forwards;animation-delay:calc(var(--i,0)*110ms)}
+.kld .kld-anim .kld-tree circle{opacity:0;animation:kldFade .5s ease-out forwards;animation-delay:calc(var(--i,0)*110ms + 200ms)}
+@keyframes kldDraw{to{stroke-dashoffset:0}}
+@keyframes kldFade{to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.kld .kld-anim .kld-tree path{animation:none;stroke-dashoffset:0}.kld .kld-anim .kld-tree circle{animation:none;opacity:1}.kld .kld-sp,.kld .kld-lv button{transition:none}}
+.kld .kld-read{margin-top:14px;display:flex;flex-wrap:wrap;gap:4px 18px;font:italic 17px/1.35 "EB Garamond",Georgia,serif;color:var(--ksoft)}
+.kld .kld-read b{font:700 19px "Cormorant Garamond",Georgia,serif;font-style:normal;color:var(--kgl)}
+/* cover */
+.kld .kld-feat{display:grid;justify-items:center;gap:10px}
+.kld .kld-feat .kld-cv{width:min(100%,300px)}
+.kld .kld-cap{text-align:center;max-width:34ch}
+.kld .kld-cap b{display:block;font:600 21px/1.2 "Cormorant Garamond",Georgia,serif;color:#f4ead0}
+.kld .kld-cap span{display:block;font:15px/1.4 "EB Garamond",Georgia,serif;color:var(--ksoft)}
+.kld .kld-cap i.kld-st{display:inline-block;margin-top:6px;font:700 11px system-ui,sans-serif;font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:#0b0b0c;background:var(--kg);padding:4px 10px;border-radius:999px}
+.kld .kld-cap i.kld-st.kld-soon{background:transparent;color:var(--kg);border:1px solid var(--kg)}
+.kld .kld-cv{container-type:inline-size;aspect-ratio:8.5/11;position:relative}
+.kld .kld-cvi{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:9cqw 7.5cqw 6cqw;background:linear-gradient(160deg,#171615,#050505);border:1px solid #2a2a2a;border-radius:1.6cqw 4px 4px 1.6cqw;box-shadow:0 7cqw 14cqw rgba(0,0,0,.55),inset 0 0 0 3.8cqw #0b0b0c,inset 0 0 0 4.2cqw #5a4a24;overflow:hidden}
+.kld .kld-cvi:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2.4cqw;background:linear-gradient(90deg,rgba(255,255,255,.08),transparent)}
+.kld .kld-cvi .c{font:700 3.7cqw/1 system-ui,sans-serif;letter-spacing:.32em;color:var(--kg);margin-top:2cqw}
+.kld .kld-cvi svg{width:28cqw;height:28cqw;margin:6cqw 0 3cqw;flex:none}
+.kld .kld-cvi h3,.kld .kld-cvi .h{font:700 11.4cqw/1.04 "Cormorant Garamond",Georgia,serif!important;color:var(--kg)!important;margin:0;letter-spacing:.01em;text-wrap:balance}
+.kld .kld-cvi .v{font:600 4.8cqw/1 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#ece4d0;margin-top:4cqw}
+.kld .kld-cvi .s{font:italic 600 7cqw/1.1 "Cormorant Garamond",Georgia,serif;color:#cdb98a;margin-top:1.4cqw}
+.kld .kld-cvi .bd{margin-top:auto;width:100%;background:var(--d);display:flex;justify-content:space-between;gap:2cqw;padding:2.6cqw 5cqw;font:600 3.6cqw/1.15 system-ui,sans-serif;letter-spacing:.06em;color:#fff;text-align:left}
+.kld .kld-cvi .bd span:last-child{flex:none}
+.kld .kld-cvi .f{font:600 3.2cqw/1.2 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#93856a;margin-top:3.6cqw}
+/* cover rail */
+.kld .kld-railh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin:clamp(22px,3vw,34px) 0 10px;border-top:1px solid var(--kline);padding-top:16px}
+.kld .kld-railh b{font:600 22px "Cormorant Garamond",Georgia,serif;color:var(--kgl)}
+.kld .kld-railh span{font:italic 15px "EB Garamond",Georgia,serif;color:var(--ksoft)}
+.kld .kld-rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(128px,15vw,170px);gap:14px;overflow-x:auto;padding:6px 4px 14px;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#6b5a32 transparent}
+.kld .kld-rail button{border:0;background:none;padding:0;min-height:0;scroll-snap-align:start;transition:transform .2s}
+.kld .kld-rail button:hover{transform:translateY(-4px)}
+.kld .kld-rail button[aria-current=true] .kld-cvi{outline:2px solid var(--kg);outline-offset:3px}
+/* wall */
+.kld .kld-wall .kld-div{font:600 clamp(20px,2.2vw,24px) "Cormorant Garamond",Georgia,serif;color:var(--kg);margin:18px 0 4px;padding-bottom:4px;border-bottom:1px solid var(--kline)}
+.kld .kld-wall .kld-div:first-child{margin-top:0}
+.kld .kld-wall .kld-div small{font:italic 15px "EB Garamond",Georgia,serif;color:var(--ksoft);margin-left:10px}
+.kld .kld-wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:6px 22px}
+@media(max-width:600px){.kld .kld-wgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px}.kld .kld-lrow{padding:8px 2px}.kld .kld-ll{font-size:15px}.kld .kld-ll small{font-size:10px;letter-spacing:.08em}}
+.kld .kld-lrow{display:grid;gap:6px;align-content:end;width:100%;border:0;background:none;padding:10px 8px;border-radius:6px;text-align:left}
+.kld .kld-lrow:hover,.kld .kld-lrow[aria-current=true]{background:rgba(217,180,90,.08)}
+.kld .kld-ll{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 10px;font:600 17px/1.2 "EB Garamond",Georgia,serif;color:#e6dcc2}
+.kld .kld-ll small{font:11px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8f8263}
+.kld .kld-ll small.kld-new{color:var(--kg)}
+.kld .kld-mini{position:relative;width:100%;aspect-ratio:300/96}
+.kld .kld-mini .kld-row{inset:0 0 3.1% 0;column-gap:.7%}
+.kld .kld-mini .kld-sp{padding:0;border-color:#272522}
+.kld .kld-mini .kld-sp .b{height:7%;margin:0 0 9%}
+.kld .kld-mini .kld-sp:hover{transform:none}
+.kld .kld-mini .kld-plank{height:3.1%;left:0;right:0}
+.kld .kld-mini .kld-tree{height:96.9%}
+.kld .kld-mini.kld-one .kld-row{grid-template-columns:repeat(13,1fr)}
+/* emblems */
+.kld .kld-ems{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,168px),1fr));gap:12px}
+.kld .kld-em{border:1px solid #3a3122;border-top:4px solid var(--d);border-radius:8px;padding:14px;display:grid;gap:4px;background:#0f0e0c}
+.kld .kld-em svg{width:46px;height:46px}
+.kld .kld-em b{font:600 20px/1.15 "Cormorant Garamond",Georgia,serif;color:#f1e6c8}
+.kld .kld-em span{font:13px/1.35 system-ui,sans-serif;color:#a99f8a}
+.kld .kld-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font:13px system-ui,sans-serif;color:var(--soft,#b8ad94)}
+.kld .kld-legend i{display:inline-block;width:14px;height:14px;border-radius:3px;background:var(--d);vertical-align:-2px;margin-right:6px}
+/* home teaser */
+.kld .kld-tz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(22px,4vw,56px);align-items:center}
+@media(max-width:880px){.kld .kld-tz{grid-template-columns:1fr}}
+.kld .kld-tz h2{font:600 clamp(34px,4.6vw,58px)/1.02 "Cormorant Garamond",Georgia,serif!important;color:#f4ead0!important;margin:10px 0 14px!important;text-align:left!important}
+.kld .kld-tz h2 em{color:var(--kg);font-style:italic}
+.kld .kld-tz p{font:clamp(17px,1.6vw,19px)/1.6 "EB Garamond",Georgia,serif;color:#d6ccb6;margin:0 0 14px;max-width:56ch}
+.kld .kld-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 22px;padding:0;list-style:none}
+.kld .kld-facts li{border-top:1px solid var(--kg);padding-top:8px;font:13px/1.35 system-ui,sans-serif;color:#b8ad94}
+.kld .kld-facts b{display:block;font:600 30px/1 "Cormorant Garamond",Georgia,serif;color:var(--kgl)}
+.kld .kld-cta{display:flex;flex-wrap:wrap;gap:12px}
+.kld .kld-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--kg);color:#0b0b0c!important;border:1px solid var(--kg);font:700 18px "Cormorant Garamond",Georgia,serif;letter-spacing:.03em;text-decoration:none!important;border-radius:2px}
+.kld .kld-btn:hover{background:#f3e3b1}
+.kld .kld-btn.kld-gh{background:transparent;color:var(--kgl)!important}
+.kld .kld-btn.kld-gh:hover{background:rgba(217,180,90,.14)}
+.kld .kld-scene{position:relative}
+.kld .kld-fan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6%;width:84%;margin:-1% auto 0;position:relative;z-index:2}
+.kld .kld-fan .kld-cv:nth-child(1){transform:rotate(-4deg) translateY(4%)}
+.kld .kld-fan .kld-cv:nth-child(3){transform:rotate(4deg) translateY(4%)}
+.kld .kld-fan .kld-cv:nth-child(2){transform:translateY(-4%)}
+.kld .kld-tz p.kld-note{text-align:center;max-width:none;margin:26px 0 0;font:italic 15px/1.4 "EB Garamond",Georgia,serif;color:#a89a7c}
+.kld .kld-note{font:italic 14px/1.4 "EB Garamond",Georgia,serif;color:#998d72;margin-top:12px}
+.kld .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 <style id="kassem-dark">@media (prefers-color-scheme:dark){:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
 <style id="kassem-theme">
@@ -403,6 +527,10 @@ html,.shelfx,.gtrack,.tw,[class*=scroll],nav{scrollbar-color:rgba(201,164,92,.6)
  </div>
 </section>
 
+<section class="kldband" aria-label="The Kassem Library">
+ <div class="wrap"><div class="kld" data-kld="teaser" data-href="/library/"></div></div>
+</section>
+
 <section class="explore" aria-labelledby="explore">
  <div class="wrap">
   <div class="ttl"><h2 id="explore">What the Institute gives</h2><p>Everything a family needs to raise a better student and a better person.</p></div>
@@ -478,6 +606,105 @@ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)retur
  const step=t=>{const k=Math.min(1,(t-t0)/d),v=n*(1-Math.pow(1-k,3));b.firstChild.nodeValue=f(v);if(k<1)requestAnimationFrame(step)};
  b.firstChild.nodeValue='0';requestAnimationFrame(step);});},{threshold:.4});
 els.forEach(b=>io.observe(b));})();
+</script>
+<script id="kld-js">
+(()=>{const K={"S":[["Words and Worlds","Mind","English Language Arts",["First Words","Readers and Writers","Literature and Argument","Rhetoric and Thesis"]],["Number and Reason","Mind","Mathematics",["Counting and Shapes","Number Sense","Algebra and Proof","Functions to Calculus"]],["Wonder and Evidence","Mind","Science",["Noticing Nature","Scientists at Work","Systems and Experiments","Biology, Chemistry, Physics"]],["Roots and Reasons","Mind","Social Studies",["My Family, My Place","Communities and Canada","Nations and Ideas","Philosophy and the World"]],["The Learning Engine","Self","Learning to Learn",["Focus and Try Again","Study Skills","Self-Directed Learning","Research and Mastery"]],["Master of Myself","Self","Health and Life Skills",["Routines and Waiting","Habits and Goals","Discipline and Integrity","Self-Leadership"]],["Heart and Others","Self","Health and Life Skills",["Feelings and Friends","Empathy and Teamwork","Relationships and Conflict","Emotional Mastery"]],["The Quiet Way","Spirit","Inner Development",["Stillness and Thanks","Presence and Kindness","Reflection and Purpose","Wisdom and Service"]],["Strong and Able","Body","Physical Education and Wellness",["Move and Play","Skills and Sport","Fitness and Training","Lifelong Health"]],["Art and Song","Creation","Fine Arts",["Sing and Paint","Music, Art and Drama","Craft and Performance","Portfolio and Mastery"]],["Builders","Creation","Career and Technology",["Hands at Work","Tinker and Code","Design and Engineering","Build Lab"]],["Lead and Serve","Creation","Leadership and Service",["Little Helpers","Team and Community","Projects and Enterprise","Leadership and Venture"]]],"E":["<g><path d=\"M10.5 9.2L32 3.6L53.5 9.2V33C53.5 46 44 53 32 58.2C20 53 10.5 46 10.5 33Z\" fill=\"#0b0b0b\" stroke=\"#d9b45a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M14 12L32 7.4L50 12V33C50 44 42 50 32 54.4C22 50 14 44 14 33Z\" fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"0.8\" stroke-linejoin=\"round\"/><path d=\"M32 13.3l1.2 2.6 2.8.3-2.1 1.9.6 2.8-2.5-1.4-2.5 1.4.6-2.8-2.1-1.9 2.8-.3z\" fill=\"#d9b45a\"/><text x=\"32\" y=\"40.5\" text-anchor=\"middle\" font-family=\"Cormorant Garamond, Georgia, serif\" font-weight=\"700\" font-size=\"18\" fill=\"#ffffff\">K</text><path d=\"M24.5 45H39.5\" stroke=\"#d9b45a\" stroke-width=\"1\"/><ellipse cx=\"7.4\" cy=\"34.4\" rx=\"1.5\" ry=\"3\" fill=\"#d9b45a\" transform=\"rotate(-12 7.4 34.4)\"/><ellipse cx=\"56.6\" cy=\"34.4\" rx=\"1.5\" ry=\"3\" fill=\"#d9b45a\" transform=\"rotate(12 56.6 34.4)\"/><ellipse cx=\"8.9\" cy=\"41.2\" rx=\"1.5\" ry=\"3\" fill=\"#d9b45a\" transform=\"rotate(-30 8.9 41.2)\"/><ellipse cx=\"55.1\" cy=\"41.2\" rx=\"1.5\" ry=\"3\" fill=\"#d9b45a\" transform=\"rotate(30 55.1 41.2)\"/><ellipse cx=\"12\" cy=\"47.6\" rx=\"1.5\" ry=\"3\" fill=\"#d9b45a\" transform=\"rotate(-48 12 47.6)\"/><ellipse cx=\"52\" cy=\"47.6\" rx=\"1.5\" ry=\"3\" fill=\"#d9b45a\" transform=\"rotate(48 52 47.6)\"/><ellipse cx=\"17\" cy=\"52.6\" rx=\"1.5\" ry=\"3\" fill=\"#d9b45a\" transform=\"rotate(-66 17 52.6)\"/><ellipse cx=\"47\" cy=\"52.6\" rx=\"1.5\" ry=\"3\" fill=\"#d9b45a\" transform=\"rotate(66 47 52.6)\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 18q11-6 22 2v30q-11-8-22-2zM54 18q-11-6-22 2v30q11-8 22-2z\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 50L32 12l20 38z\"/><circle cx=\"32\" cy=\"38\" r=\"8\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"28\" cy=\"28\" r=\"14\"/><path d=\"M38 38l14 14M22 30q6-12 12 0\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 52h36M18 48V22M28 48V22M36 48V22M46 48V22M12 22l20-12 20 12z\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"32\" cy=\"32\" r=\"9\"/><path d=\"M32 12v6M32 46v6M12 32h6M46 32h6M18 18l4 4M42 42l4 4M18 46l4-4M42 22l4-4\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 52l18-30 8 12 6-8 16 26z\"/><path d=\"M26 22V8l10 4-10 4\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32 52S12 40 12 26a10 10 0 0 1 20-3 10 10 0 0 1 20 3c0 14-20 26-20 26z\"/><path d=\"M24 30q8 8 16 0\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32 10q12 14 0 26q-12-12 0-26z\"/><path d=\"M24 36h16v16H24z\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 52q-12-18 2-38M44 52q12-18-2-38M18 26l6 2M16 36l6 0M18 44l6-2M46 26l-6 2M48 36h-6M46 44l-6-2\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 52V24q0-12 12-12t12 12v28\"/><path d=\"M26 18v34M32 14v38M38 18v34M16 52h32\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 10l32 32-10 10L12 20zM12 52l14-14\"/><path d=\"M32 30l-8 8\"/></g>","<g fill=\"none\" stroke=\"#d9b45a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M28 52h8l2-22H26z\"/><path d=\"M32 30q-10-8 0-20q10 12 0 20z\"/></g>"],"L":[["F0","Foundation Year","Early Years","Birth to 2"],["I1","Intro 1","Early Years","Age 2"],["I2","Intro 2","Early Years","Age 3"],["PK","Pre-K","Early Years","Age 4"],["K","Kindergarten","Elementary","Age 5"],["G1","Grade 1","Elementary","Age 6"],["G2","Grade 2","Elementary","Age 7"],["G3","Grade 3","Elementary","Age 8"],["G4","Grade 4","Elementary","Age 9"],["G5","Grade 5","Elementary","Age 10"],["G6","Grade 6","Elementary","Age 11"],["G7","Grade 7","Junior High","Age 12"],["G8","Grade 8","Junior High","Age 13"],["G9","Grade 9","Junior High","Age 14"],["G10","Grade 10","High School","Age 15"],["G11","Grade 11","High School","Age 16"],["G12","Grade 12","High School","Age 17"]],"D":{"Mind":"#1f4f9e","Self":"#8e2135","Spirit":"#b07d12","Body":"#1f7a4d","Creation":"#6b3fa0","Guide":"#3a3a3a"}};const S=K.S,E=K.E,L=K.L,D=K.D;
+const DIVI={'Early Years':0,'Elementary':1,'Junior High':2,'High School':3};
+const short=c=>c[0]==='G'?c.slice(1):c;
+const num=(li,j)=>li===0?1:2+(li-1)*13+j;
+const pad=n=>String(n).padStart(3,'0');
+const first=li=>li<=1;
+function vol(li,j){const l=L[li];
+ if(li===0)return{t:'Roots',dom:'Guide',sub:'The Parent Playbook',subj:'Parent Playbook',code:'KMW-00-F0',e:0,no:1};
+ if(j===0)return{t:"The Coach’s Book",dom:'Guide',sub:'All twelve strands',subj:'Parent Guide',code:'KMW-00-'+l[0],e:0,no:num(li,0)};
+ const s=S[j-1];return{t:s[0],dom:s[1],sub:s[3][DIVI[l[2]]],subj:s[2],code:'KMW-'+String(j).padStart(2,'0')+'-'+l[0],e:j,no:num(li,j)}}
+const emb=(i,cls)=>`<svg viewBox="0 0 64 64" aria-hidden="true"${cls?` class="${cls}"`:''}>${E[i]}</svg>`;
+function cover(li,j){const v=vol(li,j),l=L[li];
+ return `<div class="kld-cv" style="--d:${D[v.dom]}"><div class="kld-cvi"><div class="c">KASSEM INSTITUTE</div>${emb(v.e)}<div class="h">${v.t}</div><div class="v">${l[1]}</div><div class="s">${v.sub}</div><div class="bd"><span>${v.subj}</span><span>${v.code}</span></div><div class="f">The Kassem Library · No. ${pad(v.no)}</div></div></div>`}
+/* the gold tree: a seeded fractal that grows with the level (0 = sprout, 16 = full tree) */
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function tree(stage,w,h,base,zh){const r=rng(7),s=(stage+1)/17,cx=w/2,segs=[],lv=[];
+ const depth=Math.min(7,1+Math.floor(stage*.4)),target=zh*(.30+.62*s),L0=target*.26/(1-Math.pow(.74,depth+1)),sw=w/620;
+ const P=(d,wd,i)=>segs.push(`<path pathLength="1" style="--i:${i}" d="${d}" stroke-width="${(wd*Math.max(sw,.42)).toFixed(2)}"/>`);
+ function br(x,y,a,len,d,i){const x2=x+len*Math.sin(a),y2=y-len*Math.cos(a);
+  P(`M${x.toFixed(1)} ${y.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}`,Math.max(.8,1+d*.7),i);
+  if(d<=0){lv.push(`<circle style="--i:${i}" cx="${x2.toFixed(1)}" cy="${y2.toFixed(1)}" r="${((1.1+s*.9)*Math.max(sw,.5)).toFixed(2)}"/>`);return}
+  const sp=.34+.22*s+.08*r();br(x2,y2,a-sp,len*.74,d-1,i+1);br(x2,y2,a+sp,len*.74,d-1,i+1);if(d>2)br(x2,y2,a+.05,len*.6,d-2,i+1)}
+ const gw=w*.45*s+14*sw;P(`M${(cx-gw).toFixed(1)} ${base}H${(cx+gw).toFixed(1)}`,1,0);
+ if(stage<2){const t=Math.max(L0,zh*.22),k=12*Math.max(sw,.5),q=18*Math.max(sw,.5),y=base-t;
+  P(`M${cx} ${base}V${y.toFixed(1)}`,1.6,0);
+  P(`M${cx} ${y.toFixed(1)}q${-k} ${-k*.83} ${-q} ${-k/6}q${k*.67} ${k*.75} ${q} ${k/6}zM${cx} ${y.toFixed(1)}q${k} ${-k*.83} ${q} ${-k/6}q${-k*.67} ${k*.75} ${-q} ${k/6}z`,1.4,1)}
+ else br(cx,base,0,L0,depth,0);
+ return `<svg class="kld-tree" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#d9b45a" stroke-linecap="round">${segs.join('')}</g><g fill="#d9b45a">${lv.join('')}</g></svg>`}
+function spines(li,big,cur){const l=L[li];let o='';
+ for(let j=0;j<13;j++){
+  if(li===0&&j!==6){o+=big?`<span class="kld-sp kld-empty" aria-hidden="true"></span>`:`<span class="kld-sp kld-empty" aria-hidden="true" style="border:0"></span>`;continue}
+  const v=li===0?vol(0,0):vol(li,j),lab=`No. ${pad(v.no)}: ${v.t} · ${l[1]}: ${v.sub}`;
+  const inner=big?`<span class="d">◆</span><span class="l">${short(l[0])}</span><span class="t">${v.t}</span><span class="z"></span><span class="b"></span><span class="n">${pad(v.no)}</span>`:`<span class="z"></span><span class="b"></span>`;
+  o+=big?`<button type="button" class="kld-sp" data-j="${j}" style="--d:${D[v.dom]}" aria-label="${lab}"${cur===j?' aria-current="true"':''}>${inner}</button>`:`<span class="kld-sp" style="--d:${D[v.dom]}">${inner}</span>`}
+ return o}
+function shelfHTML(li,cur){return `<div class="kld-shelf"><div class="kld-plank"></div><div class="kld-row">${spines(li,true,cur)}</div>${tree(li,620,360,322,172)}</div>`}
+function miniHTML(li){return `<div class="kld-mini"><div class="kld-plank"></div><div class="kld-row">${spines(li,false)}</div>${tree(li,300,93,91,82)}</div>`}
+const seen=(el,fn)=>{if(!('IntersectionObserver'in window)){fn();return}const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();fn()}},{threshold:.35});io.observe(el)};
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const studios=[];
+function studio(root){
+ let li=Math.max(0,L.findIndex(l=>l[0]===(root.dataset.level||'I1'))),j=li===0?6:1,timer=null;
+ root.innerHTML=`<div class="kld-board"><div class="kld-bar"><span class="kld-k">Choose a level</span><button type="button" class="kld-play"><svg viewBox="0 0 10 10"><path d="M1 0l9 5-9 5z"/></svg><span>Watch the library grow</span></button></div>
+ <div class="kld-lv" role="group" aria-label="Level">${L.map((l,i)=>`<button type="button" data-li="${i}" class="${first(i)?'kld-first':''}" aria-pressed="${i===li}" title="${l[1]}">${['Roots','Intro 1','Intro 2','Pre-K','K'][i]||short(l[0])}</button>`).join('')}</div>
+ <div class="kld-stage"><div><div class="kld-shelfbox kld-anim"></div><div class="kld-read" aria-live="polite"></div></div><div class="kld-feat"></div></div>
+ <div class="kld-railh"><b></b><span>Select any cover to bring it forward.</span></div><div class="kld-rail" role="list"></div></div>`;
+ const box=root.querySelector('.kld-shelfbox'),rd=root.querySelector('.kld-read'),ft=root.querySelector('.kld-feat'),rail=root.querySelector('.kld-rail'),rh=root.querySelector('.kld-railh b'),play=root.querySelector('.kld-play');
+ const vols=()=>li===0?[6]:[...Array(13).keys()];
+ function feat(){const v=li===0?vol(0,0):vol(li,j),l=L[li];
+  ft.innerHTML=cover(li,li===0?0:j)+`<div class="kld-cap"><b>${v.t} · ${l[1]}: ${v.sub}</b><span>${v.subj} · ${v.code} · No. ${pad(v.no)} of 209</span><i class="kld-st${first(li)?'':' kld-soon'}">${first(li)?'First release, 2027':'Forthcoming'}</i></div>`;
+  box.querySelectorAll('.kld-sp[data-j]').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.j===j)));
+  rail.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.j===j)))}
+ function draw(anim){const l=L[li];
+  box.classList.toggle('kld-anim',!!anim&&!RM);box.innerHTML=shelfHTML(li,j);
+  const lo=li===0?1:num(li,0),hi=li===0?1:num(li,12);
+  rd.innerHTML=`<span><b>${l[1]}</b></span><span>${l[2]} · ${l[3]}</span><span>${li===0?'Volume 001':`Volumes ${pad(lo)} to ${pad(hi)}`} of 209</span>`;
+  rh.textContent=li===0?'The Foundation Year: one playbook, Roots':`All thirteen covers · ${l[1]}`;
+  rail.innerHTML=vols().map(k=>`<button type="button" role="listitem" data-j="${k}" aria-label="${(li===0?vol(0,0):vol(li,k)).t}, ${l[1]}">${cover(li,li===0?0:k)}</button>`).join('');
+  const strip=root.querySelector('.kld-lv');root.querySelectorAll('.kld-lv button').forEach(b=>{const on=+b.dataset.li===li;b.setAttribute('aria-pressed',String(on));if(on)strip.scrollLeft=b.offsetLeft-strip.offsetLeft-strip.clientWidth/2+b.offsetWidth/2});
+  feat()}
+ function setLevel(n,anim){if(n===0)j=6;else if(li===0||j<0||j>12)j=1;li=n;draw(anim)}
+ function stop(){if(timer){clearInterval(timer);timer=null;play.querySelector('span').textContent='Watch the library grow'}}
+ function run(){stop();let n=0;setLevel(0,true);play.querySelector('span').textContent='Stop';
+  timer=setInterval(()=>{n++;if(n>16){stop();return}setLevel(n,true)},RM?600:900)}
+ let touched=false;['pointerdown','keydown','focusin'].forEach(ev=>root.addEventListener(ev,()=>{touched=true}));
+ root.addEventListener('click',e=>{const t=e.target.closest('button');if(!t||!root.contains(t))return;
+  if(t===play){timer?stop():run();return}
+  if(t.dataset.li!==undefined){stop();setLevel(+t.dataset.li,true);return}
+  if(t.dataset.j!==undefined&&li>0){stop();j=+t.dataset.j;feat()}});
+ root.querySelector('.kld-lv').addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft'].includes(e.key))return;e.preventDefault();stop();
+  const f=e.target.closest('[data-li]'),base=f?+f.dataset.li:li,n=Math.min(16,Math.max(0,base+(e.key==='ArrowRight'?1:-1)));setLevel(n,true);root.querySelector(`.kld-lv [data-li="${n}"]`).focus()});
+ const hm=location.hash.match(/^#level-(\w+)$/),hn=hm?L.findIndex(l=>l[0]===hm[1].toUpperCase()):-1;if(hn>=0){li=hn;j=li===0?6:1}
+ draw(false);if(hn>=0)setTimeout(()=>root.scrollIntoView({block:'start'}),60);
+ if(hn<0&&root.dataset.autoplay!==undefined&&!RM)seen(root,()=>{if(!timer&&!touched)run()});
+ const api={go(n){stop();setLevel(n,true);root.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}};studios.push(api);return api}
+function wall(root){let o='',cur='';
+ L.forEach((l,i)=>{if(l[2]!==cur){cur=l[2];const n={'Early Years':'Roots to Pre-K','Elementary':'Kindergarten to Grade 6','Junior High':'Grades 7 to 9','High School':'Grades 10 to 12'}[cur];o+=`${o?'</div>':''}<h3 class="kld-div">${cur}<small>${n}</small></h3><div class="kld-wgrid">`}
+  o+=`<button type="button" class="kld-lrow" data-li="${i}" aria-label="${l[1]}: ${i===0?'1 volume':'13 volumes'}${first(i)?', first release 2027':''}. Open this level on the shelf"><span class="kld-ll">${l[1]}<small class="${first(i)?'kld-new':''}">${first(i)?'First release, 2027':l[3]}</small></span>${miniHTML(i)}</button>`});
+ root.innerHTML=`<div class="kld-board kld-wall">${o}</div></div>`;
+ root.querySelectorAll('.kld-lrow').forEach(b=>{b.addEventListener('click',()=>{if(studios.length)studios[0].go(+b.dataset.li);else location.href=(root.dataset.href||'library/')+'#level-'+L[+b.dataset.li][0]})});
+ if(!RM)seen(root,()=>{root.querySelector('.kld-wall').classList.add('kld-anim')})}
+function emblems(root){
+ root.innerHTML=`<div class="kld-ems">${S.map((s,i)=>`<div class="kld-em" style="--d:${D[s[1]]}">${emb(i+1)}<b>${s[0]}</b><span>${s[2]}</span></div>`).join('')}</div><div class="kld-legend">${['Mind','Self','Spirit','Body','Creation'].map(k=>`<span style="--d:${D[k]}"><i></i>${k==='Creation'?'Creation and the World':k}</span>`).join('')}<span style="--d:${D.Guide}"><i></i>Parent guides</span></div>`}
+function teaser(root){
+ const href=root.dataset.href||'library/';
+ root.innerHTML=`<div class="kld-tz"><div><span class="kld-k">The Kassem Library</span><h2>A library that <em>grows</em> with your child</h2>
+ <p>Every Kassem Mastery Workbook is bound in black and gold, with its strand's emblem, its level, and a number from 001 to 209. Set a level's thirteen spines side by side and a gold tree appears across them.</p>
+ <p>At Intro 1 the tree is a sprout. Level by level it branches, until the Grade 12 shelf carries it in full: a record of a childhood of practice, standing on one shelf.</p>
+ <ul class="kld-facts"><li><b>209</b>original volumes</li><li><b>12</b>strand emblems in gold</li><li><b>17</b>shelves, one tree</li></ul>
+ <div class="kld-cta"><a class="kld-btn" href="/${href}">Explore the library</a><a class="kld-btn kld-gh" href="/${href}#ways">See the collections</a></div></div>
+ <div class="kld-scene"><div class="kld-shelfbox">${shelfHTML(16,-1)}</div><div class="kld-fan">${cover(0,0)}${cover(1,1)}${cover(16,2)}</div><p class="kld-note">Roots, Intro 1, and Grade 12: one design from the first year to the last.</p></div></div>`;
+ root.querySelectorAll('.kld-sp[data-j]').forEach(b=>{b.tabIndex=-1;b.setAttribute('aria-hidden','true')});
+ if(!RM){const sb=root.querySelector('.kld-shelfbox');sb.querySelectorAll('.kld-tree path,.kld-tree circle').forEach(p=>p.style.animationPlayState='paused');sb.classList.add('kld-anim');seen(root,()=>sb.querySelectorAll('.kld-tree path,.kld-tree circle').forEach(p=>p.style.animationPlayState='running'))}}
+const F={studio,wall,emblems,teaser};
+document.querySelectorAll('.kld[data-kld]').forEach(el=>{const f=F[el.dataset.kld];if(f)f(el)});
+addEventListener('hashchange',()=>{const m=location.hash.match(/^#level-(\w+)$/);if(m&&studios.length){const n=L.findIndex(l=>l[0]===m[1].toUpperCase());if(n>=0)studios[0].go(n)}});
+})();
 </script>
 <script>(()=>{const b=document.querySelector('.sitebar');if(!b)return;const t=b.querySelector('.mtog');b.classList.add('js');
 t.addEventListener('click',()=>{const o=b.classList.toggle('open');t.setAttribute('aria-expanded',o)});
