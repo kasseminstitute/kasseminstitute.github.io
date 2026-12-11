@@ -183,6 +183,15 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .offer dd{margin:0;text-align:right}
 .offer dd b{display:block;font:600 22px/1.1 "Cormorant Garamond",serif;color:var(--ink);white-space:nowrap}
 .offer dd span{font-size:14px;color:var(--soft);white-space:nowrap}
+.offer dd s{display:block;font:500 19px/1.1 "Cormorant Garamond",serif;color:var(--soft);text-decoration:line-through;text-decoration-color:var(--gold);text-decoration-thickness:1.5px;white-space:nowrap}
+.offer dd.cmp{grid-column:1/-1;text-align:left;margin:-2px 0 0;font:italic 14px/1.35 "EB Garamond",serif;color:var(--soft)}
+.offer dd.cmp a{color:var(--goldt)}
+.offer .save{display:inline-block;margin-top:3px;font:700 12px/1 "Cormorant SC",serif;letter-spacing:.06em;color:var(--goldt);border:1px solid var(--gold);padding:3px 6px 2px}
+.sr{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%)}.offer dd{position:relative}
+.pcmp{margin:18px 0 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--rule);padding:12px 0 4px}
+.pcmp h3{font:600 20px "Cormorant Garamond",serif;color:var(--head);margin:0 0 6px}
+.pcmp p,.pcmp li{font-size:15px;overflow-wrap:anywhere;line-height:1.45;color:var(--soft)}
+.pcmp ol{margin:6px 0 8px;padding-left:1.4em}.pcmp li{margin:0 0 6px;padding-left:2.2em;text-indent:-2.2em;list-style:none}
 .offer .tag{margin:10px 0 0;font:italic 15px "EB Garamond",serif;color:var(--goldt)}
 @media(max-width:1100px){.offers{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.offers{grid-template-columns:minmax(0,1fr)}}
 .slabels div{font-size:clamp(11px,1.2vw,15px);line-height:1.05}
@@ -728,6 +737,10 @@ aside.scrolly{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
  <section id="ways" class="sec">
   <div class="sh"><div class="yr" aria-hidden="true">Collections</div><div><h2>Four ways to build a library</h2><p>Every purchase is a PDF edition sent to your email, to download and print for life. Begin with a single volume or open the entire series; every collection follows the same standard, so a family can grow from one to the next.</p></div></div>
   <div class="offers" id="offers"></div>
+  <div class="pcmp" id="compare" role="region" aria-labelledby="compare-h"><h3 id="compare-h">About the struck-through prices</h3><p>The prices shown crossed out are not former Kassem prices: Kassem Mastery Workbooks have never sold at a higher price. They are the current listed prices of comparable premium products from other publishers, so a family can weigh the value for itself. Prices were checked on December 11, 2026, and converted from US dollars at the Bank of Canada rate of 1.4378 (December 10, 2026); other publishers may change their prices at any time.</p>
+  <ol><li id="cmp1">Brave Writer. (n.d.). <i>Jot it down! (5–7 yrs)</i> [Digital PDF, 80+ pages; US$47.00]. Retrieved December 11, 2026, from <a href="https://store.bravewriter.com/products/jot-it-down-planner" rel="noopener">https://store.bravewriter.com/products/jot-it-down-planner</a></li>
+  <li id="cmp2">Oak Meadow. (n.d.). <i>1st grade coursebook – digital</i> [Digital coursebook, 448 pages; US$272.30]. Retrieved December 11, 2026, from <a href="https://shop.oakmeadow.com/1st-grade/1st-coursebook-digital" rel="noopener">https://shop.oakmeadow.com/1st-grade/1st-coursebook-digital</a></li>
+  <li id="cmp3">Bank of Canada. (2026). <i>Daily exchange rates</i>. <a href="https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/" rel="noopener">https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/</a></li></ol></div>
   <p class="note">Every order includes <i>Roots</i>, the foundation-year playbook (<span data-pg="KMW-00-F0">199</span> pages), as a gift. Prices in Canadian dollars. Each edition is licensed to one household, to print as often as it needs. Digital downloads are final sale; a faulty or missing file is always replaced or refunded (<a href="#terms">terms of sale</a>). Schools, micro-schools, and learning pods: licences on enquiry.</p>
   <ul class="trust" aria-label="Buying with confidence"><li>Secure checkout by Payhip</li><li>Files by email in minutes</li><li>Yours for life, one household</li><li>Canadian publisher, prices in CAD</li></ul>
   <div class="sample"><div><b>See a volume before you choose</b><span>Eight real pages from <i>Words and Worlds · Intro 1: First Words</i> (<span data-pg="KMW-01-I1">131</span> pages in full): the cover, the start-here page, a unit opener, a worked example, a practice page, an original story and the mastery gate. Free, no email needed.</span></div><a class="btn" href="../sample/Words-and-Worlds-Intro1-Free-Sample.pdf" download>Download the free sample</a></div>
@@ -878,12 +891,12 @@ aside.scrolly{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
 
 
  const offers=[
-  ['single','Single Volume','One workbook','One strand for one year, with its own checks, tracker, and references.',[['Strand workbook','C$27.40'],['Coach’s Book','C$17.70']],'Begin with one strand'],
+  ['single','Single Volume','One workbook','One strand for one year, with its own checks, tracker, and references.',[['Strand workbook','C$27.40',['C$68','a comparable premium digital workbook, <a href="#cmp1">Brave Writer’s <i>Jot It Down!</i></a>, US$47']],['Coach’s Book','C$17.70']],'Begin with one strand'],
   ['strand','Strand Path','One strand, every level','A single subject from age 2 to 17: sixteen volumes, each sent as it is released.',[['Sixteen volumes','C$340']],'For a family focused on one strand'],
-  ['level','Level Collection','Thirteen volumes','All twelve strand workbooks and the Coach’s Book for one level, with a printable mastery tracker and certificate.',[['Thirteen volumes','C$290']],'The complete year: recommended'],
+  ['level','Level Collection','Thirteen volumes','All twelve strand workbooks and the Coach’s Book for one level, with a printable mastery tracker and certificate.',[['Thirteen volumes','C$290',['C$392','a comparable premium digital year, <a href="#cmp2">Oak Meadow’s <i>1st Grade Coursebook</i></a>, US$272.30']]],'The complete year: recommended'],
   ['complete','Complete Library','All 209 volumes','<i>Roots</i> and every level from Intro 1 to Grade 12, each sent the day it is released.',[['209 volumes','C$2,470']],'The whole journey, in one decision']
  ];
- document.getElementById('offers').innerHTML=offers.map((o,i)=>{const u=CHECKOUT[o[0]];return `<article class="offer${i===2?' hero2':''}"><small>${o[2]}</small><h3>${o[1]}</h3><p>${o[3]}</p><dl>${o[4].map(p=>`<div><dt>${p[0]}</dt><dd><b>${p[1]}</b></dd></div>`).join('')}</dl><p class="tag">${o[5]}</p>${u?`<a class="buy" href="${u}">Buy with email and card</a>`:`<a class="buy" href="#enquire" aria-disabled="true">Checkout opens in 2027</a>`}</article>`}).join('');
+ document.getElementById('offers').innerHTML=offers.map((o,i)=>{const u=CHECKOUT[o[0]];return `<article class="offer${i===2?' hero2':''}"><small>${o[2]}</small><h3>${o[1]}</h3><p>${o[3]}</p><dl>${o[4].map(p=>{const c=p[2];if(!c)return `<div><dt>${p[0]}</dt><dd><b>${p[1]}</b></dd></div>`;const save=Math.round((1-parseFloat(p[1].replace(/[^0-9.]/g,''))/parseFloat(c[0].replace(/[^0-9.]/g,'')))*100);return `<div><dt>${p[0]}<br><span class="save">${save}% under comparable</span></dt><dd><s><span class="sr">Comparable premium price, about </span>${c[0]}</s><b><span class="sr">Kassem price </span>${p[1]}</b></dd><dd class="cmp">Crossed out: about ${c[0]} for ${c[1]}. <a href="#compare">Not a former Kassem price</a>.</dd></div>`}).join('')}</dl><p class="tag">${o[5]}</p>${u?`<a class="buy" href="${u}">Buy with email and card</a>`:`<a class="buy" href="#enquire" aria-disabled="true">Checkout opens in 2027</a>`}</article>`}).join('');
 
 
  const as=[['Mastery, not mileage.','Every volume ends at a gate: 90% on two checks at least a week apart.'],['Wholly original.','Every word, activity, and illustration is written for the series and owned by the Institute.'],['Fully cited.','Every source is referenced in APA Style, 7th edition.'],['Built on Alberta, raised beyond.','Each level secures the Alberta Programs of Study, then reaches for Excellence.'],['Delivered, or made right.','If a file is faulty or never arrives, the Institute replaces it at once or refunds you in full.']];
