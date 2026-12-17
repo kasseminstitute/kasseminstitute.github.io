@@ -207,6 +207,16 @@ footer p{margin:0 0 6px}
 @media print{.sitefree{display:none}}
 @media(max-width:600px){.sitefree .sfx{display:none}.sitefree{font-size:15px;padding:6px 14px}}
 </style>
+<style id="seal-css">
+/* Dec 17 2026: foil-on-paper seal (an <image> inside each former crest <svg>, so every existing size rule still applies) */
+svg[data-kseal]{overflow:visible}
+.hero svg.crest[data-kseal]{width:clamp(150px,17vw,212px)!important;height:auto!important;filter:drop-shadow(0 14px 30px rgba(0,0,0,.65)) drop-shadow(0 0 34px rgba(216,185,104,.16))!important}
+.orgl svg.crest[data-kseal],.intro svg.crest[data-kseal]{width:76px!important}
+.nf svg.crest[data-kseal]{width:150px!important;height:auto!important}
+.colo svg[data-kseal]{width:80px!important;height:88px!important}
+.sitebar .home svg[data-kseal]{width:26px!important;height:28px!important}
+@media (max-width:520px){.hero svg.crest[data-kseal]{width:150px!important}}
+</style>
 <script>window.KMW_PG={"KMW-01-I1": 131, "KMW-00-F0": 199};</script>
 <style id="krv-css">
 .krv{--rg:#d9b45a;--rgl:#f1dc9c;--rink:#ece5d3;--rsoft:#bfb39a;color:var(--rink);text-align:left;font-family:"EB Garamond","Cormorant Garamond",Georgia,serif}
@@ -465,7 +475,7 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
   <symbol id="dia" viewBox="0 0 14 14"><path d="M7 0 14 7 7 14 0 7z" fill="currentColor"/></symbol>
  </defs>
 </svg>
-<a class="skip" href="#main">Skip to content</a><header class="sitebar"><div class="in"><a class="home" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest-s"/></svg>Kassem Institute</a><button class="mtog" type="button" aria-expanded="false" aria-controls="sitenav"><i aria-hidden="true"></i><span>Menu</span></button><nav aria-label="Site" id="sitenav"><ul><li><a href="../method/">The Method<span class="ms" aria-hidden="true">The total development of the person</span></a></li><li><a href="../graduate/">The Graduate<span class="ms" aria-hidden="true">Who a Kassem learner becomes by 18</span></a></li><li><a href="../curriculum/">The Curriculum<span class="ms" aria-hidden="true">The philosophy and method, given freely</span></a></li><li><a href="../founder/" aria-current="page">The Founder<span class="ms" aria-hidden="true">Founder and Head Master</span></a></li><li><a href="../library/">The Library<span class="ms" aria-hidden="true">The Mastery Workbooks · 209 original volumes</span></a></li><li><a href="../foundation/">The Foundation<span class="ms" aria-hidden="true">Girls&#x27; education in the developing world</span></a></li><li><a href="../resources/">Resources<span class="ms" aria-hidden="true">Everything free that helps a child grow</span></a></li><li class="shopli"><a class="shopbtn " href="https://payhip.com/KassemInstitute" aria-label="Shop: The Kassem Library store on Payhip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7h12l-1 10H5zM7 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Shop</a></li></ul><div class="mfoot"><a class="mfree" href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener"><b>Free</b>The Kassem Method at Home guide&nbsp;&rarr;</a><a class="mhome" href="../"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest-s"/></svg>A private institute · Alberta, Canada</a></div></nav><a class="shopbtn shopm" href="https://payhip.com/KassemInstitute" aria-label="Shop: The Kassem Library store on Payhip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7h12l-1 10H5zM7 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Shop</a></div></header>
+<a class="skip" href="#main">Skip to content</a><header class="sitebar"><div class="in"><a class="home" href="../"><svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/icon-paper-96.png" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg>Kassem Institute</a><button class="mtog" type="button" aria-expanded="false" aria-controls="sitenav"><i aria-hidden="true"></i><span>Menu</span></button><nav aria-label="Site" id="sitenav"><ul><li><a href="../method/">The Method<span class="ms" aria-hidden="true">The total development of the person</span></a></li><li><a href="../graduate/">The Graduate<span class="ms" aria-hidden="true">Who a Kassem learner becomes by 18</span></a></li><li><a href="../curriculum/">The Curriculum<span class="ms" aria-hidden="true">The philosophy and method, given freely</span></a></li><li><a href="../founder/" aria-current="page">The Founder<span class="ms" aria-hidden="true">Founder and Head Master</span></a></li><li><a href="../library/">The Library<span class="ms" aria-hidden="true">The Mastery Workbooks · 209 original volumes</span></a></li><li><a href="../foundation/">The Foundation<span class="ms" aria-hidden="true">Girls&#x27; education in the developing world</span></a></li><li><a href="../resources/">Resources<span class="ms" aria-hidden="true">Everything free that helps a child grow</span></a></li><li class="shopli"><a class="shopbtn " href="https://payhip.com/KassemInstitute" aria-label="Shop: The Kassem Library store on Payhip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7h12l-1 10H5zM7 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Shop</a></li></ul><div class="mfoot"><a class="mfree" href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener"><b>Free</b>The Kassem Method at Home guide&nbsp;&rarr;</a><a class="mhome" href="../"><svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/icon-paper-96.png" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg>A private institute · Alberta, Canada</a></div></nav><a class="shopbtn shopm" href="https://payhip.com/KassemInstitute" aria-label="Shop: The Kassem Library store on Payhip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7h12l-1 10H5zM7 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Shop</a></div></header>
 <main id="main">
 <div class="sitefree" role="region" aria-label="Free guide"><b>Free</b>The Kassem Method at Home<span class="sfx">: the whole method on one printable page</span>. <a href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener">Get the free guide&nbsp;&rarr;</a></div>
 
@@ -475,7 +485,7 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
   <div class="top">
   <figure class="por"><img src="founder-portrait.jpg" alt="Portrait of Sohaib Kassem" width="720" height="1144"></figure>
   <div class="intro">
-  <div class="orgl"><svg class="crest" viewBox="0 0 120 132" role="img" aria-label="Kassem Institute seal"><use href="#crest"/></svg><div class="org">Kassem Institute · Founded 2026</div></div>
+  <div class="orgl"><svg data-kseal="1" class="crest" viewBox="0 0 120 132" role="img" aria-label="Kassem Institute seal"><image href="/img/seal/seal-disc-800.webp" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg><div class="org">Kassem Institute · Founded 2026</div></div>
   <h1>Sohaib Kassem</h1>
   <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
   <div class="role">Founder and Head Master</div>
@@ -509,7 +519,7 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
    <figcaption><b>Sohaib Kassem</b>Founder and Head Master</figcaption>
   </figure>
   <article class="letter" id="letter" aria-labelledby="letterh">
-   <div class="lh"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg><div>Kassem Institute<small>From the desk of the Head Master</small></div></div>
+   <div class="lh"><svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/seal-disc-400.webp" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg><div>Kassem Institute<small>From the desk of the Head Master</small></div></div>
    <h2 id="letterh">A letter to families</h2>
    <p class="sal">Dear families,</p>
    <p>Every child arrives with a mind waiting to be built. Not filled, but built: one skill at a time, through patient teaching, abundant practice, and the quiet confidence that comes from truly mastering something.</p>
@@ -667,7 +677,7 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
    <p class="note">About 100 words, set as it appears on a workbook back cover. It may also be used in programs and introductions.</p>
   </div>
   <div class="cover">
-   <svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>
+   <svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/seal-disc-400.webp" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg>
    <h3>About the Founder</h3>
    <p id="bio">Sohaib Kassem is the founder and Head Master of Kassem Institute. He holds a Bachelor of Commerce in Finance and a Bachelor of Arts in Psychology from the University of Calgary and a Master of Arts in Psychology from the University of Saskatchewan. For nearly a decade he has worked with children as an early childhood educator, program director, early intervention specialist, and youth soccer coach. He directs the Divine Mercy before- and after-school program, serves as Treasurer of 1st Class CISS, and is Head Coach at SoccerHeroes. He and his wife, Rene, sponsor girls' education through the Kassem Foundation. He built Kassem Institute to develop the whole mind.</p>
    <div class="bar"><span id="wc"></span><button type="button" id="copy">Copy short biography</button></div>
@@ -677,7 +687,7 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
 
 <section class="cta band">
  <div class="wrap">
-  <svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg>
+  <svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/seal-disc-400.webp" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg>
   <h2>See how the vision becomes a program</h2>
   <p>The Kassem Institute curriculum sets out the strands, levels, and standards that carry each learner from foundations to mastery.</p>
   <a class="btn" href="../curriculum/">Explore the curriculum</a>
@@ -685,7 +695,7 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
 </section>
 
 </main>
-<footer class="band"><nav class="sitefoot" aria-label="Explore the Institute"><div class="colo"><svg viewBox="0 0 120 132" aria-hidden="true"><use href="#crest"/></svg><span class="cn">Kassem Institute</span><span class="cs">A private institute · Alberta, Canada · Founded 2026</span><a class="cseal" href="../seal/">Ex plumbo aurum: the meaning of the seal</a><i aria-hidden="true"></i></div><p class="indep"><strong>Independent by charter</strong>Kassem Institute and Kassem Institute Press have no political and no religious affiliation. Driven by development and education alone, both are privately funded by the Kassem Foundation only. <a href="../principles/">Our principles</a></p><b>Explore</b><a href="../">Home</a><a href="../method/">The Kassem Method</a><a href="../graduate/">Portrait of a Graduate</a><a href="../curriculum/">The Curriculum</a><a href="../library/">The Kassem Library</a><a href="../foundation/">The Kassem Foundation</a><a href="../principles/">Our Principles</a><a href="../seal/">The Seal</a><a href="../resources/">Free Family Resources</a><a href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener">Free method guide</a><a href="https://payhip.com/KassemInstitute">Shop the Kassem Library</a></nav>
+<footer class="band"><nav class="sitefoot" aria-label="Explore the Institute"><div class="colo"><svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/seal-disc-400.webp" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg><span class="cn">Kassem Institute</span><span class="cs">A private institute · Alberta, Canada · Founded 2026</span><a class="cseal" href="../seal/">Ex plumbo aurum: the meaning of the seal</a><i aria-hidden="true"></i></div><p class="indep"><strong>Independent by charter</strong>Kassem Institute and Kassem Institute Press have no political and no religious affiliation. Driven by development and education alone, both are privately funded by the Kassem Foundation only. <a href="../principles/">Our principles</a></p><b>Explore</b><a href="../">Home</a><a href="../method/">The Kassem Method</a><a href="../graduate/">Portrait of a Graduate</a><a href="../curriculum/">The Curriculum</a><a href="../library/">The Kassem Library</a><a href="../foundation/">The Kassem Foundation</a><a href="../principles/">Our Principles</a><a href="../seal/">The Seal</a><a href="../resources/">Free Family Resources</a><a href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener">Free method guide</a><a href="https://payhip.com/KassemInstitute">Shop the Kassem Library</a></nav>
  <div class="wrap">
   <p>How to cite this page (APA 7th edition):</p>
   <p class="ref">Kassem Institute. (2026). <i>About the founder: Sohaib Kassem</i>.</p>
