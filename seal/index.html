@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Kassem Seal: The Philosopher&#x27;s Stone | Kassem Institute</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+SC:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+
+/* VOICE formal, dignified, honorary: an academy prospectus, quiet and exact
+   IDEA an engraved honours plate and diploma: crest, small-cap lettering, gold hairlines, framed panels
+   PICTURE sixteen levels engraved as a rising staircase on royal blue, grouped into stages
+   COLOUR royal blue field, white paper, restrained gold for rules and marks only
+   TYPE Cormorant Garamond and Cormorant SC display + EB Garamond text
+   LAYOUT centred crest and title, staircase full width beneath; chapters left with framed At a Glance right; phone stacks */
+:root{color-scheme:dark;--bg:#fcfaf5;--ink:#151412;--soft:#5d574c;--rule:#e6dfcf;--panel:#f6f2e8;--blue:#151412;--deep:#0a0a0a;--gold:#b8902f;--gl:#d8b968;--head:#151412;--goldt:#7a5c15}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+*{font-variant-numeric:lining-nums !important}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:var(--head)}
+.band{padding-block:clamp(34px,5vw,76px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:radial-gradient(90% 70% at 50% 0%,#2b2720 0%,var(--blue) 45%,var(--deep) 100%);color:#fff;text-align:center;border-bottom:1px solid var(--gold)}
+.crest{width:clamp(84px,10vw,112px);height:auto;margin:0 auto 14px;display:block}
+.org{font:700 clamp(15px,1.6vw,18px)/1 "Cormorant SC",serif;letter-spacing:.04em;color:var(--gl)}
+.hero h1{font:600 clamp(44px,6.6vw,86px)/1 "Cormorant SC",serif;letter-spacing:.01em;margin:14px 0 6px}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gl);margin:8px auto}
+.orn:before,.orn:after{content:"";height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,var(--gl))}
+.orn:after{background:linear-gradient(90deg,var(--gl),transparent)}
+.orn svg{width:14px;height:14px}
+.role{font:italic 500 clamp(21px,2.6vw,28px)/1.2 "Cormorant Garamond",serif;color:#f1eee6}
+.lede{max-width:60ch;margin:18px auto 0;font-size:clamp(18px,1.7vw,20px);color:#ede6d6}
+.roles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;margin-top:22px}
+.roles div{padding:4px 30px;border-left:1px solid rgba(216,185,104,.5);text-align:center}
+.roles div:first-child{border-left:0}
+.roles b{display:block;font:600 clamp(34px,4vw,44px)/1 "Cormorant Garamond",serif;color:#fff}
+.roles small{font:italic 16px/1.3 "EB Garamond",serif;color:#cfc5ae}
+.path{margin-top:clamp(32px,4vw,52px);text-align:left;border:1px solid rgba(216,185,104,.55);outline:1px solid rgba(216,185,104,.25);outline-offset:5px;padding:20px clamp(12px,2.4vw,28px) 16px;background:rgba(0,0,0,.25)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin-bottom:14px}
+.ph h2{font:700 clamp(22px,2.4vw,28px) "Cormorant SC",serif;color:var(--gl)}
+.ph span{font:italic 15px "EB Garamond",serif;color:#cfc5ae}
+.stairs,.codes,.stages{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:clamp(2px,.5vw,6px)}
+.stairs{align-items:end;height:clamp(150px,20vw,210px)}
+.st{position:relative;border:1px solid rgba(216,185,104,.7);border-bottom:0;background:linear-gradient(180deg,rgba(216,185,104,.20),rgba(216,185,104,.12));height:var(--h)}
+.st:before{content:"";position:absolute;left:50%;top:-6px;width:9px;height:9px;margin-left:-4.5px;background:var(--gl);transform:rotate(45deg);box-shadow:0 0 0 2px var(--deep)}
+.codes{border-top:1px solid var(--gl);padding-top:6px;font:600 clamp(12px,1.4vw,16px)/1 "Cormorant Garamond",serif;color:#fff;text-align:center}
+.stages{margin-top:10px}
+.stages div{border-top:1px solid rgba(216,185,104,.5);padding-top:5px;text-align:center;font:italic 14px/1.25 "EB Garamond",serif;color:#cfc5ae}
+.stages b{display:block;font:700 15px/1.15 "Cormorant SC",serif;font-style:normal;color:#fff}
+@media(prefers-reduced-motion:no-preference){.st{animation:rise 1s ease-out both}@keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}}
+.nav{display:flex;justify-content:center;gap:4px 22px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px)}
+.nav a{flex:none;font:700 17px "Cormorant SC",serif;color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--goldt);border-bottom-color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+@media(max-width:1100px){.nav{justify-content:flex-start}}
+.body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:start}
+.brief{margin:0 0 34px}
+.brief h2{font:700 20px "Cormorant SC",serif;color:var(--goldt);text-align:center;margin:0 0 4px}
+.brief>p{text-align:center;color:var(--soft);font:italic 17px/1.45 "EB Garamond",serif;margin:0 0 16px}
+.brief ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.brief a{display:flex;flex-direction:column;gap:4px;height:100%;padding:16px 18px;background:var(--panel);border:1px solid var(--rule);border-top:2px solid var(--gold);text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.brief a:hover,.brief a:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.13)}
+.brief small{font:700 13px "Cormorant SC",serif;letter-spacing:.08em;color:var(--goldt)}
+.brief b{font:600 21px/1.2 "Cormorant Garamond",serif;color:var(--head)}
+.brief span{font-size:16px;line-height:1.45;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.brief a{transition:none}.brief a:hover{transform:none}}
+.msg{margin:0 0 34px;padding:clamp(22px,3vw,34px);background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-7px}
+.msg h2{font:700 20px "Cormorant SC",serif;color:var(--goldt);margin-bottom:14px;text-align:center}
+.diff{list-style:none;margin:0;padding:0}
+.diff li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;padding:9px 0;border-top:1px solid var(--rule);font-size:17px;line-height:1.5}
+.diff li:first-child{border-top:0}
+.diff svg{width:10px;height:10px;margin-top:8px;color:var(--gold)}
+.diff b{font:600 20px/1.3 "Cormorant Garamond",serif;color:var(--head)}
+.ch{display:grid;grid-template-columns:minmax(0,6.5rem) minmax(0,1fr);gap:0 clamp(16px,3vw,32px);padding:clamp(26px,3.5vw,40px) 0;border-top:1px solid var(--rule)}
+.yr{font:italic 600 clamp(22px,2.3vw,28px)/1 "Cormorant Garamond",serif;color:var(--goldt);padding-top:6px;border-top:1px solid var(--gold);align-self:start}
+.ch h2{font-size:clamp(30px,3.4vw,40px);color:var(--head);margin-bottom:14px}
+.ch p{max-width:64ch}
+.por{list-style:none;margin:6px 0 0;padding:0;border-block:1px solid var(--gold)}
+.por li{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:4px 18px;padding:12px 4px;border-top:1px solid var(--rule)}
+.por li:first-child{border-top:0}
+.por b{font:700 19px/1.3 "Cormorant SC",serif;color:var(--head)}
+.doms{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:8px}
+.dom{border:1px solid var(--rule);border-top:2px solid var(--gold);padding:14px 16px 6px;background:var(--panel)}
+.dom:last-child{grid-column:1/-1}
+.dom h3{margin:0 0 6px;font:700 20px "Cormorant SC",serif;color:var(--goldt)}
+.dom ol{list-style:none;margin:0;padding:0}
+.dom li{padding:8px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4;color:var(--soft)}
+.dom li:first-child{border-top:0}
+.dom li b{display:block;font:600 19px/1.2 "Cormorant Garamond",serif;color:var(--ink)}
+.dom li i{font-style:normal;color:var(--goldt);margin-right:4px}
+.scale{list-style:none;margin:10px 0 20px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:8px}
+.scale li{border:1px solid var(--rule);border-top:2px solid var(--gold);background:var(--panel);padding:12px 12px 10px;font-size:15px;line-height:1.4;color:var(--soft)}
+.scale li:nth-child(1){min-height:150px}.scale li:nth-child(2){min-height:170px}.scale li:nth-child(3){min-height:190px}.scale li:nth-child(4){min-height:210px;border-color:var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 40%,transparent);outline-offset:-5px}
+.scale b{display:block;font:700 20px/1.1 "Cormorant SC",serif;color:var(--head);margin-bottom:6px}
+.scale small{display:block;font:600 15px "Cormorant Garamond",serif;color:var(--goldt)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));margin:8px 0 24px;border-block:1px solid var(--gold)}
+.fig{padding:18px 16px 16px;text-align:center;border-left:1px solid var(--rule)}
+.fig:first-child{border-left:0}
+.fig small{display:block;font:700 15px "Cormorant SC",serif;color:var(--goldt)}
+.fig b{display:block;font:600 clamp(28px,2.6vw,36px)/1.05 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap;margin:4px 0}
+.fig span{display:block;font-size:15px;line-height:1.4;color:var(--soft)}
+.eng{counter-reset:e;list-style:none;margin:6px 0 0;padding:0}
+.eng li{counter-increment:e;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:0 12px;padding:10px 0;border-top:1px solid var(--rule)}
+.eng li:before{content:counter(e,upper-roman);font:600 22px/1.2 "Cormorant Garamond",serif;color:var(--goldt);text-align:right}
+.eng b{font:600 20px/1.25 "Cormorant Garamond",serif;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4;margin:6px 0 10px;border-block:1px solid var(--gold)}
+th{font:700 16px "Cormorant SC",serif;color:var(--goldt);text-align:left;padding:10px 10px 8px;border-bottom:1px solid var(--gold)}
+td{padding:10px;border-top:1px solid var(--rule);vertical-align:top}
+td:first-child{font:600 18px/1.2 "Cormorant Garamond",serif;color:var(--head);white-space:nowrap}
+td:nth-child(2){white-space:nowrap}
+.wl td:nth-child(2){white-space:normal}
+.cyc{list-style:none;margin:8px 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px 0;border-block:1px solid var(--gold)}
+.cyc li{flex:1 1 7em;padding:10px;border-left:1px solid var(--rule);font-size:15px;line-height:1.35;color:var(--soft)}
+.cyc li:first-child{border-left:0}
+.cyc b{display:block;font:700 18px "Cormorant SC",serif;color:var(--head)}
+.hon{list-style:none;margin:4px 0 18px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));border-block:1px solid var(--gold)}
+.hon li{display:flex;gap:12px;align-items:baseline;padding:10px 6px;border-top:1px solid var(--rule);font:600 19px/1.25 "Cormorant Garamond",serif}
+.hon li span{font:600 14px "Cormorant Garamond",serif;color:var(--goldt);flex:none;width:1.6em}
+aside{background:var(--panel);border:1px solid var(--gold);outline:1px solid color-mix(in srgb,var(--gold) 45%,transparent);outline-offset:-7px;padding:30px 28px 18px}
+@media(min-width:901px){aside{position:sticky;top:96px}}
+aside h2{font:700 30px "Cormorant SC",serif;color:var(--head);text-align:center}
+aside .orn{color:var(--gold);margin:6px auto 4px}
+aside .orn:before{background:linear-gradient(90deg,transparent,var(--gold))}
+aside .orn:after{background:linear-gradient(90deg,var(--gold),transparent)}
+aside h3{font:700 18px "Cormorant SC",serif;color:var(--goldt);margin:18px 0 4px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{padding:9px 0;border-top:1px solid var(--rule);font-size:16px;line-height:1.4}
+aside li b{display:block;font:600 18px/1.25 "Cormorant Garamond",serif}
+aside li span{color:var(--soft);font-style:italic}
+.cta{background:radial-gradient(90% 120% at 50% 0%,#2b2720,var(--deep));color:#fff;border-top:1px solid var(--gold)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:stretch}
+.adm{border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;padding:clamp(24px,3.5vw,40px);background:rgba(0,0,0,.25)}
+.adm .org{display:block;margin-bottom:10px}
+.cta h2{font-size:clamp(30px,3.6vw,44px)}
+.cta p{max-width:52ch;margin:12px 0 0;color:#ede6d6}
+.steps{list-style:none;margin:18px 0 20px;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid rgba(216,185,104,.35);color:#ede6d6;font-size:17px;line-height:1.45}
+.steps li:before{content:counter(s,upper-roman);font:600 20px/1.2 "Cormorant Garamond",serif;color:var(--gl);text-align:right}
+.steps b{font:600 19px "Cormorant Garamond",serif;color:#fff}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding-top:16px;border-top:1px solid var(--gl)}
+.mail small{display:block;font:700 15px "Cormorant SC",serif;color:var(--gl)}
+.mail a{font:600 clamp(20px,2.2vw,24px)/1.2 "Cormorant Garamond",serif;color:#fff;overflow-wrap:anywhere}
+button{font:700 17px "Cormorant SC",serif;background:transparent;color:var(--gl);border:1px solid var(--gl);padding:0 22px;min-height:44px;cursor:pointer}
+button:hover{background:var(--gl);color:var(--deep)}
+.fdr{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fdr svg{width:54px;height:auto;margin-bottom:8px}
+.fdr p{text-align:center;margin:12px auto 22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 30px;background:var(--gl);color:var(--deep);font:700 19px "Cormorant SC",serif;text-decoration:none;border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.5);outline-offset:4px}
+.btn:hover{background:#fff}
+footer{font-size:16px;color:var(--soft)}
+footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12px;text-align:center}
+.refs p{padding-left:2em;text-indent:-2em;color:var(--ink);margin:0 0 8px;overflow-wrap:anywhere}
+.cite{text-align:center;margin-top:28px;padding-top:18px;border-top:1px solid var(--rule)}
+.cite p{margin:0 0 6px}
+@media(max-width:900px){.body,.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}.yr{margin-bottom:12px;border-top:0}.roles div{flex:1 1 0;padding:4px 6px}.stages{display:none}.por li{grid-template-columns:minmax(0,1fr)}.scale{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.scale li{min-height:0 !important}
+ table,thead,tbody,tr,td{display:block}thead{display:none}tr{padding:10px 0;border-top:1px solid var(--rule)}td{border:0;padding:2px 0;white-space:normal !important}td:nth-child(2){color:var(--soft);font-style:italic}}
+.topics{list-style:none;margin:18px 0 20px;padding:0}
+.topics li{position:relative;padding:10px 0 10px 24px;border-top:1px solid rgba(216,185,104,.35);color:#ede6d6;font-size:17px;line-height:1.45}
+.topics li:before{content:"";position:absolute;left:3px;top:18px;width:8px;height:8px;background:var(--gl);transform:rotate(45deg)}
+.topics b{font:600 19px "Cormorant Garamond",serif;color:#fff}
+
+.g-hero{padding-bottom:60px}
+.g-hero .lede{max-width:700px}
+.sec{padding:clamp(48px,6vw,76px) 0 0}
+.sec .ttl{text-align:center;margin:0 auto 30px;max-width:820px}
+.sec .ttl small{display:block;font:700 15px "Cormorant SC",serif;letter-spacing:.12em;color:var(--goldt);margin-bottom:6px}
+.sec .ttl h2{font:600 clamp(32px,4.2vw,44px)/1.1 "Cormorant Garamond",serif;color:var(--head);margin:0 0 12px}
+.sec .ttl p{margin:0;color:var(--soft);font:italic 19px/1.55 "EB Garamond",serif}
+/* seal explorer (sl-) */
+.sl-x{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sl-fig{margin:0;position:relative}
+.sl-svg{width:100%;height:auto;display:block;max-width:620px;margin:0 auto;filter:drop-shadow(0 0 28px rgba(216,185,104,.12))}
+.sl-l{transition:opacity .45s ease}
+.sl-x.focus .sl-l{opacity:.14}.sl-x.focus .sl-l.on{opacity:1}
+.sl-x.focus .sl-l.on.sl-con{opacity:.75}
+.sl-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.sl-tabs button{font:600 15px "Cormorant SC",serif;letter-spacing:.08em;color:var(--goldt);background:transparent;border:1px solid var(--gl);padding:9px 14px;min-height:44px;cursor:pointer;border-radius:2px}
+.sl-tabs button[aria-selected=true]{background:color-mix(in srgb,var(--gold) 20%,transparent);color:var(--head);border-color:var(--gold)}
+.sl-tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sl-pan{border-left:2px solid var(--gold);padding:4px 0 4px 22px;min-height:260px}
+.sl-pan h3{font:600 30px/1.15 "Cormorant Garamond",serif;color:var(--head);margin:0 0 4px}
+.sl-pan .was{font:700 13px "Cormorant SC",serif;letter-spacing:.14em;color:var(--goldt);margin:0 0 14px}
+.sl-pan p{font:18px/1.65 "EB Garamond",serif;margin:0 0 12px}
+.sl-pan .here{border-top:1px solid var(--gl);padding-top:12px;margin-top:14px}
+.sl-pan .here b{font:700 13px "Cormorant SC",serif;letter-spacing:.14em;color:var(--goldt);display:block;margin-bottom:4px}
+.sl-play{font:600 15px "Cormorant SC",serif;letter-spacing:.08em;background:none;border:0;color:var(--goldt);cursor:pointer;padding:10px 0;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+/* drawing animation, in the order of the old formula */
+.sl-svg.draw [pathLength]{stroke-dasharray:1;stroke-dashoffset:1;animation:sl-draw 1.4s ease forwards}
+.sl-svg.draw .sl-in [pathLength]{animation-delay:.1s}.sl-svg.draw .sl-sq [pathLength]{animation-delay:1s}
+.sl-svg.draw .sl-tri [pathLength]{animation-delay:1.9s}.sl-svg.draw .sl-outer [pathLength]{animation-delay:2.8s}
+.sl-svg.draw .sl-ring [pathLength]{animation-delay:3.8s}
+.sl-svg.draw .sl-hatch,.sl-svg.draw .sl-con,.sl-svg.draw .sl-pts,.sl-svg.draw .sl-k,.sl-svg.draw .sl-ring>g[fill]{opacity:0;animation:sl-fade 1.2s ease forwards}
+.sl-svg.draw .sl-con,.sl-svg.draw .sl-pts{animation-delay:3.4s}.sl-svg.draw .sl-hatch{animation-delay:3.6s}
+.sl-svg.draw .sl-k{animation-delay:4.4s}.sl-svg.draw .sl-ring>g[fill]{animation-delay:4.8s}
+@keyframes sl-draw{to{stroke-dashoffset:0}}@keyframes sl-fade{to{opacity:1}}
+.sl-svg.draw .sl-con{animation-name:sl-fade6}@keyframes sl-fade6{to{opacity:.6}}
+@media (prefers-reduced-motion:reduce){.sl-svg.draw *{animation:none!important;stroke-dashoffset:0!important;opacity:revert!important}}
+/* formula steps */
+.sl-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--gl);outline:1px solid rgba(216,185,104,.45);outline-offset:-9px;margin:0;padding:0;list-style:none;counter-reset:st}
+.sl-steps li{padding:26px 20px 24px;text-align:center;border-left:1px solid var(--gl)}.sl-steps li:first-child{border-left:0}
+.sl-steps svg{width:84px;height:84px;display:block;margin:0 auto 12px}
+.sl-steps b{display:block;font:600 22px "Cormorant Garamond",serif;color:var(--head)}
+.sl-steps span{font:16px/1.5 "EB Garamond",serif;color:var(--soft)}
+.sl-steps i{font:700 13px "Cormorant SC",serif;letter-spacing:.14em;color:var(--goldt);font-style:normal;display:block;margin-bottom:6px}
+.sl-prose{max-width:760px;margin:0 auto}
+.sl-prose p{font:19px/1.7 "EB Garamond",serif;margin:0 0 16px}
+.sl-motto{text-align:center;margin:8px auto 0;max-width:820px}
+.sl-motto .lat{font:600 clamp(30px,5vw,54px)/1.1 Cinzel,"Cormorant SC",serif;letter-spacing:.12em;color:var(--gold)}
+.sl-motto .tr{font:italic 22px "EB Garamond",serif;color:var(--soft);margin:10px 0 18px}
+.sl-note{font:italic 17px/1.6 "EB Garamond",serif;color:var(--soft);text-align:center;max-width:720px;margin:26px auto 0}
+.sl-refs{max-width:820px;margin:0 auto;padding:0;list-style:none}
+.sl-refs li{font:17px/1.6 "EB Garamond",serif;padding-left:2em;text-indent:-2em;margin:0 0 10px}
+@media (max-width:860px){.sl-x{grid-template-columns:1fr}.sl-pan{min-height:0}.sl-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.sl-steps li:nth-child(3){border-left:0}.sl-steps li:nth-child(n+3){border-top:1px solid var(--gl)}}
+@media (max-width:420px){.sl-steps{grid-template-columns:1fr}.sl-steps li{border-left:0!important;border-top:1px solid var(--gl)}.sl-steps li:first-child{border-top:0}}
+</style>
+<meta name="description" content="The meaning of the Kassem Institute seal: the Philosopher&#x27;s Stone as a picture of the mind mastering itself, a Roman K drawn with compass and ruler, and the motto From lead, gold.">
+<link rel="canonical" href="https://kasseminstitute.github.io/seal/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kassem Institute">
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="The Kassem Seal: The Philosopher&#x27;s Stone | Kassem Institute">
+<meta property="og:description" content="The meaning of the Kassem Institute seal: the Philosopher&#x27;s Stone as a picture of the mind mastering itself, a Roman K drawn with compass and ruler, and the motto From lead, gold.">
+<meta property="og:url" content="https://kasseminstitute.github.io/seal/">
+<meta property="og:image" content="https://kasseminstitute.github.io/img/share/seal.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Kassem Seal: The Philosopher&#x27;s Stone · From lead, gold. The Kassem Institute seal, the Philosopher's Stone, in gold on black.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Kassem Seal: The Philosopher&#x27;s Stone | Kassem Institute">
+<meta name="twitter:description" content="The meaning of the Kassem Institute seal: the Philosopher&#x27;s Stone as a picture of the mind mastering itself, a Roman K drawn with compass and ruler, and the motto From lead, gold.">
+<meta name="twitter:image" content="https://kasseminstitute.github.io/img/share/seal.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "@id": "https://kasseminstitute.github.io/seal/#page", "url": "https://kasseminstitute.github.io/seal/", "name": "The Kassem Seal: The Philosopher's Stone | Kassem Institute", "description": "The meaning of the Kassem Institute seal: the Philosopher's Stone as a picture of the mind mastering itself, a Roman K drawn with compass and ruler, and the motto From lead, gold.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://kasseminstitute.github.io/#site"}, "publisher": {"@id": "https://kasseminstitute.github.io/#org"}, "primaryImageOfPage": "https://kasseminstitute.github.io/img/share/seal.png", "dateModified": "2026-12-17"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kassem Institute", "item": "https://kasseminstitute.github.io/"}, {"@type": "ListItem", "position": 2, "name": "The Kassem Seal", "item": "https://kasseminstitute.github.io/seal/"}]}</script>
+<style id="site-bar-css">
+.sitebar{background:#0a0a0a;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
+.sitebar .in{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;max-width:1180px;margin:0 auto;min-height:52px}
+.sitebar .home{font:700 18px "Cormorant SC",Georgia,serif;letter-spacing:.06em;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.sitebar .home svg{width:22px;height:24px}
+.sitebar ul{display:flex;gap:2px 16px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.sitebar ul a{font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.04em;color:#e9e4d4;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#d8b968;border-bottom-color:#d8b968}
+#terms td:nth-child(2),#privacy td:nth-child(2){white-space:normal}
+.sitebar .shopbtn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border:1px solid #d8b968;border-radius:999px;color:#f0d89a;font:700 15px "Cormorant SC",Georgia,serif;letter-spacing:.1em;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.sitebar .shopbtn svg{width:16px;height:16px}
+.sitebar .shopbtn:hover,.sitebar .shopbtn:focus-visible,.sitebar ul a.shopbtn:hover,.sitebar ul a.shopbtn:focus-visible{background:#d8b968;color:#0a0a0a !important}
+.sitebar ul a.shopbtn{color:#f0d89a !important;border:1px solid #d8b968 !important;min-height:38px;align-self:center}
+.sitebar .shopli{display:flex;align-items:center}
+.sitebar .shopm{display:none}
+@media(max-width:820px){.sitebar .shopm{display:inline-flex;order:2;margin-left:auto;min-height:44px;padding:0 14px}.sitebar .mtog{order:3}.sitebar .shopli{display:none}}
+@media(max-width:360px){.sitebar .shopbtn{padding:0 10px}.sitebar .shopbtn svg{display:none}}
+@media print{.sitebar{display:none}}
+</style>
+<style id="sitefree-css">
+.sitefree{background:#14110a;border-bottom:1px solid rgba(216,185,104,.45);padding:8px max(5vw,16px);text-align:center;font:16px/1.4 "EB Garamond",Georgia,serif;color:#e9e4d4}
+.sitefree b{font:700 15px "Cormorant SC",Georgia,serif;letter-spacing:.08em;color:#d8b968;margin-right:8px}
+.sitefree a{color:#f0d89a;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;min-height:32px}
+.sitefree a:hover,.sitefree a:focus-visible{color:#fff}
+.sitefoot{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px;max-width:min(1080px,100%);box-sizing:border-box;margin:0 auto 14px;padding:0 14px 14px;border-bottom:1px solid rgba(216,185,104,.35);font:600 16px "Cormorant SC",Georgia,serif;letter-spacing:.03em}
+.sitefoot b{width:100%;text-align:center;color:inherit;font-size:15px;letter-spacing:.12em}
+.sitefoot a{color:inherit;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.sitefoot a:hover,.sitefoot a:focus-visible{text-decoration:underline}
+.sitefoot .indep{width:100%;box-sizing:border-box;margin:0 0 12px;padding:12px 16px;border:1px solid rgba(216,185,104,.35);border-left:0;border-right:0;text-align:center;font:italic 400 16px/1.5 "EB Garamond",Georgia,serif;letter-spacing:0}
+.sitefoot .indep strong{display:block;font:700 14px "Cormorant SC",Georgia,serif;font-style:normal;letter-spacing:.14em;color:#d8b968;margin-bottom:2px}
+.sitefoot .indep a{display:inline;min-height:0;font:700 15px "Cormorant SC",Georgia,serif;font-style:normal;letter-spacing:.06em;color:#f0d89a;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.sitefoot .indep a:after{content:" →"}
+@media print{.sitefree{display:none}}
+@media(max-width:600px){.sitefree .sfx{display:none}.sitefree{font-size:15px;padding:6px 14px}}
+</style>
+<style id="seal-css">
+/* Dec 17 2026: foil-on-paper seal (an <image> inside each former crest <svg>, so every existing size rule still applies) */
+svg[data-kseal]{overflow:visible}
+.hero svg.crest[data-kseal]{width:clamp(150px,17vw,212px)!important;height:auto!important;filter:drop-shadow(0 14px 30px rgba(0,0,0,.65)) drop-shadow(0 0 34px rgba(216,185,104,.16))!important}
+.orgl svg.crest[data-kseal],.intro svg.crest[data-kseal]{width:76px!important}
+.nf svg.crest[data-kseal]{width:150px!important;height:auto!important}
+.colo svg[data-kseal]{width:80px!important;height:88px!important}
+.sitebar .home svg[data-kseal]{width:26px!important;height:28px!important}
+@media (max-width:520px){.hero svg.crest[data-kseal]{width:150px!important}}
+</style>
+<script>window.KMW_PG={"KMW-01-I1": 131, "KMW-00-F0": 199};</script>
+<style id="kassem-dark">@media all{:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
+<style id="kassem-theme">
+/* Kassem Institute: black and gold */
+::selection{background:#d8b968;color:#0a0a0a}
+body{background:var(--bg);text-rendering:optimizeLegibility;font-feature-settings:"liga","kern","onum"}
+/* Dark bands: deep black with a warm lamp-light glow, an engraved texture and a gold double frame */
+.hero,.cta{position:relative;isolation:isolate;
+ background:
+  repeating-linear-gradient(135deg,rgba(255,255,255,.014) 0 1px,transparent 1px 7px),
+  radial-gradient(80% 70% at 50% -10%,rgba(216,185,104,.16) 0%,rgba(216,185,104,0) 60%),
+  radial-gradient(90% 80% at 50% 0%,#24211b 0%,#121110 55%,#0a0a0a 100%) !important}
+.hero:before,.cta:before{content:"";position:absolute;inset:14px;border:1px solid rgba(216,185,104,.42);outline:1px solid rgba(216,185,104,.16);outline-offset:4px;pointer-events:none;z-index:-1}
+.hero{border-bottom:0 !important;box-shadow:inset 0 -1px 0 #b8902f,inset 0 -4px 0 #0a0a0a,inset 0 -5px 0 rgba(216,185,104,.55)}
+.cta{border-top:0 !important;box-shadow:inset 0 1px 0 #b8902f,inset 0 4px 0 #0a0a0a,inset 0 5px 0 rgba(216,185,104,.55)}
+.hero h1{letter-spacing:.015em;text-shadow:0 1px 0 rgba(0,0,0,.6),0 0 40px rgba(216,185,104,.12)}
+.hero .org,.cta .org{letter-spacing:.16em}
+.hero .crest{filter:drop-shadow(0 6px 18px rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(216,185,104,.18))}
+/* Gold as metal, not paint */
+.btn{background:linear-gradient(180deg,#ecd592 0%,#d8b968 45%,#b8902f 100%) !important;color:#0a0a0a !important;border-color:#b8902f !important;text-shadow:0 1px 0 rgba(255,255,255,.35);box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 6px 18px rgba(0,0,0,.25)}
+.btn:hover{filter:brightness(1.06)}
+/* Headings: black ink, gold small-caps eyebrows */
+
+.nav{background:color-mix(in srgb,var(--bg) 92%,transparent) !important;border-bottom:1px solid var(--rule)}
+.nav a:hover{color:var(--goldt) !important}
+/* Section rules become gold hairlines with a centred lozenge where pages use them */
+hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#b8902f,transparent)}
+/* Panels and cards on parchment, trimmed in gold */
+.msg{border-color:#b8902f !important}
+.card{background:linear-gradient(180deg,var(--panel),var(--bg)) !important;border-top:3px solid #b8902f !important}
+.card:hover,.card:focus-visible{box-shadow:0 14px 34px rgba(0,0,0,.14),0 0 0 1px rgba(184,144,47,.45) !important}
+/* Site bar: black lacquer with a double gold rule */
+.sitebar{background:linear-gradient(180deg,#141311,#0a0a0a) !important;border-bottom:1px solid #b8902f !important;box-shadow:0 3px 0 -2px #0a0a0a,0 4px 0 -2px rgba(216,185,104,.5)}
+.sitebar .home{color:#f3ead2 !important;letter-spacing:.1em}
+.sitebar ul a{color:#d9d0bb !important}
+.sitebar ul a:hover,.sitebar ul a[aria-current=page]{color:#e6c977 !important;border-bottom-color:#d8b968 !important}
+footer{border-top:1px solid #b8902f}
+@media all{.card{background:var(--panel) !important}}
+/* ---- Quality pass: cross-browser, mobile, accessibility ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{max-width:100%;height:auto}
+:focus-visible{outline:2px solid #d8b968;outline-offset:3px;border-radius:2px}
+.nav{-webkit-backdrop-filter:blur(8px);background:rgba(11,10,9,.94)}
+@supports (background:color-mix(in srgb,red 50%,blue)){.nav{background:color-mix(in srgb,var(--bg) 92%,transparent) !important}}
+.mail a{display:inline-block;padding:8px 0}
+.hfoot a,footer .cite a{display:inline-block;padding:12px 6px;margin:-12px -2px}
+@media (max-width:640px){.stages div,.codes span{font-size:13px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+@media (max-width:480px){.roles small{font-size:14px;line-height:1.3}.roles b{font-size:30px}.hero .org{letter-spacing:.09em;line-height:1.5}.hero:before,.cta:before{inset:8px}}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 16px;background:#d8b968;color:#0a0a0a;font:700 16px "Cormorant SC",Georgia,serif;text-decoration:none}
+.skip:focus{top:10px}
+.wrap:not(.band .wrap):not(.band.wrap){padding-inline:max(5vw,16px)}
+@media (max-width:560px){.bar{height:auto;min-height:58px}.bar div{writing-mode:vertical-rl;transform:rotate(180deg);padding:8px 0;font-size:12px;letter-spacing:.08em;min-height:74px}}
+/* Mobile menu: one tidy bar, links in a gold-ruled drawer */
+.sitebar .mtog{display:none}
+@media (max-width:820px){
+ .sitebar .in{flex-wrap:nowrap;min-height:58px}
+ .sitebar.js .mtog{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;background:transparent;border:1px solid rgba(216,185,104,.6);color:#e6c977;font:700 15px "Cormorant SC",Georgia,serif;letter-spacing:.12em;cursor:pointer;border-radius:0}
+ .sitebar.js .mtog i{display:block;width:16px;height:1px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor;transition:transform .2s}
+ .sitebar.js.open .mtog i{background:transparent;box-shadow:none}
+ .sitebar.js.open .mtog i:before,.sitebar.js.open .mtog i:after{content:"";position:absolute;left:0;top:0;width:16px;height:1px;background:currentColor;transform:rotate(45deg)}
+ .sitebar.js.open .mtog i:after{transform:rotate(-45deg)}
+ .sitebar.js .mtog i{position:relative}
+ .sitebar.js nav{position:absolute;left:0;right:0;top:100%;z-index:50;background:linear-gradient(180deg,#121110,#0a0a0a);border-bottom:1px solid #b8902f;box-shadow:0 18px 40px rgba(0,0,0,.45);display:none}
+ .sitebar.js.open nav{display:block}
+ .sitebar.js nav ul{flex-direction:column;gap:0;padding:6px max(5vw,16px) 14px}
+ .sitebar.js nav li+li{border-top:1px solid rgba(216,185,104,.2)}
+ .sitebar.js nav ul a{display:flex;min-height:50px;font-size:18px;border-bottom:0 !important}
+ .sitebar{position:relative}
+}
+/* QA pass 2 (Dec 10) */
+.slabels div{font-size:clamp(12.5px,1.2vw,15px) !important}
+.stages small{font-size:12.5px}
+aside.unstick{position:static !important}
+.shelfx{overflow-y:hidden}
+.mainc :is(p,li,dd,figcaption,blockquote),footer p{overflow-wrap:break-word}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;width:14px;height:14px;cursor:pointer;background:linear-gradient(45deg,transparent 42%,#a8873e 42%,#a8873e 58%,transparent 58%),linear-gradient(-45deg,transparent 42%,#a8873e 42%,#a8873e 58%,transparent 58%)}
+html,.shelfx,.gtrack,.tw,[class*=scroll],nav{scrollbar-color:rgba(201,164,92,.6) transparent}
+.shelfx,.gtrack,.tw{scrollbar-width:thin}
+.stairs .st{background:linear-gradient(180deg,rgba(216,185,104,.62),rgba(216,185,104,.18)) !important;border-color:#d8b968 !important}
+.stairs .st:hover{background:linear-gradient(180deg,rgba(236,213,146,.8),rgba(216,185,104,.25)) !important}
+</style>
+<style id="kassem-renaissance">
+/* Engraved sunburst behind every hero crest, filigree in each corner of the frame */
+.hero:after,.cta:after{content:"";position:absolute;inset:8px;pointer-events:none;z-index:-1;
+ background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cg transform=%22%22%3E%3Cg fill=%22none%22 stroke=%22%23d8b968%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M3 61V20C3 10 10 3 20 3h41%22 stroke-width=%221.3%22/%3E%3Cpath d=%22M10 61V24c0-8 6-14 14-14h37%22 stroke-width=%22.8%22 opacity=%22.55%22/%3E%3Cpath d=%22M17 40c0-13 10-23 23-23%22 stroke-width=%22.9%22 opacity=%22.8%22/%3E%3Cpath d=%22M17 40c4 0 7-3 7-7M40 17c0 4-3 7-7 7%22 stroke-width=%22.9%22 opacity=%22.8%22/%3E%3C/g%3E%3Cpath d=%22M20 15l5-5 5 5-5 5zM15 20l-5 5 5 5 5-5z%22 fill=%22%23d8b968%22 opacity=%22.9%22/%3E%3Ccircle cx=%223%22 cy=%2261%22 r=%221.6%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2261%22 cy=%223%22 r=%221.6%22 fill=%22%23d8b968%22/%3E%3C/g%3E%3C/svg%3E") left top/58px 58px no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cg transform=%22translate(64 0) scale(-1 1)%22%3E%3Cg fill=%22none%22 stroke=%22%23d8b968%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M3 61V20C3 10 10 3 20 3h41%22 stroke-width=%221.3%22/%3E%3Cpath d=%22M10 61V24c0-8 6-14 14-14h37%22 stroke-width=%22.8%22 opacity=%22.55%22/%3E%3Cpath d=%22M17 40c0-13 10-23 23-23%22 stroke-width=%22.9%22 opacity=%22.8%22/%3E%3Cpath d=%22M17 40c4 0 7-3 7-7M40 17c0 4-3 7-7 7%22 stroke-width=%22.9%22 opacity=%22.8%22/%3E%3C/g%3E%3Cpath d=%22M20 15l5-5 5 5-5 5zM15 20l-5 5 5 5 5-5z%22 fill=%22%23d8b968%22 opacity=%22.9%22/%3E%3Ccircle cx=%223%22 cy=%2261%22 r=%221.6%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2261%22 cy=%223%22 r=%221.6%22 fill=%22%23d8b968%22/%3E%3C/g%3E%3C/svg%3E") right top/58px 58px no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cg transform=%22translate(0 64) scale(1 -1)%22%3E%3Cg fill=%22none%22 stroke=%22%23d8b968%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M3 61V20C3 10 10 3 20 3h41%22 stroke-width=%221.3%22/%3E%3Cpath d=%22M10 61V24c0-8 6-14 14-14h37%22 stroke-width=%22.8%22 opacity=%22.55%22/%3E%3Cpath d=%22M17 40c0-13 10-23 23-23%22 stroke-width=%22.9%22 opacity=%22.8%22/%3E%3Cpath d=%22M17 40c4 0 7-3 7-7M40 17c0 4-3 7-7 7%22 stroke-width=%22.9%22 opacity=%22.8%22/%3E%3C/g%3E%3Cpath d=%22M20 15l5-5 5 5-5 5zM15 20l-5 5 5 5 5-5z%22 fill=%22%23d8b968%22 opacity=%22.9%22/%3E%3Ccircle cx=%223%22 cy=%2261%22 r=%221.6%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2261%22 cy=%223%22 r=%221.6%22 fill=%22%23d8b968%22/%3E%3C/g%3E%3C/svg%3E") left bottom/58px 58px no-repeat,url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cg transform=%22translate(64 64) scale(-1 -1)%22%3E%3Cg fill=%22none%22 stroke=%22%23d8b968%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M3 61V20C3 10 10 3 20 3h41%22 stroke-width=%221.3%22/%3E%3Cpath d=%22M10 61V24c0-8 6-14 14-14h37%22 stroke-width=%22.8%22 opacity=%22.55%22/%3E%3Cpath d=%22M17 40c0-13 10-23 23-23%22 stroke-width=%22.9%22 opacity=%22.8%22/%3E%3Cpath d=%22M17 40c4 0 7-3 7-7M40 17c0 4-3 7-7 7%22 stroke-width=%22.9%22 opacity=%22.8%22/%3E%3C/g%3E%3Cpath d=%22M20 15l5-5 5 5-5 5zM15 20l-5 5 5 5 5-5z%22 fill=%22%23d8b968%22 opacity=%22.9%22/%3E%3Ccircle cx=%223%22 cy=%2261%22 r=%221.6%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2261%22 cy=%223%22 r=%221.6%22 fill=%22%23d8b968%22/%3E%3C/g%3E%3C/svg%3E") right bottom/58px 58px no-repeat}
+.hero{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22%3E%3Cdefs%3E%3CradialGradient id=%22f%22 cx=%22800%22 cy=%22230%22 r=%22620%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.95%22/%3E%3Cstop offset=%22.55%22 stop-color=%22%23fff%22 stop-opacity=%22.35%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3Cmask id=%22m%22%3E%3Crect width=%221600%22 height=%22900%22 fill=%22url(%23f)%22/%3E%3C/mask%3E%3C/defs%3E%3Cg mask=%22url(%23m)%22 stroke=%22%23d8b968%22 fill=%22none%22 opacity=%22.16%22%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221700.0%22 y2=%22230.0%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221698.1%22 y2=%22288.9%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221692.3%22 y2=%22347.5%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221682.7%22 y2=%22405.6%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221669.3%22 y2=%22462.9%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221652.2%22 y2=%22519.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221631.5%22 y2=%22574.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221607.2%22 y2=%22628.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221579.4%22 y2=%22680.0%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221548.3%22 y2=%22730.0%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221514.0%22 y2=%22777.9%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221476.7%22 y2=%22823.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221436.4%22 y2=%22866.4%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221393.4%22 y2=%22906.7%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221347.9%22 y2=%22944.0%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221300.0%22 y2=%22978.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221250.0%22 y2=%221009.4%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221198.1%22 y2=%221037.2%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221144.4%22 y2=%221061.5%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221089.3%22 y2=%221082.2%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221032.9%22 y2=%221099.3%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22975.6%22 y2=%221112.7%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22917.5%22 y2=%221122.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22858.9%22 y2=%221128.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22800.0%22 y2=%221130.0%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22741.1%22 y2=%221128.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22682.5%22 y2=%221122.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22624.4%22 y2=%221112.7%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22567.1%22 y2=%221099.3%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22510.7%22 y2=%221082.2%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22455.6%22 y2=%221061.5%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22401.9%22 y2=%221037.2%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22350.0%22 y2=%221009.4%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22300.0%22 y2=%22978.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22252.1%22 y2=%22944.0%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22206.6%22 y2=%22906.7%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22163.6%22 y2=%22866.4%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22123.3%22 y2=%22823.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%2286.0%22 y2=%22777.9%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%2251.7%22 y2=%22730.0%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%2220.6%22 y2=%22680.0%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-7.2%22 y2=%22628.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-31.5%22 y2=%22574.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-52.2%22 y2=%22519.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-69.3%22 y2=%22462.9%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-82.7%22 y2=%22405.6%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-92.3%22 y2=%22347.5%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-98.1%22 y2=%22288.9%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-100.0%22 y2=%22230.0%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-98.1%22 y2=%22171.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-92.3%22 y2=%22112.5%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-82.7%22 y2=%2254.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-69.3%22 y2=%22-2.9%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-52.2%22 y2=%22-59.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-31.5%22 y2=%22-114.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22-7.2%22 y2=%22-168.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%2220.6%22 y2=%22-220.0%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%2251.7%22 y2=%22-270.0%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%2286.0%22 y2=%22-317.9%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22123.3%22 y2=%22-363.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22163.6%22 y2=%22-406.4%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22206.6%22 y2=%22-446.7%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22252.1%22 y2=%22-484.0%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22300.0%22 y2=%22-518.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22350.0%22 y2=%22-549.4%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22401.9%22 y2=%22-577.2%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22455.6%22 y2=%22-601.5%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22510.7%22 y2=%22-622.2%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22567.1%22 y2=%22-639.3%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22624.4%22 y2=%22-652.7%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22682.5%22 y2=%22-662.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22741.1%22 y2=%22-668.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22800.0%22 y2=%22-670.0%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22858.9%22 y2=%22-668.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22917.5%22 y2=%22-662.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%22975.6%22 y2=%22-652.7%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221032.9%22 y2=%22-639.3%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221089.3%22 y2=%22-622.2%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221144.4%22 y2=%22-601.5%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221198.1%22 y2=%22-577.2%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221250.0%22 y2=%22-549.4%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221300.0%22 y2=%22-518.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221347.9%22 y2=%22-484.0%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221393.4%22 y2=%22-446.7%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221436.4%22 y2=%22-406.4%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221476.7%22 y2=%22-363.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221514.0%22 y2=%22-317.9%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221548.3%22 y2=%22-270.0%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221579.4%22 y2=%22-220.0%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221607.2%22 y2=%22-168.1%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221631.5%22 y2=%22-114.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221652.2%22 y2=%22-59.3%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221669.3%22 y2=%22-2.9%22 stroke-width=%221.4%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221682.7%22 y2=%2254.4%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221692.3%22 y2=%22112.5%22 stroke-width=%220.7%22/%3E%3Cline x1=%22800%22 y1=%22230%22 x2=%221698.1%22 y2=%22171.1%22 stroke-width=%220.7%22/%3E%3Ccircle cx=%22800%22 cy=%22230%22 r=%22150%22 stroke-width=%22.7%22/%3E%3Ccircle cx=%22800%22 cy=%22230%22 r=%22158%22 stroke-width=%22.7%22/%3E%3Ccircle cx=%22800%22 cy=%22230%22 r=%22300%22 stroke-width=%22.7%22/%3E%3C/g%3E%3C/svg%3E"),repeating-linear-gradient(135deg,rgba(255,255,255,.014) 0 1px,transparent 1px 7px),radial-gradient(80% 70% at 50% -10%,rgba(216,185,104,.16) 0%,rgba(216,185,104,0) 60%),radial-gradient(90% 80% at 50% 0%,#24211b 0%,#121110 55%,#0a0a0a 100%) !important;
+ background-size:1600px 900px,auto,auto,auto !important;background-position:center top,0 0,0 0,0 0 !important;background-repeat:no-repeat,repeat,no-repeat,no-repeat !important}
+@media (max-width:640px){.hero:after,.cta:after{inset:3px;background-size:40px 40px}.hero{background-size:1100px 620px,auto,auto,auto !important}}
+/* Gold leaf on section headings (dark mode, where the site is read most) */
+@media all{
+ .ttl h2,.ch h2,.sec>h2,.sec .wrap>h2,section>.wrap>h2,.kldh h2{background:linear-gradient(176deg,#f6e7b8 0%,#e2c47c 38%,#c49a3e 72%,#e9d18e 100%);-webkit-background-clip:text;background-clip:text;color:transparent !important;-webkit-text-fill-color:transparent}
+ .ttl h2 *,.ch h2 *{-webkit-text-fill-color:transparent}
+}
+/* Eyebrows framed by hairlines, a fleuron under centred titles */
+#main .ttl small{display:flex;align-items:center;justify-content:center;gap:12px;max-width:100%}
+#main .ttl small:before,#main .ttl small:after{content:"";flex:0 0 34px;height:1px;background:linear-gradient(90deg,rgba(184,144,47,0),#b8902f)}
+#main .ttl small:after{background:linear-gradient(270deg,rgba(184,144,47,0),#b8902f)}
+.ttl h2:after{content:"";display:block;width:120px;height:12px;margin:12px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 12%22%3E%3Cg stroke=%22%23b8902f%22 stroke-width=%22.8%22 fill=%22none%22%3E%3Cpath d=%22M0 6h46M74 6h46%22/%3E%3C/g%3E%3Cpath d=%22M60 1l5 5-5 5-5-5z%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2250%22 cy=%226%22 r=%221.4%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2270%22 cy=%226%22 r=%221.4%22 fill=%22%23d8b968%22/%3E%3C/svg%3E") center/contain no-repeat}
+/* Manuscript initials open each chapter */
+.ch h2+p:first-letter{float:left;font:600 3.35em/.82 "Cormorant Garamond",Georgia,serif;color:#c9a24d;padding:.05em .05em 0 0;margin-right:.02em;text-shadow:0 1px 0 rgba(0,0,0,.35)}
+/* Gold, everywhere it is pressed */
+.pri{background:linear-gradient(180deg,#ecd592 0%,#d8b968 45%,#b8902f 100%) !important;color:#0a0a0a !important;border-color:#b8902f !important;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.btn,.pri{transition:transform .25s ease,filter .25s ease,box-shadow .25s ease}
+.btn:hover,.pri:hover{transform:translateY(-1px);box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 10px 24px rgba(0,0,0,.32),0 0 0 1px rgba(236,213,146,.35)}
+.card{transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-3px)}
+/* A gold thread that measures the page as you read */
+.kprog{position:fixed;left:0;top:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);z-index:300;pointer-events:none;background:linear-gradient(90deg,#8a6a22,#ecd592 60%,#d8b968)}
+/* Sections rise into place once (never on print or reduced motion) */
+.rvjs .rv{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rvjs .rv.in{opacity:1;transform:none}
+@media print{.rvjs .rv{opacity:1 !important;transform:none !important}.kprog{display:none}}
+@media (prefers-reduced-motion:reduce){.rvjs .rv{opacity:1;transform:none}.btn:hover,.pri:hover,.card:hover{transform:none}}
+/* Section menus: centred when they fit, scroll from the first link when they do not, with a fade that says "more" */
+.nav{justify-content:safe center !important;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav.ovf{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent)}
+.nav.ovf.mid{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 48px),transparent)}
+.nav.ovf.end{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px);mask-image:linear-gradient(90deg,transparent,#000 40px)}
+/* Tall sidebars stay in view and scroll inside themselves on laptops */
+aside.scrolly{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+/* Fit fixes */
+.sample span[data-pg]{display:inline !important}
+.cyc li{flex:1 1 9.5em}
+.cyc b{font-size:clamp(15px,1.5vw,18px);overflow-wrap:normal;word-break:keep-all;hyphens:manual}
+.sitefoot{border-bottom-color:rgba(216,185,104,.28)}
+/* Colophon */
+.colo{width:100%;display:flex;flex-direction:column;align-items:center;gap:4px;margin:6px 0 14px;text-align:center}
+.colo svg{width:46px;height:51px;filter:drop-shadow(0 0 14px rgba(216,185,104,.22))}
+.colo .cn{font:700 22px "Cormorant SC",Georgia,serif;letter-spacing:.16em;color:#f3ead2}
+.colo .cs{font:italic 16px "EB Garamond",Georgia,serif;letter-spacing:0;color:var(--soft,#b3ab9a);text-transform:none}
+.colo .cseal{font:600 14px "Cormorant SC",Georgia,serif;letter-spacing:.1em;color:var(--goldt,#d8b968);text-decoration:underline;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+.colo i{display:block;width:120px;height:12px;margin-top:8px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 12%22%3E%3Cg stroke=%22%23b8902f%22 stroke-width=%22.8%22 fill=%22none%22%3E%3Cpath d=%22M0 6h46M74 6h46%22/%3E%3C/g%3E%3Cpath d=%22M60 1l5 5-5 5-5-5z%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2250%22 cy=%226%22 r=%221.4%22 fill=%22%23d8b968%22/%3E%3Ccircle cx=%2270%22 cy=%226%22 r=%221.4%22 fill=%22%23d8b968%22/%3E%3C/svg%3E") center/contain no-repeat}
+@media not all{.colo .cn{color:inherit}}
+/* Phone bar: brand on one line, compact controls; drawer links numbered like chapters */
+@media (max-width:440px){
+ .sitebar .home{font-size:15.5px;letter-spacing:.05em;white-space:nowrap;gap:7px}
+ .sitebar .home svg{width:19px;height:21px}
+ .sitebar .shopm{padding:0 11px !important;letter-spacing:.08em}
+ .sitebar.js .mtog{padding:0 11px;gap:8px;letter-spacing:.08em}
+ .sitebar .in{gap:8px}
+}
+@media (max-width:370px){.sitebar.js .mtog span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.sitebar.js .mtog{padding:0 13px}}
+@media (max-width:820px){
+ .sitebar.js nav ul{counter-reset:m}
+ .sitebar.js nav li{counter-increment:m}
+ .sitebar.js nav li a:before{content:counter(m,upper-roman);flex:0 0 2.6em;font:600 13px "Cormorant SC",Georgia,serif;color:#b8902f;letter-spacing:.06em}
+ .sitebar.js nav li a{align-items:center}
+ .sitebar.js nav{max-height:calc(100vh - 58px);overflow-y:auto}
+ .sitebar.js.open nav{animation:kdrop .28s ease-out}
+}
+@keyframes kdrop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+</style>
+<style id="kassem-bar">
+:root{--barh:58px;--navh:0px}
+html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
+.sitebar,.sitebar.js{position:-webkit-sticky;position:sticky;top:0;z-index:200;transition:background-color .3s ease,box-shadow .3s ease}
+.sitebar.sc{background:rgba(10,10,10,.95) !important;-webkit-backdrop-filter:saturate(140%) blur(14px);backdrop-filter:saturate(140%) blur(14px);box-shadow:0 1px 0 #b8902f,0 10px 30px rgba(0,0,0,.55)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.sitebar.sc{background:#0a0a0a !important}}
+.sitebar .home svg{transition:filter .3s}
+.sitebar.sc .home svg{filter:drop-shadow(0 0 8px rgba(216,185,104,.35))}
+@media(min-width:821px){
+ .sitebar ul a{position:relative;border-bottom:0 !important}
+ .sitebar ul li:not(.shopli) a:after{content:"";position:absolute;left:0;right:0;bottom:9px;height:1px;background:linear-gradient(90deg,transparent,#d8b968,transparent);transform:scaleX(0);transition:transform .3s ease}
+ .sitebar ul li:not(.shopli) a:hover:after,.sitebar ul li:not(.shopli) a:focus-visible:after,.sitebar ul a[aria-current=page]:after{transform:scaleX(1)}
+}
+@media(min-width:900px){.nav{top:var(--barh) !important;z-index:150 !important}.tools{top:var(--barh) !important;z-index:150 !important}}
+@media(min-width:901px){aside{top:calc(var(--barh) + var(--navh) + 28px)}}
+@media(max-width:820px){
+ .sitebar.js nav{max-height:calc(100vh - var(--barh));max-height:calc(100dvh - var(--barh));overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+ .sitebar.js.open nav{box-shadow:0 18px 40px rgba(0,0,0,.45),0 100vmax 0 100vmax rgba(0,0,0,.6)}
+ .sitebar.js nav ul a{flex-wrap:wrap;align-content:center;padding:6px 0;line-height:1.15}
+ .sitebar.js nav ul a .ms{display:block;flex:1 0 100%;padding-left:calc(2.6em * 13 / 18);font:italic 400 14.5px/1.3 "EB Garamond",Georgia,serif;letter-spacing:0;color:#a89f8a;text-transform:none;margin-top:2px}
+ .sitebar.js nav ul a[aria-current=page]{color:#e6c977 !important}
+ .sitebar.js nav ul a[aria-current=page]:after{content:"◆";margin-left:auto;font-size:10px;color:#d8b968;order:1}
+ .sitebar.js nav ul a[aria-current=page] .ms{order:2}
+ .sitebar.js .mfoot{display:flex;flex-direction:column;gap:6px;padding:4px max(5vw,16px) 18px}
+ .sitebar.js .mfree{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border:1px solid rgba(216,185,104,.55);background:linear-gradient(180deg,rgba(216,185,104,.12),rgba(216,185,104,.03));color:#f0d89a;font:600 17px "EB Garamond",Georgia,serif;text-decoration:none}
+ .sitebar.js .mfree b{font:700 13px "Cormorant SC",Georgia,serif;letter-spacing:.14em;color:#d8b968}
+ .sitebar.js .mhome{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;color:#8f877a;font:italic 15px "EB Garamond",Georgia,serif;text-decoration:none}
+ .sitebar.js .mhome svg{width:16px;height:18px}
+}
+.sitebar .ms,.sitebar .mfoot{display:none}
+@media(max-width:820px){.sitebar.js nav ul a .ms{display:block}.sitebar.js .mfoot{display:flex}}
+/* Section menus follow the reader on phones too, as one slim row under the bar */
+.nav a[aria-current=true]{color:var(--goldt,#e6c977) !important;border-bottom-color:#d8b968 !important}
+@media(max-width:899px){
+ .nav{position:-webkit-sticky;position:sticky;top:var(--barh);z-index:150;padding-top:2px !important;padding-bottom:2px !important;gap:4px 20px !important;justify-content:flex-start !important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);background:rgba(11,10,9,.96) !important}
+ .nav a{font-size:15.5px !important}
+}
+/* Return to top: a gold seal that appears once the reader is deep in a page */
+.ktop{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:180;width:48px;height:48px;border-radius:50%;border:1px solid #b8902f;background:radial-gradient(circle at 50% 35%,#24211b,#0a0a0a);color:#e6c977;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.5),0 0 0 3px rgba(10,10,10,.9),0 0 0 4px rgba(216,185,104,.35);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s}
+.ktop.on{opacity:1;transform:none;pointer-events:auto}
+.ktop svg{width:18px;height:18px}
+.ktop:hover,.ktop:focus-visible{background:#d8b968;color:#0a0a0a}
+@media print{.ktop{display:none}}
+@media(max-width:820px){.sitebar.js nav ul a{min-height:58px}}
+@media(max-width:820px){
+ .sitebar.js.open{background:#0a0a0a !important}
+ html.mopen,html.mopen body{overflow:hidden}
+}
+@media print{.sitebar{position:static}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="crest" viewBox="0 0 120 132"><g fill="none" stroke="#C9A45C" stroke-linejoin="round"><circle cx="60" cy="66" r="57" stroke-width="1.95"/><polygon points="60.00,9.00 10.64,94.50 109.36,94.50" stroke-width="1.5"/><rect x="37.09" y="48.68" width="45.82" height="45.82" stroke-width="1.5"/><circle cx="60" cy="71.59" r="22.91" stroke-width="1.35"/></g><g fill="#0a0a0a" stroke="#0a0a0a" stroke-width="3.30" stroke-linejoin="round"><path d="M49.58 54.56H54.69V88.62H49.58Z"/><path d="M47.20 54.56H56.48V55.58Q54.69 55.58 54.69 57.63H49.58Q49.58 55.58 47.20 55.58Z"/><path d="M47.20 88.62H56.48V87.60Q54.69 87.60 54.69 85.56H49.58Q49.58 87.60 47.20 87.60Z"/><path d="M63.34 54.56H65.31L53.69 73.63L53.69 69.55Z"/><path d="M61.06 54.56H67.22V55.58Q65.31 55.58 63.54 57.63L60.87 58.85Q62.75 55.58 61.06 55.58Z"/><path d="M54.69 71.25L57.44 66.48L70.23 88.62L64.72 88.62Z"/><path d="M62.57 88.62H72.80V87.60Q70.23 87.60 67.75 84.33L62.95 85.56Q64.13 87.60 62.57 87.60Z"/></g><g fill="#C9A45C"><path d="M49.58 54.56H54.69V88.62H49.58Z"/><path d="M47.20 54.56H56.48V55.58Q54.69 55.58 54.69 57.63H49.58Q49.58 55.58 47.20 55.58Z"/><path d="M47.20 88.62H56.48V87.60Q54.69 87.60 54.69 85.56H49.58Q49.58 87.60 47.20 87.60Z"/><path d="M63.34 54.56H65.31L53.69 73.63L53.69 69.55Z"/><path d="M61.06 54.56H67.22V55.58Q65.31 55.58 63.54 57.63L60.87 58.85Q62.75 55.58 61.06 55.58Z"/><path d="M54.69 71.25L57.44 66.48L70.23 88.62L64.72 88.62Z"/><path d="M62.57 88.62H72.80V87.60Q70.23 87.60 67.75 84.33L62.95 85.56Q64.13 87.60 62.57 87.60Z"/></g></symbol><symbol id="crest-s" viewBox="0 0 120 132"><g fill="none" stroke="#C9A45C" stroke-linejoin="round"><circle cx="60" cy="66" r="56" stroke-width="6.24"/><polygon points="60.00,10.00 11.50,94.00 108.50,94.00" stroke-width="5.2"/></g><g fill="#C9A45C"><path d="M48.04 50.15H53.91V89.24H48.04Z"/><path d="M45.31 50.15H55.96V51.32Q53.91 51.32 53.91 53.66H48.04Q48.04 51.32 45.31 51.32Z"/><path d="M45.31 89.24H55.96V88.06Q53.91 88.06 53.91 85.72H48.04Q48.04 88.06 45.31 88.06Z"/><path d="M63.84 50.15H66.10L52.91 72.04L52.91 67.35Z"/><path d="M61.21 50.15H68.28V51.32Q66.10 51.32 64.06 53.66L60.99 55.07Q63.16 51.32 61.21 51.32Z"/><path d="M53.91 69.30L57.07 63.83L71.74 89.24L65.42 89.24Z"/><path d="M62.96 89.24H74.69V88.06Q71.74 88.06 68.89 84.31L63.39 85.72Q64.74 88.06 62.96 88.06Z"/></g></symbol>
+  <symbol id="dia" viewBox="0 0 14 14"><path d="M7 0 14 7 7 14 0 7z" fill="currentColor"/></symbol>
+ </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a><header class="sitebar"><div class="in"><a class="home" href="../"><svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/icon-paper-96.png" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg>Kassem Institute</a><button class="mtog" type="button" aria-expanded="false" aria-controls="sitenav"><i aria-hidden="true"></i><span>Menu</span></button><nav aria-label="Site" id="sitenav"><ul><li><a href="../method/">The Method<span class="ms" aria-hidden="true">The total development of the person</span></a></li><li><a href="../graduate/">The Graduate<span class="ms" aria-hidden="true">Who a Kassem learner becomes by 18</span></a></li><li><a href="../curriculum/">The Curriculum<span class="ms" aria-hidden="true">The philosophy and method, given freely</span></a></li><li><a href="../founder/">The Founder<span class="ms" aria-hidden="true">Founder and Head Master</span></a></li><li><a href="../library/">The Library<span class="ms" aria-hidden="true">The Mastery Workbooks · 209 original volumes</span></a></li><li><a href="../foundation/">The Foundation<span class="ms" aria-hidden="true">Girls&#x27; education in the developing world</span></a></li><li><a href="../resources/">Resources<span class="ms" aria-hidden="true">Everything free that helps a child grow</span></a></li><li class="shopli"><a class="shopbtn " href="https://payhip.com/KassemInstitute" aria-label="Shop: The Kassem Library store on Payhip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7h12l-1 10H5zM7 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Shop</a></li></ul><div class="mfoot"><a class="mfree" href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener"><b>Free</b>The Kassem Method at Home guide&nbsp;&rarr;</a><a class="mhome" href="../"><svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/icon-paper-96.png" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg>A private institute · Alberta, Canada</a></div></nav><a class="shopbtn shopm" href="https://payhip.com/KassemInstitute" aria-label="Shop: The Kassem Library store on Payhip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7h12l-1 10H5zM7 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Shop</a></div></header>
+<main id="main">
+<div class="sitefree" role="region" aria-label="Free guide"><b>Free</b>The Kassem Method at Home<span class="sfx">: the whole method on one printable page</span>. <a href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener">Get the free guide&nbsp;&rarr;</a></div>
+
+
+<header class="hero band g-hero">
+ <div class="wrap">
+  <svg data-kseal="1" class="crest" viewBox="0 0 120 132" role="img" aria-label="Kassem Institute seal"><image href="/img/seal/seal-disc-800.webp" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg>
+  <div class="org">Kassem Institute · The Seal</div>
+  <h1>The Kassem Seal</h1>
+  <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
+  <div class="role">The Philosopher's Stone · From lead, gold</div>
+  <p class="lede">For centuries the Philosopher's Stone stood for turning lead into gold. Hidden in its geometry is a far greater change: the transformation of the mind itself. The Institute takes it as its seal because that change is the whole of its work.</p>
+ </div>
+</header>
+<div class="mainc">
+<section class="sec" aria-labelledby="explore">
+ <div class="wrap">
+  <div class="ttl"><small>Explore the seal</small><h2 id="explore">Four figures and a letter</h2><p>Choose a part of the seal to see what it means, and what it means at the Institute.</p></div>
+  <div class="sl-x" id="slx">
+   <figure class="sl-fig"><svg class="sl-svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="sl-t"><title id="sl-t">The Kassem Institute seal: a Roman capital K inside the Philosopher's Stone (a circle within a square, within a triangle, within a circle), ringed by the words Kassem Institute, Ex plumbo aurum, MMXXVI.</title><g class="sl-l sl-ring" data-l="ring"><g fill="none" stroke="#C9A45C"><circle cx="600" cy="600" r="570.00" stroke-width="5.02" pathLength="1"/><circle cx="600" cy="600" r="532.95" stroke-width="2.51" pathLength="1"/><circle cx="600" cy="600" r="450.30" stroke-width="4.08" pathLength="1"/><circle cx="600" cy="600" r="440.04" stroke-width="1.57" pathLength="1"/></g><g fill="#C9A45C"><circle cx="1150.05" cy="600.00" r="4.27"/><circle cx="1149.30" cy="628.79" r="4.27"/><circle cx="1147.04" cy="657.50" r="4.27"/><circle cx="1143.28" cy="686.05" r="4.27"/><circle cx="1138.03" cy="714.36" r="4.27"/><circle cx="1131.31" cy="742.36" r="4.27"/><circle cx="1123.13" cy="769.97" r="4.27"/><circle cx="1113.52" cy="797.12" r="4.27"/><circle cx="1102.50" cy="823.73" r="4.27"/><circle cx="1090.10" cy="849.72" r="4.27"/><circle cx="1076.36" cy="875.02" r="4.27"/><circle cx="1061.31" cy="899.58" r="4.27"/><circle cx="1045.00" cy="923.31" r="4.27"/><circle cx="1027.47" cy="946.16" r="4.27"/><circle cx="1008.77" cy="968.06" r="4.27"/><circle cx="988.94" cy="988.94" r="4.27"/><circle cx="968.06" cy="1008.77" r="4.27"/><circle cx="946.16" cy="1027.47" r="4.27"/><circle cx="923.31" cy="1045.00" r="4.27"/><circle cx="899.58" cy="1061.31" r="4.27"/><circle cx="875.03" cy="1076.36" r="4.27"/><circle cx="849.72" cy="1090.10" r="4.27"/><circle cx="823.73" cy="1102.50" r="4.27"/><circle cx="797.12" cy="1113.52" r="4.27"/><circle cx="769.97" cy="1123.13" r="4.27"/><circle cx="742.36" cy="1131.31" r="4.27"/><circle cx="714.36" cy="1138.03" r="4.27"/><circle cx="686.05" cy="1143.28" r="4.27"/><circle cx="657.50" cy="1147.04" r="4.27"/><circle cx="628.79" cy="1149.30" r="4.27"/><circle cx="600.00" cy="1150.05" r="4.27"/><circle cx="571.21" cy="1149.30" r="4.27"/><circle cx="542.50" cy="1147.04" r="4.27"/><circle cx="513.95" cy="1143.28" r="4.27"/><circle cx="485.64" cy="1138.03" r="4.27"/><circle cx="457.64" cy="1131.31" r="4.27"/><circle cx="430.03" cy="1123.13" r="4.27"/><circle cx="402.88" cy="1113.52" r="4.27"/><circle cx="376.27" cy="1102.50" r="4.27"/><circle cx="350.28" cy="1090.10" r="4.27"/><circle cx="324.98" cy="1076.36" r="4.27"/><circle cx="300.42" cy="1061.31" r="4.27"/><circle cx="276.69" cy="1045.00" r="4.27"/><circle cx="253.84" cy="1027.47" r="4.27"/><circle cx="231.94" cy="1008.77" r="4.27"/><circle cx="211.06" cy="988.94" r="4.27"/><circle cx="191.23" cy="968.06" r="4.27"/><circle cx="172.53" cy="946.16" r="4.27"/><circle cx="155.00" cy="923.31" r="4.27"/><circle cx="138.69" cy="899.58" r="4.27"/><circle cx="123.64" cy="875.02" r="4.27"/><circle cx="109.90" cy="849.72" r="4.27"/><circle cx="97.50" cy="823.73" r="4.27"/><circle cx="86.48" cy="797.12" r="4.27"/><circle cx="76.87" cy="769.97" r="4.27"/><circle cx="68.69" cy="742.36" r="4.27"/><circle cx="61.97" cy="714.36" r="4.27"/><circle cx="56.72" cy="686.05" r="4.27"/><circle cx="52.96" cy="657.50" r="4.27"/><circle cx="50.70" cy="628.79" r="4.27"/><circle cx="49.95" cy="600.00" r="4.27"/><circle cx="50.70" cy="571.21" r="4.27"/><circle cx="52.96" cy="542.50" r="4.27"/><circle cx="56.72" cy="513.95" r="4.27"/><circle cx="61.97" cy="485.64" r="4.27"/><circle cx="68.69" cy="457.64" r="4.27"/><circle cx="76.87" cy="430.03" r="4.27"/><circle cx="86.48" cy="402.88" r="4.27"/><circle cx="97.50" cy="376.27" r="4.27"/><circle cx="109.90" cy="350.28" r="4.27"/><circle cx="123.64" cy="324.98" r="4.27"/><circle cx="138.69" cy="300.42" r="4.27"/><circle cx="155.00" cy="276.69" r="4.27"/><circle cx="172.53" cy="253.84" r="4.27"/><circle cx="191.23" cy="231.94" r="4.27"/><circle cx="211.06" cy="211.06" r="4.27"/><circle cx="231.94" cy="191.23" r="4.27"/><circle cx="253.84" cy="172.53" r="4.27"/><circle cx="276.69" cy="155.00" r="4.27"/><circle cx="300.42" cy="138.69" r="4.27"/><circle cx="324.97" cy="123.64" r="4.27"/><circle cx="350.28" cy="109.90" r="4.27"/><circle cx="376.27" cy="97.50" r="4.27"/><circle cx="402.88" cy="86.48" r="4.27"/><circle cx="430.03" cy="76.87" r="4.27"/><circle cx="457.64" cy="68.69" r="4.27"/><circle cx="485.64" cy="61.97" r="4.27"/><circle cx="513.95" cy="56.72" r="4.27"/><circle cx="542.50" cy="52.96" r="4.27"/><circle cx="571.21" cy="50.70" r="4.27"/><circle cx="600.00" cy="49.95" r="4.27"/><circle cx="628.79" cy="50.70" r="4.27"/><circle cx="657.50" cy="52.96" r="4.27"/><circle cx="686.05" cy="56.72" r="4.27"/><circle cx="714.36" cy="61.97" r="4.27"/><circle cx="742.36" cy="68.69" r="4.27"/><circle cx="769.97" cy="76.87" r="4.27"/><circle cx="797.12" cy="86.48" r="4.27"/><circle cx="823.73" cy="97.50" r="4.27"/><circle cx="849.72" cy="109.90" r="4.27"/><circle cx="875.03" cy="123.64" r="4.27"/><circle cx="899.58" cy="138.69" r="4.27"/><circle cx="923.31" cy="155.00" r="4.27"/><circle cx="946.16" cy="172.53" r="4.27"/><circle cx="968.06" cy="191.23" r="4.27"/><circle cx="988.94" cy="211.06" r="4.27"/><circle cx="1008.77" cy="231.94" r="4.27"/><circle cx="1027.47" cy="253.84" r="4.27"/><circle cx="1045.00" cy="276.69" r="4.27"/><circle cx="1061.31" cy="300.42" r="4.27"/><circle cx="1076.36" cy="324.98" r="4.27"/><circle cx="1090.10" cy="350.28" r="4.27"/><circle cx="1102.50" cy="376.27" r="4.27"/><circle cx="1113.52" cy="402.88" r="4.27"/><circle cx="1123.13" cy="430.03" r="4.27"/><circle cx="1131.31" cy="457.64" r="4.27"/><circle cx="1138.03" cy="485.64" r="4.27"/><circle cx="1143.28" cy="513.95" r="4.27"/><circle cx="1147.04" cy="542.50" r="4.27"/><circle cx="1149.30" cy="571.21" r="4.27"/><path id="sl-top" fill="none" d="M121.94 600.00A478.06 478.06 0 0 1 1078.06 600.00"/><path id="sl-bot" fill="none" d="M94.81 600.00A505.19 505.19 0 0 0 1105.19 600.00"/><text font-family="Cinzel,serif" font-weight="600" font-size="39.90" text-anchor="middle"><textPath href="#sl-top" startOffset="50%" textLength="1201.49" lengthAdjust="spacing">KASSEM INSTITUTE</textPath></text><text font-family="Cinzel,serif" font-weight="600" font-size="36.71" text-anchor="middle"><textPath href="#sl-bot" startOffset="50%" textLength="1174.46" lengthAdjust="spacing">EX PLUMBO AURUM · MMXXVI</textPath></text><path d="M108.38 579.94L120.91 600.00L108.38 620.06L95.84 600.00Z"/><path d="M1091.62 579.94L1104.16 600.00L1091.62 620.06L1079.09 600.00Z"/></g></g><g class="sl-l sl-con" data-l="con" stroke="#C9A45C" fill="none" stroke-width="0.88" opacity=".6"><path d="M432.76 473.57L767.24 808.05M767.24 473.57L432.76 808.05M600.00 183.90V1016.10M183.90 640.81H1016.10"/><circle cx="600" cy="600.00" r="208.05" stroke-dasharray="2.82 5.02"/></g><g class="sl-l sl-outer" data-l="outer"><clipPath id="sl-hz"><path clip-rule="evenodd" d="M183.90 600.00a416.10 416.10 0 1 0 832.20 0a416.10 416.10 0 1 0 -832.20 0ZM600.00 183.90L239.65 808.05L960.35 808.05Z"/></clipPath><path class="sl-hatch" clip-path="url(#sl-hz)" d="M-1074.39 1432.20L590.01 -232.20M-1065.23 1432.20L599.17 -232.20M-1056.08 1432.20L608.32 -232.20M-1046.92 1432.20L617.48 -232.20M-1037.77 1432.20L626.63 -232.20M-1028.62 1432.20L635.78 -232.20M-1019.46 1432.20L644.94 -232.20M-1010.31 1432.20L654.09 -232.20M-1001.15 1432.20L663.25 -232.20M-992.00 1432.20L672.40 -232.20M-982.84 1432.20L681.56 -232.20M-973.69 1432.20L690.71 -232.20M-964.54 1432.20L699.86 -232.20M-955.38 1432.20L709.02 -232.20M-946.23 1432.20L718.17 -232.20M-937.07 1432.20L727.33 -232.20M-927.92 1432.20L736.48 -232.20M-918.76 1432.20L745.64 -232.20M-909.61 1432.20L754.79 -232.20M-900.46 1432.20L763.94 -232.20M-891.30 1432.20L773.10 -232.20M-882.15 1432.20L782.25 -232.20M-872.99 1432.20L791.41 -232.20M-863.84 1432.20L800.56 -232.20M-854.69 1432.20L809.71 -232.20M-845.53 1432.20L818.87 -232.20M-836.38 1432.20L828.02 -232.20M-827.22 1432.20L837.18 -232.20M-818.07 1432.20L846.33 -232.20M-808.91 1432.20L855.49 -232.20M-799.76 1432.20L864.64 -232.20M-790.61 1432.20L873.79 -232.20M-781.45 1432.20L882.95 -232.20M-772.30 1432.20L892.10 -232.20M-763.14 1432.20L901.26 -232.20M-753.99 1432.20L910.41 -232.20M-744.84 1432.20L919.56 -232.20M-735.68 1432.20L928.72 -232.20M-726.53 1432.20L937.87 -232.20M-717.37 1432.20L947.03 -232.20M-708.22 1432.20L956.18 -232.20M-699.06 1432.20L965.34 -232.20M-689.91 1432.20L974.49 -232.20M-680.76 1432.20L983.64 -232.20M-671.60 1432.20L992.80 -232.20M-662.45 1432.20L1001.95 -232.20M-653.29 1432.20L1011.11 -232.20M-644.14 1432.20L1020.26 -232.20M-634.98 1432.20L1029.42 -232.20M-625.83 1432.20L1038.57 -232.20M-616.68 1432.20L1047.72 -232.20M-607.52 1432.20L1056.88 -232.20M-598.37 1432.20L1066.03 -232.20M-589.21 1432.20L1075.19 -232.20M-580.06 1432.20L1084.34 -232.20M-570.91 1432.20L1093.49 -232.20M-561.75 1432.20L1102.65 -232.20M-552.60 1432.20L1111.80 -232.20M-543.44 1432.20L1120.96 -232.20M-534.29 1432.20L1130.11 -232.20M-525.13 1432.20L1139.27 -232.20M-515.98 1432.20L1148.42 -232.20M-506.83 1432.20L1157.57 -232.20M-497.67 1432.20L1166.73 -232.20M-488.52 1432.20L1175.88 -232.20M-479.36 1432.20L1185.04 -232.20M-470.21 1432.20L1194.19 -232.20M-461.06 1432.20L1203.35 -232.20M-451.90 1432.20L1212.50 -232.20M-442.75 1432.20L1221.65 -232.20M-433.59 1432.20L1230.81 -232.20M-424.44 1432.20L1239.96 -232.20M-415.28 1432.20L1249.12 -232.20M-406.13 1432.20L1258.27 -232.20M-396.98 1432.20L1267.42 -232.20M-387.82 1432.20L1276.58 -232.20M-378.67 1432.20L1285.73 -232.20M-369.51 1432.20L1294.89 -232.20M-360.36 1432.20L1304.04 -232.20M-351.20 1432.20L1313.20 -232.20M-342.05 1432.20L1322.35 -232.20M-332.90 1432.20L1331.50 -232.20M-323.74 1432.20L1340.66 -232.20M-314.59 1432.20L1349.81 -232.20M-305.43 1432.20L1358.97 -232.20M-296.28 1432.20L1368.12 -232.20M-287.13 1432.20L1377.27 -232.20M-277.97 1432.20L1386.43 -232.20M-268.82 1432.20L1395.58 -232.20M-259.66 1432.20L1404.74 -232.20M-250.51 1432.20L1413.89 -232.20M-241.35 1432.20L1423.05 -232.20M-232.20 1432.20L1432.20 -232.20M-223.05 1432.20L1441.35 -232.20M-213.89 1432.20L1450.51 -232.20M-204.74 1432.20L1459.66 -232.20M-195.58 1432.20L1468.82 -232.20M-186.43 1432.20L1477.97 -232.20M-177.27 1432.20L1487.13 -232.20M-168.12 1432.20L1496.28 -232.20M-158.97 1432.20L1505.43 -232.20M-149.81 1432.20L1514.59 -232.20M-140.66 1432.20L1523.74 -232.20M-131.50 1432.20L1532.90 -232.20M-122.35 1432.20L1542.05 -232.20M-113.20 1432.20L1551.20 -232.20M-104.04 1432.20L1560.36 -232.20M-94.89 1432.20L1569.51 -232.20M-85.73 1432.20L1578.67 -232.20M-76.58 1432.20L1587.82 -232.20M-67.42 1432.20L1596.98 -232.20M-58.27 1432.20L1606.13 -232.20M-49.12 1432.20L1615.28 -232.20M-39.96 1432.20L1624.44 -232.20M-30.81 1432.20L1633.59 -232.20M-21.65 1432.20L1642.75 -232.20M-12.50 1432.20L1651.90 -232.20M-3.35 1432.20L1661.06 -232.20M5.81 1432.20L1670.21 -232.20M14.96 1432.20L1679.36 -232.20M24.12 1432.20L1688.52 -232.20M33.27 1432.20L1697.67 -232.20M42.43 1432.20L1706.83 -232.20M51.58 1432.20L1715.98 -232.20M60.73 1432.20L1725.13 -232.20M69.89 1432.20L1734.29 -232.20M79.04 1432.20L1743.44 -232.20M88.20 1432.20L1752.60 -232.20M97.35 1432.20L1761.75 -232.20M106.51 1432.20L1770.91 -232.20M115.66 1432.20L1780.06 -232.20M124.81 1432.20L1789.21 -232.20M133.97 1432.20L1798.37 -232.20M143.12 1432.20L1807.52 -232.20M152.28 1432.20L1816.68 -232.20M161.43 1432.20L1825.83 -232.20M170.58 1432.20L1834.98 -232.20M179.74 1432.20L1844.14 -232.20M188.89 1432.20L1853.29 -232.20M198.05 1432.20L1862.45 -232.20M207.20 1432.20L1871.60 -232.20M216.36 1432.20L1880.76 -232.20M225.51 1432.20L1889.91 -232.20M234.66 1432.20L1899.06 -232.20M243.82 1432.20L1908.22 -232.20M252.97 1432.20L1917.37 -232.20M262.13 1432.20L1926.53 -232.20M271.28 1432.20L1935.68 -232.20M280.44 1432.20L1944.84 -232.20M289.59 1432.20L1953.99 -232.20M298.74 1432.20L1963.14 -232.20M307.90 1432.20L1972.30 -232.20M317.05 1432.20L1981.45 -232.20M326.21 1432.20L1990.61 -232.20M335.36 1432.20L1999.76 -232.20M344.51 1432.20L2008.91 -232.20M353.67 1432.20L2018.07 -232.20M362.82 1432.20L2027.22 -232.20M371.98 1432.20L2036.38 -232.20M381.13 1432.20L2045.53 -232.20M390.29 1432.20L2054.69 -232.20M399.44 1432.20L2063.84 -232.20M408.59 1432.20L2072.99 -232.20M417.75 1432.20L2082.15 -232.20M426.90 1432.20L2091.30 -232.20M436.06 1432.20L2100.46 -232.20M445.21 1432.20L2109.61 -232.20M454.36 1432.20L2118.76 -232.20M463.52 1432.20L2127.92 -232.20M472.67 1432.20L2137.07 -232.20M481.83 1432.20L2146.23 -232.20M490.98 1432.20L2155.38 -232.20M500.14 1432.20L2164.54 -232.20M509.29 1432.20L2173.69 -232.20M518.44 1432.20L2182.84 -232.20M527.60 1432.20L2192.00 -232.20M536.75 1432.20L2201.15 -232.20M545.91 1432.20L2210.31 -232.20M555.06 1432.20L2219.46 -232.20M564.22 1432.20L2228.62 -232.20M573.37 1432.20L2237.77 -232.20M582.52 1432.20L2246.92 -232.20M591.68 1432.20L2256.08 -232.20M600.83 1432.20L2265.23 -232.20M609.99 1432.20L2274.39 -232.20" stroke="#C9A45C" stroke-width="1.00" opacity=".55" fill="none"/><circle cx="600" cy="600" r="416.10" fill="none" stroke="#C9A45C" stroke-width="4.08" pathLength="1"/></g><g class="sl-l sl-tri" data-l="tri"><polygon points="600.00,183.90 239.65,808.05 960.35,808.05" fill="none" stroke="#C9A45C" stroke-width="3.13" stroke-linejoin="round" pathLength="1"/></g><g class="sl-l sl-sq" data-l="sq"><rect x="432.76" y="473.57" width="334.48" height="334.48" fill="none" stroke="#C9A45C" stroke-width="3.13" pathLength="1"/></g><g class="sl-l sl-in" data-l="in"><circle cx="600" cy="640.81" r="167.24" fill="none" stroke="#C9A45C" stroke-width="2.82" pathLength="1"/></g><g class="sl-l sl-pts" data-l="con"><circle cx="600.00" cy="183.90" r="3.92" fill="#0a0a0a" stroke="#C9A45C" stroke-width="1.57"/><circle cx="600.00" cy="183.90" r="1.10" fill="#C9A45C"/><circle cx="239.65" cy="808.05" r="3.92" fill="#0a0a0a" stroke="#C9A45C" stroke-width="1.57"/><circle cx="239.65" cy="808.05" r="1.10" fill="#C9A45C"/><circle cx="960.35" cy="808.05" r="3.92" fill="#0a0a0a" stroke="#C9A45C" stroke-width="1.57"/><circle cx="960.35" cy="808.05" r="1.10" fill="#C9A45C"/><circle cx="432.76" cy="473.57" r="3.92" fill="#0a0a0a" stroke="#C9A45C" stroke-width="1.57"/><circle cx="432.76" cy="473.57" r="1.10" fill="#C9A45C"/><circle cx="767.24" cy="473.57" r="3.92" fill="#0a0a0a" stroke="#C9A45C" stroke-width="1.57"/><circle cx="767.24" cy="473.57" r="1.10" fill="#C9A45C"/></g><g class="sl-l sl-k" data-l="k"><g fill="#0a0a0a" stroke="#0a0a0a" stroke-width="6.90" stroke-linejoin="round"><path d="M523.95 516.48H561.25V765.13H523.95Z"/><path d="M506.54 516.48H574.30V523.94Q561.25 523.94 561.25 538.86H523.95Q523.95 523.94 506.54 523.94Z"/><path d="M506.54 765.13H574.30V757.68Q561.25 757.68 561.25 742.76H523.95Q523.95 757.68 506.54 757.68Z"/><path d="M624.41 516.48H638.77L560.25 655.73L560.25 625.89Z"/><path d="M607.70 516.48H652.69V523.94Q638.77 523.94 625.85 538.86L606.32 547.81Q620.11 523.94 607.70 523.94Z"/><path d="M561.25 638.32L581.35 603.51L674.66 765.13L634.46 765.13Z"/><path d="M618.80 765.13H693.46V757.68Q674.66 757.68 656.57 733.80L621.54 742.76Q630.15 757.68 618.80 757.68Z"/></g><g fill="#C9A45C"><path d="M523.95 516.48H561.25V765.13H523.95Z"/><path d="M506.54 516.48H574.30V523.94Q561.25 523.94 561.25 538.86H523.95Q523.95 523.94 506.54 523.94Z"/><path d="M506.54 765.13H574.30V757.68Q561.25 757.68 561.25 742.76H523.95Q523.95 757.68 506.54 757.68Z"/><path d="M624.41 516.48H638.77L560.25 655.73L560.25 625.89Z"/><path d="M607.70 516.48H652.69V523.94Q638.77 523.94 625.85 538.86L606.32 547.81Q620.11 523.94 607.70 523.94Z"/><path d="M561.25 638.32L581.35 603.51L674.66 765.13L634.46 765.13Z"/><path d="M618.80 765.13H693.46V757.68Q674.66 757.68 656.57 733.80L621.54 742.76Q630.15 757.68 618.80 757.68Z"/></g></g></svg></figure>
+   <div>
+    <div class="sl-tabs" role="tablist" aria-label="Parts of the seal">
+     <button role="tab" id="t-in" aria-controls="p-in" aria-selected="true" data-l="in">The inner circle</button>
+     <button role="tab" id="t-sq" aria-controls="p-sq" aria-selected="false" tabindex="-1" data-l="sq">The square</button>
+     <button role="tab" id="t-tri" aria-controls="p-tri" aria-selected="false" tabindex="-1" data-l="tri">The triangle</button>
+     <button role="tab" id="t-outer" aria-controls="p-outer" aria-selected="false" tabindex="-1" data-l="outer">The outer circle</button>
+     <button role="tab" id="t-k" aria-controls="p-k" aria-selected="false" tabindex="-1" data-l="k">The K</button>
+     <button role="tab" id="t-ring" aria-controls="p-ring" aria-selected="false" tabindex="-1" data-l="ring">The ring</button>
+    </div>
+    <div class="sl-pan" role="tabpanel" id="p-in" aria-labelledby="t-in"><h3>The inner circle</h3><p class="was">The two sides of the mind</p>
+     <p>The old formula begins with a circle made of two figures. They stand for the two sides of the mind: the conscious mind, which chooses, directs attention, and sets ideas in place, and the subconscious mind, which receives those ideas, develops them, and turns them into habit and action.</p>
+     <p>The two are always in conversation. What the conscious mind practises, the subconscious mind learns.</p>
+     <div class="here"><b>At the Institute</b><p>This is why daily practice is the heart of the Kassem Method. Many deliberate repetitions, done well, carry a skill from conscious effort into lasting habit, and from habit into mastery.</p></div></div>
+    <div class="sl-pan" role="tabpanel" id="p-sq" aria-labelledby="t-sq" hidden><h3>The square</h3><p class="was">The world of the senses</p>
+     <p>The square stands for the four classical elements, earth, water, air, and fire: the physical world. The mind lives inside this square and meets the world through the five senses.</p>
+     <p>Within it, most people let circumstances and impressions decide their thoughts, feelings, and actions.</p>
+     <div class="here"><b>At the Institute</b><p>Every learner begins in the square. The first work of self-mastery is to notice attention and emotion, name them, and learn to steer them rather than be steered.</p></div></div>
+    <div class="sl-pan" role="tabpanel" id="p-tri" aria-labelledby="t-tri" hidden><h3>The triangle</h3><p class="was">Transformation</p>
+     <p>The triangle raises the elements to their higher, mental counterparts. Earth becomes the body of a thought. Air becomes character, the power of the will. Water becomes purpose, the intention behind the thought.</p>
+     <p>Fire runs up the triangle's central axis. The ancient philosophers called it <i>nous</i>: the highest faculty of the mind, clear reason and insight. Through it a thought is refined, given force by the will, and directed by purpose. The mind no longer simply reacts; it shapes its own states.</p>
+     <div class="here"><b>At the Institute</b><p>The triangle is the method: clear thinking, a trained will, and a worthy purpose, joined and practised every day, turn ordinary effort into excellence.</p></div></div>
+    <div class="sl-pan" role="tabpanel" id="p-outer" aria-labelledby="t-outer" hidden><h3>The outer circle</h3><p class="was">Wholeness</p>
+     <p>The last circle is <i>logos</i>: the order and reason that run through all things. Here a person's intention and expression come into harmony with that order, so that what they think, will, intend, and do become one.</p>
+     <p>This is the secret of the Philosopher's Stone.</p>
+     <div class="here"><b>At the Institute</b><p>The outer circle is the graduate: a whole person whose thought, character, purpose, and action agree, and who brings that wholeness to others through leadership and service.</p></div></div>
+    <div class="sl-pan" role="tabpanel" id="p-k" aria-labelledby="t-k" hidden><h3>The K</h3><p class="was">Cut from the Stone</p>
+     <p>The K is drawn as the Renaissance masters drew capital letters: with compass and ruler, from the circle and the square (Pacioli, 1509; Dürer, 1525). It is a Roman capital, with a thick stem and leg and a fine upper arm.</p>
+     <p>Its arms are set at sixty degrees, the angles of the triangle, so the letter is cut from the Stone itself. The faint guide lines and compass points are left visible: the method is shown, not hidden.</p>
+     <div class="here"><b>At the Institute</b><p>The learner stands at the centre of every figure. The student and the method are one.</p></div></div>
+    <div class="sl-pan" role="tabpanel" id="p-ring" aria-labelledby="t-ring" hidden><h3>The ring</h3><p class="was">Kassem Institute · Ex plumbo aurum · MMXXVI</p>
+     <p>Around the Stone runs an inscription in Roman capitals, in the manner of a Renaissance medal. <i>Ex plumbo aurum</i> is Latin for "from lead, gold". MMXXVI is 2026, the year of founding.</p>
+     <div class="here"><b>At the Institute</b><p>Lead is ordinary effort. Gold is excellence. Between them stands daily, deliberate practice, carried to mastery.</p></div></div>
+    <button class="sl-play" type="button" id="slplay">Draw the seal again</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="formula">
+ <div class="wrap">
+  <div class="ttl"><small>The formula</small><h2 id="formula">A circle, a square, a triangle, a circle</h2><p>The construction, step by step, as the old instruction gives it.</p></div>
+  <ol class="sl-steps">
+   <li><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="22" fill="none" stroke="#C9A45C" stroke-width="2.2"/></svg><i>First</i><b>Make a circle</b><span>The two sides of the mind, joined.</span></li>
+   <li><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="27" y="27" width="46" height="46" fill="none" stroke="#C9A45C" stroke-width="2.2"/><circle cx="50" cy="50" r="23" fill="none" stroke="#C9A45C" stroke-width="1.2" opacity=".5"/></svg><i>Then</i><b>From the circle, a square</b><span>The world of the senses.</span></li>
+   <li><svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,8 93,80 7,80" fill="none" stroke="#C9A45C" stroke-width="2.2"/><rect x="32" y="44" width="36" height="36" fill="none" stroke="#C9A45C" stroke-width="1.2" opacity=".5"/></svg><i>Then</i><b>From the square, a triangle</b><span>Transformation.</span></li>
+   <li><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="44" fill="none" stroke="#C9A45C" stroke-width="2.2"/><polygon points="50,10 88,76 12,76" fill="none" stroke="#C9A45C" stroke-width="1.2" opacity=".5"/></svg><i>Last</i><b>From the triangle, a circle</b><span>Wholeness. The Stone is complete.</span></li>
+  </ol>
+  <div class="sl-prose" style="margin-top:34px">
+   <p>The geometric formula first appeared in print in the <i>Rosarium Philosophorum</i> (1550). In 1617 the scholar Michael Maier engraved it as Emblem XXI of his <i>Atalanta Fugiens</i> (Maier, 1617). Sir Isaac Newton later studied alchemy closely (Newman, 2019), and in the twentieth century Carl Jung read its images as a map of psychological growth (Jung, 1944/1968).</p>
+   <p>The Institute reads the Stone the same way: as a picture of the mind learning to master itself.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="motto">
+ <div class="wrap">
+  <div class="ttl"><small>The motto</small><h2 id="motto">From lead, gold</h2></div>
+  <div class="sl-motto"><div class="lat">Ex plumbo aurum</div><div class="tr">From lead, gold.</div>
+   <p class="sl-note">The seal is a symbol from the history of ideas, used for what it teaches about growth and self-mastery. Like everything the Institute does, it carries no religious and no political meaning.</p></div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="refs" style="padding-bottom:clamp(48px,6vw,76px)">
+ <div class="wrap">
+  <div class="ttl"><small>Sources</small><h2 id="refs">References</h2></div>
+  <ul class="sl-refs">
+   <li>Dürer, A. (1525). <i>Underweysung der Messung mit dem Zirckel und Richtscheyt</i>. Hieronymus Andreae.</li>
+   <li>Jung, C. G. (1968). <i>Psychology and alchemy</i> (R. F. C. Hull, Trans.; 2nd ed.). Princeton University Press. (Original work published 1944)</li>
+   <li>Maier, M. (1617). <i>Atalanta fugiens</i>. Johann Theodor de Bry.</li>
+   <li>Newman, W. R. (2019). <i>Newton the alchemist: Science, enigma, and the quest for nature's "secret fire"</i>. Princeton University Press.</li>
+   <li>Pacioli, L. (1509). <i>De divina proportione</i>. Paganinus de Paganinis.</li>
+   <li><i>Rosarium philosophorum</i>. (1550). Cyriacus Jacob.</li>
+  </ul>
+ </div>
+</section>
+</div>
+</main>
+<footer><nav class="sitefoot" aria-label="Explore the Institute"><div class="colo"><svg data-kseal="1" viewBox="0 0 120 132" aria-hidden="true"><image href="/img/seal/seal-disc-400.webp" x="0" y="6" width="120" height="120" preserveAspectRatio="xMidYMid meet"/></svg><span class="cn">Kassem Institute</span><span class="cs">A private institute · Alberta, Canada · Founded 2026</span><i aria-hidden="true"></i></div><p class="indep"><strong>Independent by charter</strong>Kassem Institute and Kassem Institute Press have no political and no religious affiliation. Driven by development and education alone, both are privately funded by the Kassem Foundation only. <a href="../principles/">Our principles</a></p><b>Explore</b><a href="../">Home</a><a href="../method/">The Kassem Method</a><a href="../graduate/">Portrait of a Graduate</a><a href="../curriculum/">The Curriculum</a><a href="../founder/">Sohaib Kassem</a><a href="../library/">The Kassem Library</a><a href="../foundation/">The Kassem Foundation</a><a href="../principles/">Our Principles</a><a href="../resources/">Free Family Resources</a><a href="https://payhip.com/b/EgSXT" target="_blank" rel="noopener">Free method guide</a><a href="https://payhip.com/KassemInstitute">Shop the Kassem Library</a></nav></footer>
+<script>
+(function(){
+ var x=document.getElementById('slx'); if(!x) return;
+ var svg=x.querySelector('.sl-svg'), tabs=[].slice.call(x.querySelectorAll('[role=tab]'));
+ function show(btn,focus){
+  tabs.forEach(function(b){var on=b===btn;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});
+  var l=btn.getAttribute('data-l'); svg.classList.remove('draw'); x.classList.add('focus');
+  [].forEach.call(svg.querySelectorAll('.sl-l'),function(g){var d=g.getAttribute('data-l');g.classList.toggle('on',d===l||(l==='k'&&d==='con'));});
+  if(focus) btn.focus();
+ }
+ tabs.forEach(function(b,i){
+  b.addEventListener('click',function(){show(b);});
+  b.addEventListener('keydown',function(e){var k=e.key,j=null;if(k==='ArrowRight'||k==='ArrowDown')j=(i+1)%tabs.length;else if(k==='ArrowLeft'||k==='ArrowUp')j=(i-1+tabs.length)%tabs.length;else if(k==='Home')j=0;else if(k==='End')j=tabs.length-1;if(j!==null){e.preventDefault();show(tabs[j],true);}});
+ });
+ function draw(){x.classList.remove('focus');svg.classList.remove('draw');void svg.getBoundingClientRect();svg.classList.add('draw');}
+ document.getElementById('slplay').addEventListener('click',draw);
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){draw();io.disconnect();}});},{threshold:.2});io.observe(svg);}
+ else draw();
+})();
+</script>
+<script>(()=>{const b=document.querySelector('.sitebar');if(!b)return;const t=b.querySelector('.mtog');b.classList.add('js');
+t.addEventListener('click',()=>{const o=b.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false');t.focus()}});
+document.addEventListener('click',e=>{if(!b.contains(e.target)&&b.classList.contains('open')){b.classList.remove('open');t.setAttribute('aria-expanded','false')}});})();
+(()=>{const fit=()=>document.querySelectorAll('aside').forEach(a=>{a.classList.remove('unstick','scrolly');a.style.maxHeight='';a.removeAttribute('tabindex');const cs=getComputedStyle(a);if(cs.position!=='sticky')return;const top=parseFloat(cs.top)||0,room=innerHeight-top-16;if(a.offsetHeight<=room)return;if(innerWidth>=900&&room>=360){a.classList.add('scrolly');a.style.maxHeight=room+'px';a.tabIndex=0}else a.classList.add('unstick')});addEventListener('load',fit);addEventListener('resize',fit);fit()})();</script>
+<script>(()=>{const d=document,R=d.documentElement,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const p=d.createElement('div');p.className='kprog';p.setAttribute('aria-hidden','true');d.body.appendChild(p);
+let t=0;const pr=()=>{t=0;const h=R.scrollHeight-innerHeight;p.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')'};addEventListener('scroll',()=>{if(!t)t=requestAnimationFrame(pr)},{passive:true});pr();
+const nv=()=>d.querySelectorAll('nav.nav').forEach(n=>{const o=n.scrollWidth>n.clientWidth+2;n.classList.toggle('ovf',o);n.classList.toggle('end',o&&n.scrollLeft+n.clientWidth>=n.scrollWidth-2);n.classList.toggle('mid',o&&n.scrollLeft>2&&n.scrollLeft+n.clientWidth<n.scrollWidth-2)});
+d.querySelectorAll('nav.nav').forEach(n=>n.addEventListener('scroll',nv,{passive:true}));addEventListener('resize',nv);addEventListener('load',nv);nv();
+if(rm||!('IntersectionObserver' in window)||location.hash)return;
+const els=[...d.querySelectorAll('#main section:not(.hero):not(.cta), #main .ch')].filter(e=>e.getBoundingClientRect().top>innerHeight*.9&&!e.closest('.rv'));
+if(!els.length)return;R.classList.add('rvjs');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+els.forEach(e=>{e.classList.add('rv');io.observe(e)});
+addEventListener('hashchange',()=>els.forEach(e=>e.classList.add('in')));
+d.addEventListener('click',e=>{const a=e.target.closest('a[href*="#"]');if(a)els.forEach(x=>x.classList.add('in'))},true);
+addEventListener('beforeprint',()=>els.forEach(e=>e.classList.add('in')));})();</script>
+<script>(()=>{const d=document,R=d.documentElement,b=d.querySelector('.sitebar');if(!b)return;
+const m=()=>{R.style.setProperty('--barh',b.offsetHeight+'px');const n=d.querySelector('nav.nav');R.style.setProperty('--navh',(n&&getComputedStyle(n).position==='sticky'?n.offsetHeight:0)+'px')};
+const s=()=>b.classList.toggle('sc',scrollY>4);
+addEventListener('resize',m);addEventListener('load',m);addEventListener('orientationchange',m);m();
+addEventListener('scroll',s,{passive:true});s();
+new MutationObserver(()=>R.classList.toggle('mopen',b.classList.contains('open'))).observe(b,{attributes:true,attributeFilter:['class']});
+b.querySelectorAll('#sitenav a').forEach(a=>a.addEventListener('click',()=>{if(b.classList.contains('open')){b.classList.remove('open');const t=b.querySelector('.mtog');t&&t.setAttribute('aria-expanded','false')}}));
+const k=d.createElement('button');k.type='button';k.className='ktop';k.setAttribute('aria-label','Back to top');k.innerHTML='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 12l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';d.body.appendChild(k);
+k.addEventListener('click',()=>{scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});b.querySelector('.home').focus({preventScroll:true})});
+const kt=()=>k.classList.toggle('on',scrollY>innerHeight*1.6);addEventListener('scroll',kt,{passive:true});kt();
+d.querySelectorAll('nav.nav').forEach(n=>{const ls=[...n.querySelectorAll('a[href^="#"]')].map(a=>[a,d.getElementById(decodeURIComponent(a.hash.slice(1)))]).filter(x=>x[1]);if(!ls.length)return;
+ let last=null;const show=a=>{if(a===last)return;last=a;if(a&&n.scrollWidth>n.clientWidth){const l=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2;n.scrollTo({left:l,behavior:'smooth'})}};
+ if(n.id==='lnav'){new MutationObserver(()=>show(n.querySelector('a[aria-current=true]'))).observe(n,{subtree:true,attributes:true,attributeFilter:['aria-current']});return}
+ let q=0;const spy=()=>{q=0;const y=(parseFloat(getComputedStyle(R).getPropertyValue('--barh'))||0)+n.offsetHeight+40;let cur=null;for(const [a,t] of ls){if(t.closest('aside'))continue;if(t.getBoundingClientRect().top<=y)cur=a}ls.forEach(([a])=>a===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));show(cur)};
+ addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(spy)},{passive:true});spy()});
+if(location.hash){const go=()=>{const t=d.getElementById(decodeURIComponent(location.hash.slice(1)));t&&t.scrollIntoView()};addEventListener('load',()=>setTimeout(go,60))}})();</script>
+</body>
+</html>
