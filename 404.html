@@ -238,6 +238,8 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .hnote{margin:14px auto 0;max-width:560px;font:italic 17px/1.45 "EB Garamond",serif;color:#e9e4d4;opacity:.92}
 .kldband{background:radial-gradient(90% 80% at 70% 10%,#241f16 0%,#100e0b 55%,#080706 100%);border-block:1px solid rgba(217,180,90,.45);padding:clamp(48px,7vw,96px) 0;color:#e9e2d2}
 .kldband .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+.krvband{background:radial-gradient(80% 70% at 30% 0%,#1d1911 0%,#0d0c0a 60%,#080706 100%);border-block:1px solid rgba(217,180,90,.35);padding:clamp(48px,7vw,96px) 0;color:#e9e2d2}
+.krvband .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
 </style>
 <meta name="robots" content="noindex">
 <meta name="description" content="A private Alberta institute for the full development of the child. Its curriculum, method, and 183 free family resources are open to every family.">
@@ -418,6 +420,40 @@ footer h2{font:700 22px "Cormorant SC",serif;color:var(--head);margin-bottom:12p
 .kld .kld-tz p.kld-note{text-align:center;max-width:none;margin:26px 0 0;font:italic 15px/1.4 "EB Garamond",Georgia,serif;color:#a89a7c}
 .kld .kld-note{font:italic 14px/1.4 "EB Garamond",Georgia,serif;color:#998d72;margin-top:12px}
 .kld .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<style id="krv-css">
+.krv{--rg:#d9b45a;--rgl:#f1dc9c;--rink:#ece5d3;--rsoft:#bfb39a;color:var(--rink);text-align:left;font-family:"EB Garamond","Cormorant Garamond",Georgia,serif}
+.krv *{box-sizing:border-box;min-width:0}
+.krv-head{text-align:center;max-width:62ch;margin:0 auto clamp(20px,3vw,34px)}
+.krv-head small{display:block;font:700 13px/1.4 "Cormorant SC",Georgia,serif;letter-spacing:.18em;color:var(--rg);margin-bottom:6px}
+.krv-head h2{margin:0 0 8px;font:600 clamp(30px,4vw,44px)/1.1 "Cormorant Garamond",Georgia,serif;color:#f6efdc}
+.krv-head p{margin:0;color:var(--rsoft);font-size:clamp(17px,1.6vw,19px);line-height:1.55}
+.krv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(14px,2vw,22px);align-items:start}
+.krv-c{margin:0;position:relative;padding:22px 22px 18px;background:linear-gradient(180deg,#17140e,#0d0c0a);border:1px solid #3d3322;border-top:3px solid var(--rg);border-radius:4px;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.krv-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.krv-st{display:inline-flex;gap:2px}.krv-st svg{width:18px;height:18px;fill:var(--rg)}
+.krv-g{font:700 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rsoft)}
+.krv blockquote{margin:0;padding:0;border:0;background:none}
+.krv blockquote p{margin:0;font:italic 500 clamp(19px,1.8vw,21px)/1.5 "EB Garamond",Georgia,serif;color:#f3ecd9}
+.krv figcaption{margin-top:14px;padding-top:12px;border-top:1px solid #3a3326;display:flex;flex-direction:column;gap:2px}
+.krv figcaption b{font:700 17px "Cormorant SC",Georgia,serif;letter-spacing:.06em;color:var(--rgl)}
+.krv figcaption span{font-size:15px;color:var(--rsoft)}
+.krv-more{margin-top:10px}
+.krv-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:700 15px "Cormorant SC",Georgia,serif;letter-spacing:.06em;color:var(--rg);list-style:none}
+.krv-more summary::-webkit-details-marker{display:none}
+.krv-more summary:after{content:"+";margin-left:8px;font-family:Georgia,serif}
+.krv-more[open] summary:after{content:"−"}
+.krv-more p{margin:0 0 10px;font-size:16px;line-height:1.6;color:#d8d0bc}
+@media(min-width:900px){.krv-strip{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:899px){.krv-strip{grid-template-columns:1fr;max-width:620px;margin:0 auto}}
+.krv-foot{text-align:center;margin-top:clamp(18px,2.4vw,26px)}
+.krv-go{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border:1px solid var(--rg);border-radius:999px;color:var(--rgl);text-decoration:none;font:700 16px "Cormorant SC",Georgia,serif;letter-spacing:.08em}
+.krv-go:after{content:" →";margin-left:6px}
+.krv-go:hover,.krv-go:focus-visible{background:var(--rg);color:#0b0b0c}
+.krv-note{max-width:78ch;margin:clamp(16px,2vw,22px) auto 0;text-align:center;font:italic 15px/1.55 "EB Garamond",Georgia,serif;color:var(--rsoft)}
+.krv-note a{color:var(--rgl);font-style:normal;font-weight:600;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.krv :focus-visible{outline:2px solid var(--rg);outline-offset:3px}
+@media print{.krv-c{box-shadow:none}}
 </style>
 <style id="kassem-dark">@media all{:root{--bg:#0b0a09;--ink:#ebe8e1;--soft:#b3ab9a;--rule:#2f2a21;--panel:#15130f;--head:#e0c27a;--goldt:#d8b968}}</style>
 <style id="kassem-theme">
