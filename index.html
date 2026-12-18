@@ -691,7 +691,7 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
   <h1>Kassem Institute</h1>
   <div class="orn"><svg viewBox="0 0 14 14"><use href="#dia"/></svg></div>
   <div class="role">From foundations to mastery, and beyond</div>
-  <p class="lede">A private institute devoted to one aim: the full development of the person, in mind, self, spirit, body, and the world. Its students are chosen by the Head Master alone. Its philosophy, method, and practice are given freely, so that every child can become a better student and a better person.</p>
+  <p class="lede">A private institute devoted to one aim: the full development of the child, in mind, self, spirit, body, and the world. Its students are chosen by the Head Master alone. Its philosophy, method, and practice are given freely, so that every child can become a better student and a better person.</p>
   <div class="roles" aria-label="The Institute in three numbers">
    <div><b>16</b><small>levels, foundations to thesis</small></div>
    <div><b>12</b><small>strands, every week</small></div>
@@ -752,7 +752,7 @@ html{scroll-padding-top:calc(var(--barh) + var(--navh) + 14px) !important}
    <h2 id="apart">The standard</h2>
    <ul class="diff">
     <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>Development first.</b> Every strand serves one aim: self-mastery and developmental mastery, in every part of a life.</span></li>
-    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>Mastery, not mileage.</b> A skill is mastered at 90% on two separate days, and a learner advances the moment it is secure.</span></li>
+    <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>Mastery, not mileage.</b> A skill is mastered at 90% on two separate days, and a child advances the moment it is secure.</span></li>
     <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>The whole person.</b> Twelve strands across mind, self, spirit, body, and the world, every week, at every level.</span></li>
     <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>Beyond Alberta.</b> Every provincial outcome is secured at the right age, then carried to Excellence.</span></li>
     <li><svg viewBox="0 0 14 14" aria-hidden="true"><use href="#dia"/></svg><span><b>More reps, more success.</b> Abundant practice at a high success rate, crowned by a research thesis defended in Grade 12.</span></li>
@@ -858,8 +858,8 @@ function tree(stage,w,h,base,zh){const r=rng(7),s=(stage+1)/17,cx=w/2,segs=[],lv
 function spines(li,big,cur){const l=L[li];let o='';
  for(let j=0;j<13;j++){
   if(li===0&&j!==6){o+=big?`<span class="kld-sp kld-empty" aria-hidden="true"></span>`:`<span class="kld-sp kld-empty" aria-hidden="true" style="border:0"></span>`;continue}
-  const v=li===0?vol(0,0):vol(li,j),lab=`No. ${pad(v.no)}: ${v.t} · ${l[1]}: ${v.sub}`;
-  const inner=big?`<span class="d">◆</span><span class="l">${short(l[0])}</span><span class="t">${v.t}</span><span class="z"></span><span class="b"></span><span class="n">${pad(v.no)}</span>`:`<span class="z"></span><span class="b"></span>`;
+  const v=li===0?vol(0,0):vol(li,j),lab=`${short(l[0])} ${v.t} ${pad(v.no)}, ${l[1]}: ${v.sub}`;
+  const inner=big?`<span class="d" aria-hidden="true">◆</span> <span class="l">${short(l[0])}</span> <span class="t">${v.t}</span> <span class="z"></span><span class="b"></span> <span class="n">${pad(v.no)}</span>`:`<span class="z"></span><span class="b"></span>`;
   o+=big?`<button type="button" class="kld-sp" data-j="${j}" style="--d:${D[v.dom]}" aria-label="${lab}"${cur===j?' aria-current="true"':''}>${inner}</button>`:`<span class="kld-sp" style="--d:${D[v.dom]}">${inner}</span>`}
  return o}
 function shelfHTML(li,cur){return `<div class="kld-shelf"><div class="kld-plank"></div><div class="kld-row">${spines(li,true,cur)}</div>${tree(li,620,360,322,172)}</div>`}
@@ -884,7 +884,7 @@ function studio(root){
   const lo=li===0?1:num(li,0),hi=li===0?1:num(li,12);
   rd.innerHTML=`<span><b>${l[1]}</b></span><span>${l[2]} · ${l[3]}</span><span>${li===0?'Volume 001':`Volumes ${pad(lo)} to ${pad(hi)}`} of 209</span>`;
   rh.textContent=li===0?'The Foundation Year: one playbook, Roots':`All thirteen covers · ${l[1]}`;
-  rail.innerHTML=vols().map(k=>`<button type="button" data-j="${k}" aria-label="${(li===0?vol(0,0):vol(li,k)).t}, ${l[1]}, ${pgs((li===0?vol(0,0):vol(li,k)).code)}">${cover(li,li===0?0:k)}</button>`).join('');
+  rail.innerHTML=vols().map(k=>`<button type="button" data-j="${k}"><span class="kld-cw" role="img" style="display:block" aria-label="${(li===0?vol(0,0):vol(li,k)).t}, ${l[1]}, ${pgs((li===0?vol(0,0):vol(li,k)).code)}">${cover(li,li===0?0:k)}</span></button>`).join('');
   const strip=root.querySelector('.kld-lv');root.querySelectorAll('.kld-lv button').forEach(b=>{const on=+b.dataset.li===li;b.setAttribute('aria-pressed',String(on));if(on)strip.scrollLeft=b.offsetLeft-strip.offsetLeft-strip.clientWidth/2+b.offsetWidth/2});
   feat()}
  function setLevel(n,anim){if(n===0)j=6;else if(li===0||j<0||j>12)j=1;li=n;draw(anim)}
@@ -904,7 +904,7 @@ function studio(root){
  const api={go(n){stop();setLevel(n,true);root.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}};studios.push(api);return api}
 function wall(root){let o='',cur='';
  L.forEach((l,i)=>{if(l[2]!==cur){cur=l[2];const n={'Early Years':'Roots to Pre-K','Elementary':'Kindergarten to Grade 6','Junior High':'Grades 7 to 9','High School':'Grades 10 to 12'}[cur];o+=`${o?'</div>':''}<h3 class="kld-div">${cur}<small>${n}</small></h3><div class="kld-wgrid">`}
-  o+=`<button type="button" class="kld-lrow" data-li="${i}" aria-label="${l[1]}: ${i===0?'1 volume':'13 volumes'}${first(i)?', first release 2027':''}. Open this level on the shelf"><span class="kld-ll">${l[1]}<small class="${first(i)?'kld-new':''}">${first(i)?'First release, 2027':l[3]}</small></span>${miniHTML(i)}</button>`});
+  o+=`<button type="button" class="kld-lrow" data-li="${i}" aria-label="${l[1]} ${first(i)?'First release, 2027':l[3]}: ${i===0?'1 volume':'13 volumes'}. Open this level on the shelf"><span class="kld-ll">${l[1]} <small class="${first(i)?'kld-new':''}">${first(i)?'First release, 2027':l[3]}</small></span>${miniHTML(i)}</button>`});
  root.innerHTML=`<div class="kld-board kld-wall">${o}</div></div>`;
  root.querySelectorAll('.kld-lrow').forEach(b=>{b.addEventListener('click',()=>{if(studios.length)studios[0].go(+b.dataset.li);else location.href=(root.dataset.href||'library/')+'#level-'+L[+b.dataset.li][0]})});
  if(!RM)seen(root,()=>{root.querySelector('.kld-wall').classList.add('kld-anim')})}
