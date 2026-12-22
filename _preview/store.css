@@ -23,7 +23,9 @@ h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text,
 #header .announcement-bar-dropzone, #header .header-outer { pointer-events: auto; }
 .announcement-bar { background: transparent !important; min-height: 34px; padding: 0 12px !important; display: flex; align-items: center; justify-content: center; }
 .announcement-bar, .announcement-bar a, .announcement-bar-text { font-family: var(--ui) !important; font-size: 13px !important; line-height: 1.3 !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; color: #ecd08c !important; }
-#header .header-outer { width: min(1240px, calc(100% - 24px)); margin: 8px auto 0 !important; border: 0 !important; border-radius: 999px; padding: 8px 14px !important; background: linear-gradient(180deg, rgba(255,244,218,.13), rgba(255,240,206,.045) 48%, rgba(255,240,206,.085)), rgba(16,13,10,.58) !important; -webkit-backdrop-filter: blur(20px) saturate(170%); backdrop-filter: blur(20px) saturate(170%); box-shadow: inset 0 1px 0 rgba(255,248,228,.48), inset 0 0 0 1px rgba(255,238,204,.13), inset 0 -1px 0 rgba(255,238,204,.12), 0 18px 44px -14px rgba(0,0,0,.65) !important; }
+#header .header-outer { position: relative; width: min(1240px, calc(100% - 24px)); margin: 8px auto 0 !important; border: 0 !important; border-radius: 999px; padding: 8px 14px !important; background: transparent !important; }
+/* the glass sits on a layer behind the bar: a filter on the bar itself would trap Payhip's search panel inside it */
+#header .header-outer::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: linear-gradient(180deg, rgba(255,244,218,.13), rgba(255,240,206,.045) 48%, rgba(255,240,206,.085)), rgba(16,13,10,.58); -webkit-backdrop-filter: blur(20px) saturate(170%); backdrop-filter: blur(20px) saturate(170%); box-shadow: inset 0 1px 0 rgba(255,248,228,.48), inset 0 0 0 1px rgba(255,238,204,.13), inset 0 -1px 0 rgba(255,238,204,.12), 0 18px 44px -14px rgba(0,0,0,.65); }
 #header .header-inner { padding: 0 8px !important; margin: 0 auto !important; }
 .js-header-nav-item-link-level0 { font-family: var(--ui) !important; font-weight: 500 !important; font-size: 14px !important; letter-spacing: 0 !important; text-transform: none !important; }
 .js-header-magic-padding-has-been-set { padding-top: 0 !important; background: transparent !important; }
@@ -92,5 +94,5 @@ input.live-search-input, input.live-search-input:focus { background: transparent
   .section-contents p, .text p, .bio p { font-size: 1.12rem; }
 }
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
-  #header .header-outer, .columns-block, .media-and-details-wrapper-outer, .column-item-wrapper { background: #17130d !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  #header .header-outer::before, .columns-block, .media-and-details-wrapper-outer, .column-item-wrapper { background: #17130d !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
