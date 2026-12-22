@@ -81,6 +81,7 @@ input.live-search-input, input.live-search-input:focus { background: transparent
 .nav-mobile-contents svg, .nav-mobile-contents path { color: #ecd08c !important; fill: #ecd08c !important; }
 .live-search-results a, .live-search-results div, .live-search-results span, .live-search-results button { color: #f7efdd !important; }
 @media (min-width: 768px) and (max-width: 1199px) {
+  #header .header-outer { padding: 8px 24px !important; }
   .js-header-nav-item-link-level0 { font-size: 13px !important; }
   .js-header-logo-image { max-height: 36px !important; width: auto !important; }
 }
