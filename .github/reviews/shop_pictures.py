@@ -27,7 +27,7 @@ def picture(reviews, total):
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="Georgia, \'Times New Roman\', serif"><rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="24" fill="#17171a" stroke="#4a4336"/>']
     if not total or not total[0]:
         out += [stars(W/2 - 104, 120, 0, 38), text(W/2, 212, 'Be the first family to review', 25, INK, 'text-anchor="middle" font-weight="bold"')]
-        out += [text(W/2, 248 + 26*i, s, 17, SOFT, 'text-anchor="middle"') for i, s in enumerate(['This edition is brand new. Used it at home?', 'Tap here and choose your stars.', 'It takes under a minute.'])]
+        out += [text(W/2, 248 + 26*i, s, 17, SOFT, 'text-anchor="middle"') for i, s in enumerate(['This edition is brand new. Used it at home?', 'Tap your stars just above.', 'It takes under a minute.'])]
         return ''.join(out) + '</svg>'
     n, s = total; avg = s/n
     out += [text(26, 72, f'{avg:.1f}', 50, INK, 'font-weight="bold"'), stars(112, 32, round(avg), 24), text(112, 76, f'{n} review{"s" if n != 1 else ""} on our website', 16)]

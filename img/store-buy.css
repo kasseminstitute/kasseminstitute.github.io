@@ -137,6 +137,7 @@ input.live-search-input, input.live-search-input:focus { background: transparent
 /* phones: the buy button stays in reach at the bottom of the screen */
 @media (max-width: 767px) {
   body#page-product { padding-bottom: 96px; }
+  .preview-link-and-wishlist-link-wrapper::before { font-size: 13px; }
   body#page-product .product-details-wrapper button.payhip-buy-button { position: fixed; left: 14px; right: 14px; bottom: max(14px, env(safe-area-inset-bottom)); width: auto; z-index: 70; margin: 0 !important; box-shadow: 0 14px 40px rgba(0,0,0,.75) !important; }
 }
 @media (prefers-reduced-motion: reduce) { .payhip-buy-button::before { transition: none !important; } }
