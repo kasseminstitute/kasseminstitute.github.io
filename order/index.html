@@ -876,7 +876,7 @@ f.addEventListener('submit',e=>{e.preventDefault();if(!ksCheck(f,err))return;if(
  /* One number per order: sending the same order twice keeps its number, a changed order gets a new one. */
  const now=JSON.stringify([v,name]);if(now!==was){no=number();was=now}
  v.no=no;out.querySelectorAll('[data-f]').forEach(x=>{x.textContent=v[x.dataset.f]});f.hidden=true;
- ksMail(out,PAY,'Order '+no+': '+v.total,['KASSEM LIBRARY ORDER',"","Order number: "+no,"Books:",...o.map(x=>'- '+x.dataset.t+' ('+x.value+'), '+money(+x.dataset.p)),"Total: "+v.total+' by Interac e-Transfer',"Name: "+name,"Send the books to: "+v.email,"Date: "+new Date().toLocaleDateString('en-CA'),"","I have read and accept the terms of sale: https://kasseminstitute.github.io/library/#terms"].join('\n'))});
+ ksMail(out,PAY,'Order '+no+': '+v.total,['KASSEM LIBRARY ORDER',"","Order number: "+no,"Books:",...o.map(x=>'- '+x.dataset.t+' ('+x.value+'), '+money(+x.dataset.p)),"Total: "+v.total+' by Interac e-Transfer',"Name: "+name,"Send the books to: "+v.email,"Date: "+new Date().toLocaleDateString('en-CA'),"News emails: "+(f.elements.news.checked?'Yes, email me news of new books and resources from Kassem Institute':'No'),"","I have read and accept the terms of sale: https://kasseminstitute.github.io/library/#terms"].join('\n'))});
 document.getElementById('kso-edit').addEventListener('click',()=>{out.hidden=true;f.hidden=false;f.scrollIntoView({block:'start'});f.elements.name.focus()});
 })();
 </script>
