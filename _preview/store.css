@@ -7,7 +7,7 @@
   --edge: inset 0 1px 0 rgba(255,246,222,.30), inset 0 0 0 1px rgba(255,236,198,.085);
   --lift: 0 30px 60px -28px rgba(0,0,0,.75), 0 10px 24px -14px rgba(0,0,0,.5);
   --sheen: linear-gradient(158deg, rgba(255,243,214,.125) 0%, rgba(255,238,204,.045) 34%, rgba(255,238,204,.03) 62%, rgba(255,238,204,.075) 100%); }
-html { background: #0a0908; overflow-x: clip !important; }
+html { color-scheme: dark; background: #0a0908; overflow-x: clip !important; }
 body { overflow-x: clip !important; background: transparent !important; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased; }
 body::before { content: ''; position: fixed; inset: 0; z-index: -2; pointer-events: none; background: radial-gradient(120% 90% at 50% 40%, rgba(9,8,7,.48), rgba(9,8,7,.86)), #0a0908 url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/claude/project-thread-gffftt/img/hall/ambient.jpg') center / cover no-repeat; }
 p, li, .text, .bio, .product-description { font-family: 'EB Garamond', Georgia, serif; }
@@ -67,6 +67,7 @@ h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text,
 /* ---- forms ---- */
 .form-control, input[type=email], input[type=text], input[type=password], input[type=search], textarea { background: rgba(255,240,206,.085) !important; border: 0 !important; border-radius: 16px !important; box-shadow: inset 0 1px 3px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,238,204,.16) !important; color: #fbf4e2 !important; font-family: var(--ui) !important; font-size: 16px !important; }
 .form-control:focus, input:focus, textarea:focus { box-shadow: inset 0 0 0 1px #e3c582, 0 0 0 4px rgba(227,197,130,.2) !important; outline: 0; }
+.js-contact-us-form-block { margin-top: 24px; }
 label, .control-label { font-family: var(--ui); font-weight: 500; font-size: 14px; letter-spacing: 0; text-transform: none; color: #ecd08c; }
 /* ---- live search ---- */
 .live-search-form, .live-search-results, .live-search-results-footer { background: #1b1610 !important; color: #f7efdd !important; border: 0 !important; }
