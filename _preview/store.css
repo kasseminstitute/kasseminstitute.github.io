@@ -31,7 +31,7 @@ h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text,
 .js-header-magic-padding-has-been-set { padding-top: 0 !important; background: transparent !important; }
 .js-header-magic-padding-has-been-set .js-section-background { top: 0 !important; }
 /* ---- front page hero ONLY (section id): words on plain black at the left, the library hall at the right ---- */
-#content-section-7zqZJOK5Bg { height: clamp(560px, 88vh, 820px) !important; margin-top: -132px; position: relative; overflow: hidden; }
+#content-section-7zqZJOK5Bg { min-height: 0 !important; height: clamp(560px, 88vh, 820px) !important; margin-top: -132px; position: relative; overflow: hidden; }
 #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(90deg, #0b0b0c 44%, rgba(11,11,12,0) 64%), linear-gradient(rgba(11,11,12,.55), rgba(11,11,12,0) 20%, rgba(11,11,12,0) 66%, #0b0b0c), url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/main/img/hall/hall.webp') right -12vw top 40% / auto 100% no-repeat, #0b0b0c !important; }
 #content-section-7zqZJOK5Bg .section-background-image { opacity: 0 !important; }
 #content-section-7zqZJOK5Bg::before { content: 'The Kassem Library'; position: absolute; z-index: 3; left: max(5vw, calc(50% - 590px)); width: 40%; max-width: 520px; bottom: 44%; text-align: left; font: 600 clamp(48px, 5.6vw, 92px)/1.02 var(--serif); letter-spacing: -.022em; color: #f7f3ea; }
@@ -89,7 +89,7 @@ input.live-search-input, input.live-search-input:focus { background: transparent
 @media (max-width: 767px) {
   .announcement-bar, .announcement-bar a, .announcement-bar-text { font-size: 11.5px !important; white-space: nowrap; }
   #header .header-outer { border-radius: 28px; }
-  #content-section-7zqZJOK5Bg { height: 520px !important; }
+  #content-section-7zqZJOK5Bg { height: 585px !important; }
   #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(rgba(11,11,12,.5), rgba(11,11,12,0) 18%, rgba(11,11,12,0) 280px, #0b0b0c 445px), url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/main/img/hall/tall.webp') 50% 0 / 100% auto no-repeat, #0b0b0c !important; }
   #content-section-7zqZJOK5Bg::before, #content-section-7zqZJOK5Bg::after { left: 20px; right: 20px; width: auto; max-width: none; }
   #content-section-7zqZJOK5Bg::before { top: 456px; bottom: auto; font-size: clamp(38px, 11.4vw, 60px); }
@@ -101,7 +101,7 @@ input.live-search-input, input.live-search-input:focus { background: transparent
   #header .header-outer::before, .columns-block, .media-and-details-wrapper-outer, .column-item-wrapper { background: #1a1a1c !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 @media (min-width: 768px) and (max-width: 1023px) {
-  #content-section-7zqZJOK5Bg { height: 640px !important; }
+  #content-section-7zqZJOK5Bg { height: 710px !important; }
   #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(rgba(11,11,12,.5), rgba(11,11,12,0) 18%, rgba(11,11,12,0) 340px, #0b0b0c 550px), url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/main/img/hall/hall.webp') 50% 0 / auto 560px no-repeat, #0b0b0c !important; }
   #content-section-7zqZJOK5Bg::before, #content-section-7zqZJOK5Bg::after { left: 40px; right: 40px; width: auto; max-width: none; }
   #content-section-7zqZJOK5Bg::before { top: 560px; bottom: auto; font-size: 68px; }
