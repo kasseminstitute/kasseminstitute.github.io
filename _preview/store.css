@@ -7,8 +7,8 @@
   --edge: inset 0 1px 0 rgba(255,246,222,.30), inset 0 0 0 1px rgba(255,236,198,.085);
   --lift: 0 30px 60px -28px rgba(0,0,0,.75), 0 10px 24px -14px rgba(0,0,0,.5);
   --sheen: linear-gradient(158deg, rgba(255,243,214,.125) 0%, rgba(255,238,204,.045) 34%, rgba(255,238,204,.03) 62%, rgba(255,238,204,.075) 100%); }
-html { background: #0a0908; }
-body { background: transparent !important; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased; }
+html { background: #0a0908; overflow-x: clip !important; }
+body { overflow-x: clip !important; background: transparent !important; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased; }
 body::before { content: ''; position: fixed; inset: 0; z-index: -2; pointer-events: none; background: radial-gradient(120% 90% at 50% 40%, rgba(9,8,7,.48), rgba(9,8,7,.86)), #0a0908 url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/claude/project-thread-gffftt/img/hall/ambient.jpg') center / cover no-repeat; }
 p, li, .text, .bio, .product-description { font-family: 'EB Garamond', Georgia, serif; }
 .section-contents p, .text p, .bio p, .product-description p, .product-description li { font-size: 1.2rem; line-height: 1.6; color: #e4dac5; }
