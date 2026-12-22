@@ -21,7 +21,7 @@ h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text,
 /* ---- header: a floating bar of glass, in the page flow so it never covers text ---- */
 #header { position: sticky !important; top: -34px; z-index: 60; background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 0 10px !important; pointer-events: none; }
 #header .announcement-bar-dropzone, #header .header-outer { pointer-events: auto; }
-.announcement-bar { background: transparent !important; min-height: 34px; padding: 0 12px !important; display: flex; align-items: center; justify-content: center; }
+.announcement-bar { background: #0b0b0c !important; position: relative; z-index: 6; min-height: 34px; padding: 0 12px !important; display: flex; align-items: center; justify-content: center; }
 .announcement-bar, .announcement-bar a, .announcement-bar-text { font-family: var(--ui) !important; font-size: 13px !important; line-height: 1.3 !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; color: #e2c27a !important; }
 #header .header-outer { position: relative; width: min(1240px, calc(100% - 24px)); margin: 8px auto 0 !important; border: 0 !important; border-radius: 999px; padding: 8px 14px !important; background: transparent !important; }
 /* the glass sits on a layer behind the bar: a filter on the bar itself would trap Payhip's search panel inside it */
@@ -32,7 +32,7 @@ h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text,
 .js-header-magic-padding-has-been-set .js-section-background { top: 0 !important; }
 /* ---- front page hero ONLY (section id): words on plain black at the left, the library hall at the right ---- */
 #content-section-7zqZJOK5Bg { min-height: 0 !important; height: clamp(560px, 88vh, 820px) !important; margin-top: -132px; position: relative; overflow: hidden; }
-#content-section-7zqZJOK5Bg .section-background { background: linear-gradient(90deg, #0b0b0c 44%, rgba(11,11,12,0) 64%), linear-gradient(rgba(11,11,12,.55), rgba(11,11,12,0) 20%, rgba(11,11,12,0) 66%, #0b0b0c), url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/main/img/hall/hall.webp') right -12vw top 40% / auto 100% no-repeat, #0b0b0c !important; }
+#content-section-7zqZJOK5Bg .section-background { background: linear-gradient(90deg, #0b0b0c 44%, rgba(11,11,12,0) 64%), linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 22%, rgba(11,11,12,0) 66%, #0b0b0c), url('https://kasseminstitute.github.io/img/hall/hall.webp') right -12vw top 40% / auto 100% no-repeat, #0b0b0c !important; }
 #content-section-7zqZJOK5Bg .section-background-image { opacity: 0 !important; }
 #content-section-7zqZJOK5Bg::before { content: 'The Kassem Library'; position: absolute; z-index: 3; left: max(5vw, calc(50% - 590px)); width: 40%; max-width: 520px; bottom: 44%; text-align: left; font: 600 clamp(48px, 5.6vw, 92px)/1.02 var(--serif); letter-spacing: -.022em; color: #f7f3ea; }
 #content-section-7zqZJOK5Bg::after { content: 'Workbooks and guides \00B7  First Edition, 2027'; position: absolute; z-index: 3; left: max(5vw, calc(50% - 590px)); width: 40%; top: 59%; text-align: left; font: italic 500 clamp(20px, 1.9vw, 27px)/1.3 var(--serif); color: #e2c27a; }
@@ -43,7 +43,7 @@ h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text,
 .column-item-wrapper .text p { font-style: italic; }
 .quotation-mark-wrapper svg, .quotation-mark-wrapper path { fill: #e3c582 !important; }
 .section-image, .single-product-image, .card__media img, .image-wrapper img { border: 0 !important; outline: 0 !important; border-radius: 22px; }
-#content-section-rW6mn4dNGN .section-image { content: url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/main/img/hall/shelf-1200.webp'); aspect-ratio: 8 / 6; object-fit: cover; }
+#content-section-rW6mn4dNGN .section-image { content: url('https://kasseminstitute.github.io/img/hall/shelf-1200.webp'); aspect-ratio: 8 / 6; object-fit: cover; }
 /* founder portrait: one clean gold ring */
 .icon-image-wrapper-inner { background: #e2c27a !important; border: 0 !important; box-shadow: none !important; }
 .icon-image-wrapper-inner .section-image { border-radius: 50%; }
@@ -90,7 +90,7 @@ input.live-search-input, input.live-search-input:focus { background: transparent
   .announcement-bar, .announcement-bar a, .announcement-bar-text { font-size: 11.5px !important; white-space: nowrap; }
   #header .header-outer { border-radius: 28px; }
   #content-section-7zqZJOK5Bg { height: 585px !important; }
-  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(rgba(11,11,12,.5), rgba(11,11,12,0) 18%, rgba(11,11,12,0) 280px, #0b0b0c 445px), url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/main/img/hall/tall.webp') 50% 0 / 100% auto no-repeat, #0b0b0c !important; }
+  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 130px, rgba(11,11,12,0) 280px, #0b0b0c 445px), url('https://kasseminstitute.github.io/img/hall/tall.webp') 50% 0 / 100% auto no-repeat, #0b0b0c !important; }
   #content-section-7zqZJOK5Bg::before, #content-section-7zqZJOK5Bg::after { left: 20px; right: 20px; width: auto; max-width: none; }
   #content-section-7zqZJOK5Bg::before { top: 456px; bottom: auto; font-size: clamp(38px, 11.4vw, 60px); }
   #content-section-7zqZJOK5Bg::after { top: 522px; }
@@ -102,7 +102,7 @@ input.live-search-input, input.live-search-input:focus { background: transparent
 }
 @media (min-width: 768px) and (max-width: 1023px) {
   #content-section-7zqZJOK5Bg { height: 710px !important; }
-  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(rgba(11,11,12,.5), rgba(11,11,12,0) 18%, rgba(11,11,12,0) 340px, #0b0b0c 550px), url('https://raw.githubusercontent.com/kasseminstitute/kasseminstitute.github.io/main/img/hall/hall.webp') 50% 0 / auto 560px no-repeat, #0b0b0c !important; }
+  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 130px, rgba(11,11,12,0) 340px, #0b0b0c 550px), url('https://kasseminstitute.github.io/img/hall/hall.webp') 50% 0 / auto 560px no-repeat, #0b0b0c !important; }
   #content-section-7zqZJOK5Bg::before, #content-section-7zqZJOK5Bg::after { left: 40px; right: 40px; width: auto; max-width: none; }
   #content-section-7zqZJOK5Bg::before { top: 560px; bottom: auto; font-size: 68px; }
   #content-section-7zqZJOK5Bg::after { top: 646px; }
