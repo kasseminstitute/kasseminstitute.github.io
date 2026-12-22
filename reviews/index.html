@@ -886,7 +886,7 @@ footer{background:#080809 !important}
    <p style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></p>
    <p class="ks-err" id="ksr-err" role="alert"></p>
    <button class="ks-go" type="submit">Send my review</button>
-   <p class="ks-hint" style="margin-top:14px">By posting, you confirm the review is your own and let us publish everything you filled in above on our website and store. You can ask us to remove it at any time. We display reviews of 4 stars and above, and every score counts in the average.</p>
+   <p class="ks-hint" style="margin-top:14px">By sending, you confirm the review is your own and let us publish everything you filled in above on our website and store. You can ask us to remove it at any time. We display reviews of 4 stars and above, and every score counts in the average.</p>
    </div>
   </form>
   <section class="ks-out" id="ksr-out" tabindex="-1" hidden aria-labelledby="ksr-h">
@@ -924,7 +924,7 @@ footer{background:#080809 !important}
 <script>
 (()=>{document.documentElement.classList.add('js');const f=document.getElementById('ksr'),out=document.getElementById('ksr-out'),err=document.getElementById('ksr-err'),ask=new URLSearchParams(location.search),want=ask.get('book'),order=/^[A-Za-z0-9-]{3,30}$/.test(ask.get('order')||'')?ask.get('order'):'',free=ask.get('free')==='1';
 f.addEventListener('submit',async e=>{e.preventDefault();if(!ksCheck(f,err))return;const x=f.elements,b=x.book.selectedOptions[0],subject='Workbook review: '+x.stars.value+' star'+(x.stars.value==='1'?'':'s'),text=['WORKBOOK REVIEW','','Book: '+b.textContent+' ('+b.value+')','Stars: '+x.stars.value+' of 5','Name to show: '+x.name.value.trim(),...(order?['Order: '+order]:[]),'Received free: '+(free?'yes':'not stated'),'Child’s age level: '+(x.age.value||'not given'),'Subject: '+(x.subject.value||'not given'),'','Review:',x.text.value.trim()||'(stars only)','','This review is my own, and I allow the Institute to publish everything above, in my exact words, on its website and store.','Date: '+new Date().toLocaleDateString('en-CA')].join('\n');
- if(window.KR&&KR.end){const go=f.querySelector('.ks-go');go.disabled=true;go.textContent='Posting…';const s=await KR.post({code:b.value,stars:+x.stars.value,name:x.name.value.trim(),text:x.text.value.trim(),age:x.age.value,subject:x.subject.value,order,free,website:x.website.value});go.disabled=false;go.textContent='Post my review';
+ if(window.KR&&KR.end){const go=f.querySelector('.ks-go');go.disabled=true;go.textContent='Sending…';const s=await KR.post({code:b.value,stars:+x.stars.value,name:x.name.value.trim(),text:x.text.value.trim(),age:x.age.value,subject:x.subject.value,order,free,website:x.website.value});go.disabled=false;go.textContent='Send my review';
   const t=KR.thanks(s);if(t){const k=document.getElementById('ksr-ok');k.querySelector('h2').textContent=t[0];k.querySelector('p').textContent=t[1];f.hidden=true;k.hidden=false;k.focus();k.scrollIntoView({block:'center'});return}}
  f.hidden=true;ksMail(out,'sohaibkassem2@gmail.com',subject,text);out.querySelector('.m').click()});
 document.getElementById('ksr-edit').addEventListener('click',()=>{out.hidden=true;f.hidden=false;f.scrollIntoView({block:'start'});f.elements.text.focus()});
