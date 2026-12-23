@@ -211,10 +211,18 @@ body#page-product:has(.product-description a[href*='book=LEVEL-I1']) #page-secti
 #content-section-KGvEjoEaBb .payhip-buy-button { order: 1; } #content-section-KGvEjoEaBb .next-steps-added-to-cart-wrapper { order: 3; margin-top: 12px; } #content-section-KGvEjoEaBb .visit-product-page-link-wrapper { order: 4; margin-top: 18px; text-align: center; }
 /* picture arrows: small round buttons instead of grey blocks over the art */
 .slideshow-button-prev, .slideshow-button-next { width: 44px !important; height: 44px !important; border-radius: 50% !important; background-color: rgba(16,16,18,.72) !important; opacity: 1 !important; }
+.slideshow-button-prev::before, .slideshow-button-next::before { border-radius: 50% !important; background: transparent !important; }
 .slideshow-button-prev { left: 10px !important; } .slideshow-button-next { right: 10px !important; }
 /* families' words: room between the quote and the name */
 #content-section-3BeQwENDB5 .column-item-wrapper h3.heading-text { margin-top: 16px !important; font: 500 14.5px/1.5 var(--ui) !important; letter-spacing: 0 !important; color: #d3cdc1 !important; }
 .product-description p, .text p { text-wrap: pretty; }
 /* tighter rhythm between the opening sections */
 #content-section-AWgrQyraGK .section-contents-wrapper { padding-bottom: 34px !important; } #content-section-KGvEjoEaBb .section-contents-wrapper { padding-top: 20px !important; }
-@media (max-width: 767px) { #content-section-jznQ4g3qW7 .card__heading, #content-section-jznQ4g3qW7 .card__heading a { font-size: 14.5px !important; } }
+body#page-product h1.font-section-product-name { text-wrap: balance; }
+/* phones: books two by two, in shelf order (Payhip stacks them one by one, newest first) */
+@media (max-width: 767px) {
+  #page-section-collection .grid-list, #page-section-related-products .grid-list, #content-section-jznQ4g3qW7 .grid-list { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 24px 12px !important; }
+  #page-section-collection .card-wrapper, #page-section-related-products .card-wrapper, #content-section-jznQ4g3qW7 .card-wrapper { width: auto !important; margin: 0 !important; }
+  #page-section-collection [data-product-key='8qKXB'] { grid-column: 1 / -1; }
+  #page-section-collection .card__heading, #page-section-collection .card__heading a, #page-section-related-products .card__heading, #page-section-related-products .card__heading a, #content-section-jznQ4g3qW7 .card__heading, #content-section-jznQ4g3qW7 .card__heading a { font-size: 14.5px !important; }
+}
