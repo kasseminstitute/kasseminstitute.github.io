@@ -292,6 +292,7 @@ body#page-product:has(.product-description a[href*='book=LEVEL-I2']) #page-secti
 #content-section-9G83A1bLBV .section-contents { padding-top: 84px; }
 #content-section-9G83A1bLBV .richtext, #content-section-AWgrQyraGK .richtext { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(5, auto); grid-auto-flow: column; column-gap: 24px; max-width: none !important; width: 100% !important; margin-top: 28px !important; text-align: left; }
 #content-section-9G83A1bLBV .richtext p, #content-section-AWgrQyraGK .richtext p { margin: 0 !important; padding: 0 26px; background: #161618; font: 500 16px/1.45 var(--ui) !important; color: #e4ded2 !important; font-variant-numeric: lining-nums !important; }
+#content-section-9G83A1bLBV .richtext p *, #content-section-AWgrQyraGK .richtext p * { font-variant-numeric: lining-nums !important; }
 #content-section-9G83A1bLBV .richtext p a, #content-section-AWgrQyraGK .richtext p a { text-decoration: none !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(2) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
 #content-section-9G83A1bLBV .richtext p:nth-child(2) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
@@ -339,7 +340,7 @@ body#page-product:has(.product-description a[href*='book=LEVEL-I2']) #page-secti
 #content-section-AWgrQyraGK .richtext p:nth-child(10) a:hover { background: #f0d797; }
 /* the quick way in: one row of links over the first heading */
 #content-section-9G83A1bLBV .richtext p:nth-child(1) { position: absolute; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 0; background: none; font-size: 0 !important; }
-#content-section-9G83A1bLBV .richtext p:nth-child(1) a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 99px; background: #232326; font: 600 16px/1 var(--ui) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(1) a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 17px; border-radius: 99px; background: #232326; font: 600 16px/1 var(--ui) !important; color: #f7efdd !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(1) a:hover { background: #e2c27a; color: #17130a !important; }
 /* single workbooks: only the twelve, in the order of the website */
 #content-section-jznQ4g3qW7 [data-product-key='envUo'], #content-section-6B70OyEbGr [data-product-key='VoST3'], #content-section-6B70OyEbGr [data-product-key='Sty0Q'] { display: none !important; }
