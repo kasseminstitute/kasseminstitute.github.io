@@ -939,7 +939,10 @@ document.querySelectorAll('.sf-add').forEach(x=>{const on=b.includes(x.dataset.c
 bar.classList.toggle('on',n>0);bar.inert=!n;if(!n)return;
 N.textContent=n+(n>1?' books, ':' book, ')+$(sum);T.textContent=n===1?D.books[b[0]].n+'. Add another, and pay once.':b.map(c=>D.books[c].n).slice(0,3).join(', ')+(n>3?' and '+(n-3)+' more':'');
 G.href='https://payhip.com/buy?'+b.map(c=>'cart_links%5B%5D='+D.books[c].k).join('&');
-const gap=Math.round(100*(D.set.p-sum))/100;U.innerHTML='';if(document.documentElement.classList.contains('hol')){const h=document.createElement('a');h.href='https://payhip.com/buy?link='+D.set.k;h.textContent='Get all '+all+' for '+$(D.gift);U.append('Until January 4, The Coach’s Book brings every book. ',h);return}if(n<4)return;const a=document.createElement('a');a.href='https://payhip.com/buy?link='+D.set.k;
+const gap=Math.round(100*(D.set.p-sum))/100;U.innerHTML='';
+// during the gift the Coach's Book means the whole set: never let it check out as one book
+if(document.documentElement.classList.contains('hol')&&b.includes('KMW-00-I1')){N.textContent='All '+all+' books, '+$(D.gift);T.textContent='The Coach’s Book brings the whole level.';G.href='https://payhip.com/buy?link='+D.set.k;U.textContent='Every Intro 1 book is included until January 4.';return}
+if(document.documentElement.classList.contains('hol')){const h=document.createElement('a');h.href='https://payhip.com/buy?link='+D.set.k;h.textContent='Get all '+all+' for '+$(D.gift);U.append('Until January 4, The Coach’s Book brings every book. ',h);return}if(n<4)return;const a=document.createElement('a');a.href='https://payhip.com/buy?link='+D.set.k;
 if(gap<=0){U.append('All '+all+' books together cost '+$(D.set.p)+(gap<0?', which is '+$(-gap)+' less than these '+n:'')+'. ');a.textContent='Get the whole set instead'}
 else{U.append('For '+$(gap)+' more you would have all '+all+' books. ');a.textContent='Get the whole set, '+$(D.set.p)}U.append(a)}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(b))}catch(_){}draw()};
