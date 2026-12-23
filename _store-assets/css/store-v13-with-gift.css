@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600');
+
+:root { --ui: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif; --serif: 'Cormorant Garamond', Georgia, serif;
+  --edge: inset 0 0 0 1px rgba(255,255,255,.085);
+  --lift: 0 0 0 0 transparent;
+  --sheen: linear-gradient(rgba(255,255,255,.045), rgba(255,255,255,.045)); }
+html { color-scheme: dark; background: #0b0b0c; overflow-x: clip !important; }
+body { overflow-x: clip !important; background: transparent !important; font-family: 'EB Garamond', Georgia, serif; -webkit-font-smoothing: antialiased; }
+body::before { content: ''; position: fixed; inset: 0; z-index: -2; pointer-events: none; background: radial-gradient(90% 60% at 50% 0%, rgba(255,240,214,.035), transparent 70%), #0b0b0c; }
+p, li, .text, .bio, .product-description { font-family: 'EB Garamond', Georgia, serif; }
+.section-contents p, .text p, .bio p, .product-description p, .product-description li { font-size: 1.2rem; line-height: 1.6; color: #d3cdc1; }
+::selection { background: #d8b968; color: #0b0b0c; }
+.section-wrapper, .section-contents-wrapper, .content-main-wrapper, .js-section-background { background-color: transparent !important; }
+.section-wrapper + .section-wrapper { border-top: 0 !important; }
+
+h1, h2, h3, .heading-text, .heading-text-main, .js-builder-heading-text, .product-name { font-family: var(--serif) !important; font-weight: 600 !important; letter-spacing: -.015em; }
+h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text, h1.font-section-product-name { color: #f7f3ea !important; font-size: clamp(2.4rem, 4.6vw, 3.9rem) !important; line-height: 1.03 !important; }
+
+#header { position: sticky !important; top: -34px; z-index: 60; background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 0 10px !important; pointer-events: none; }
+#header .announcement-bar-dropzone, #header .header-outer { pointer-events: auto; }
+.announcement-bar { background: #0b0b0c !important; position: relative; z-index: 6; min-height: 34px; padding: 0 12px !important; display: flex; align-items: center; justify-content: center; }
+.announcement-bar, .announcement-bar a, .announcement-bar-text { font-family: var(--ui) !important; font-size: 13px !important; line-height: 1.3 !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; color: #e2c27a !important; }
+#header .header-outer { position: relative; width: min(1240px, calc(100% - 24px)); margin: 8px auto 0 !important; border: 0 !important; border-radius: 999px; padding: 8px 14px !important; background: transparent !important; }
+
+#header .header-outer::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: rgba(20,20,22,.8); -webkit-backdrop-filter: blur(20px) saturate(170%); backdrop-filter: blur(20px) saturate(170%); box-shadow: inset 0 0 0 1px rgba(255,255,255,.11), 0 14px 36px -16px rgba(0,0,0,.7); }
+#header .header-inner { padding: 0 8px !important; margin: 0 auto !important; }
+.js-header-nav-item-link-level0 { font-family: var(--ui) !important; font-weight: 500 !important; font-size: 14px !important; letter-spacing: 0 !important; text-transform: none !important; }
+.js-header-magic-padding-has-been-set { padding-top: 0 !important; background: transparent !important; }
+.js-header-magic-padding-has-been-set .js-section-background { top: 0 !important; }
+
+#content-section-7zqZJOK5Bg { min-height: 0 !important; height: clamp(430px, 56vh, 520px) !important; margin-top: -132px; position: relative; overflow: hidden; }
+#content-section-7zqZJOK5Bg .section-background { background: linear-gradient(90deg, #0b0b0c 44%, rgba(11,11,12,0) 64%), linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 22%, rgba(11,11,12,0) 66%, #0b0b0c), url('https://kasseminstitute.github.io/img/hall/hall.webp') right -8vw top 84px / auto 100% no-repeat, #0b0b0c !important; }
+#content-section-7zqZJOK5Bg .section-background-image { opacity: 0 !important; }
+#content-section-7zqZJOK5Bg::before { content: 'The Kassem Library'; position: absolute; z-index: 3; left: max(5vw, calc(50% - 590px)); width: 48%; max-width: 640px; bottom: 34%; text-align: left; font: 600 clamp(46px, 4.9vw, 78px)/1.02 var(--serif); letter-spacing: -.022em; color: #f7f3ea; }
+#content-section-7zqZJOK5Bg::after { content: 'Picture workbooks for two-year-olds'; position: absolute; z-index: 3; left: max(5vw, calc(50% - 590px)); width: 48%; top: 69%; text-align: left; font: italic 500 clamp(20px, 1.9vw, 27px)/1.3 var(--serif); color: #e2c27a; }
+
+.columns-block, .media-and-details-wrapper-outer, .column-item-wrapper, .product-details-wrapper-glass { background: var(--sheen); border: 0 !important; outline: 0 !important; border-radius: 34px; box-shadow: var(--edge), var(--lift); }
+.columns-block, .media-and-details-wrapper-outer { padding: clamp(20px, 3.4vw, 46px); }
+.column-item-wrapper { border-radius: 24px; padding: 30px 28px; }
+.column-item-wrapper .text p { font-style: italic; }
+.quotation-mark-wrapper svg, .quotation-mark-wrapper path { fill: #e3c582 !important; }
+.section-image, .single-product-image, .card__media img, .image-wrapper img { border: 0 !important; outline: 0 !important; border-radius: 22px; }
+#content-section-rW6mn4dNGN .section-image { content: url('https://kasseminstitute.github.io/img/store-home/page.jpg'); aspect-ratio: 4 / 3; object-fit: cover; }
+
+.icon-image-wrapper-inner { background: #e2c27a !important; border: 0 !important; box-shadow: none !important; }
+.icon-image-wrapper-inner .section-image { border-radius: 50%; }
+
+.btn, .btn-primary, a.btn, .payhip-buy-button { font-family: var(--ui) !important; font-weight: 600 !important; font-size: 16px !important; line-height: 1.2 !important; letter-spacing: -.005em !important; text-transform: none !important; border: 0 !important; border-radius: 999px !important; padding: 16px 30px !important; transition: transform .3s, filter .3s; }
+.btn, a.btn { color: #f7f3ea !important; background: rgba(255,255,255,.09) !important; box-shadow: inset 0 0 0 1px rgba(255,255,255,.1) !important; }
+.btn-primary, a.btn-primary, .payhip-buy-button { color: #17130a !important; background: #e2c27a !important; box-shadow: none !important; }
+.btn:hover, .payhip-buy-button:hover { filter: brightness(1.07); }
+.btn:active, .payhip-buy-button:active { transform: scale(.97); }
+.btn:focus-visible, .payhip-buy-button:focus-visible, a:focus-visible { outline: 2px solid #fff0c4 !important; outline-offset: 3px; }
+
+.free-download-message, .product-price-before-discount, .link-underline, .visit-product-page-link-wrapper a, .footer-nav-item a, .add-to-wishlist-link, .share-title, .product-meta-message { font-family: var(--ui) !important; font-style: normal !important; font-weight: 500; font-size: 14px !important; letter-spacing: 0 !important; text-transform: none !important; color: #e2c27a !important; }
+.footer-nav-item a { color: #d3cdc1 !important; }
+
+.product-description strong { font-family: var(--ui); font-weight: 600; font-size: .95rem; letter-spacing: 0; color: #e2c27a; }
+.product-description ul { list-style: none; padding: 8px 22px; border-radius: 22px; background: var(--sheen); box-shadow: var(--edge); }
+.product-description ul li { position: relative; padding: 11px 0 11px 24px; border-bottom: 1px solid rgba(255,232,190,.12); }
+.product-description ul li:last-child { border-bottom: 0; }
+.product-description ul li::before { content: ''; position: absolute; left: 2px; top: 21px; margin: 0 !important; width: 7px; height: 7px; background: #e2c27a; transform: rotate(45deg); }
+@media (min-width: 992px) { .media-wrapper-outer { position: sticky !important; top: 100px; align-self: flex-start; } }
+
+.form-control, input[type=email], input[type=text], input[type=password], input[type=search], textarea { background: rgba(255,255,255,.07) !important; border: 0 !important; border-radius: 16px !important; box-shadow: inset 0 1px 3px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,238,204,.16) !important; color: #fbf4e2 !important; font-family: var(--ui) !important; font-size: 16px !important; }
+.form-control:focus, input:focus, textarea:focus { box-shadow: inset 0 0 0 1px #e3c582, 0 0 0 4px rgba(227,197,130,.2) !important; outline: 0; }
+.js-contact-us-form-block { margin-top: 24px; }
+label, .control-label { font-family: var(--ui); font-weight: 500; font-size: 14px; letter-spacing: 0; text-transform: none; color: #e2c27a; }
+
+.live-search-form, .live-search-results, .live-search-results-footer { background: #1a1a1c !important; color: #f7efdd !important; border: 0 !important; }
+.live-search-form { border-radius: 22px !important; box-shadow: inset 0 1px 0 rgba(255,248,228,.4), inset 0 0 0 1px rgba(255,238,204,.16), 0 18px 44px -14px rgba(0,0,0,.7) !important; }
+.live-search-results { border-radius: 22px !important; box-shadow: inset 0 0 0 1px rgba(255,238,204,.16), 0 24px 54px -14px rgba(0,0,0,.8) !important; }
+input.live-search-input, input.live-search-input:focus { background: transparent !important; box-shadow: none !important; outline: 0 !important; color: #fbf4e2 !important; }
+.live-search-input::placeholder { color: #cbbf9f; opacity: 1; }
+#header .live-search-block .live-search-form button svg, #header .live-search-block .live-search-form button svg path { color: #e2c27a !important; fill: #e2c27a !important; }
+
+.nav-mobile-contents { background: #141416 !important; box-shadow: inset -1px 0 0 rgba(255,238,204,.16), 30px 0 60px rgba(0,0,0,.6) !important; }
+.nav-mobile-contents a { font-family: var(--serif) !important; font-weight: 600 !important; font-size: 26px !important; letter-spacing: -.01em !important; text-transform: none !important; color: #f7efdd !important; }
+.nav-mobile-contents svg, .nav-mobile-contents path { color: #e2c27a !important; fill: #e2c27a !important; }
+.live-search-results a, .live-search-results div, .live-search-results span, .live-search-results button { color: #f7efdd !important; }
+@media (min-width: 768px) and (max-width: 1199px) {
+  #header .header-outer { padding: 8px 24px !important; }
+  .js-header-nav-item-link-level0 { font-size: 13px !important; }
+  .js-header-logo-image { max-height: 36px !important; width: auto !important; }
+}
+@media (max-width: 767px) {
+  .announcement-bar, .announcement-bar a, .announcement-bar-text { font-size: 11.5px !important; white-space: nowrap; }
+  #header .header-outer { border-radius: 28px; }
+  #content-section-7zqZJOK5Bg { height: 352px !important; }
+  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 120px, rgba(11,11,12,0) 165px, #0b0b0c 262px), url('https://kasseminstitute.github.io/img/hall/tall.webp') 50% 0 / 100% auto no-repeat, #0b0b0c !important; }
+  #content-section-7zqZJOK5Bg::before, #content-section-7zqZJOK5Bg::after { left: 20px; right: 20px; width: auto; max-width: none; }
+  #content-section-7zqZJOK5Bg::before { top: 256px; bottom: auto; font-size: clamp(38px, 11.4vw, 60px); }
+  #content-section-7zqZJOK5Bg::after { top: 318px; }
+  .columns-block, .media-and-details-wrapper-outer { border-radius: 26px; }
+  .section-contents p, .text p, .bio p { font-size: 1.12rem; }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  #header .header-outer::before, .columns-block, .media-and-details-wrapper-outer, .column-item-wrapper { background: #1a1a1c !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  #content-section-7zqZJOK5Bg { height: 470px !important; }
+  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 130px, rgba(11,11,12,0) 210px, #0b0b0c 340px), url('https://kasseminstitute.github.io/img/hall/hall.webp') 50% 0 / auto 560px no-repeat, #0b0b0c !important; }
+  #content-section-7zqZJOK5Bg::before, #content-section-7zqZJOK5Bg::after { left: 40px; right: 40px; width: auto; max-width: none; }
+  #content-section-7zqZJOK5Bg::before { top: 320px; bottom: auto; font-size: 64px; }
+  #content-section-7zqZJOK5Bg::after { top: 402px; }
+}
+
+
+.product-details-wrapper .payhip-buy-button, .product-details-wrapper .btn-block { display: flex !important; align-items: center; justify-content: center; gap: 12px; width: 100%; min-height: 62px; margin: 18px 0 0 !important; font-size: 19px !important; color: #17130a !important; background: #e2c27a !important; box-shadow: none !important; }
+.product-details-wrapper .payhip-buy-button::before, .product-details-wrapper .btn-block::before { content: ''; width: 24px; height: 24px; flex: none; background: #17130a; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M5.2%208.5h13.6l1%2011.2a1%201%200%200%201-1%201.1H5.2a1%201%200%200%201-1-1.1zM8.6%2011V7a3.4%203.4%200%200%201%206.8%200v4%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M5.2%208.5h13.6l1%2011.2a1%201%200%200%201-1%201.1H5.2a1%201%200%200%201-1-1.1zM8.6%2011V7a3.4%203.4%200%200%201%206.8%200v4%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center / contain no-repeat; transition: transform .3s; }
+.product-details-wrapper .payhip-buy-button:hover, .product-details-wrapper .btn-block:hover { background: #eed08b !important; filter: none; }
+.product-details-wrapper .payhip-buy-button:hover::before { transform: translateY(-2px) rotate(-5deg); }
+.preview-link-and-wishlist-link-wrapper::before { content: 'Secure checkout  \00B7  Instant PDF  \00B7  Yours to keep'; display: block; margin: 14px 0 6px; text-align: center; font: 500 15px/1.4 var(--ui); color: #d3cdc1; }
+
+.product-description a[href*='stars='] { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; margin: 4px 0; padding: 0 14px; border-radius: 999px; background: rgba(255,255,255,.08); box-shadow: var(--edge); color: #e2c27a !important; font: 400 19px/1 var(--ui); letter-spacing: 2px; text-decoration: none !important; }
+.product-description a[href*='stars=']:hover { background: rgba(226,194,122,.2); }
+
+.product-description a[href*='#all'] { display: block; max-width: 440px; margin: 18px auto 0; text-align: center; color: #e2c27a !important; font: 600 16px/1.4 var(--ui); }
+.product-description a[href*='#all']::before { content: ''; display: block; width: 100%; aspect-ratio: 400 / 420; margin-bottom: 14px; background: center / contain no-repeat; }
+.product-description a[href*='book=KMW-00-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-00-I1.svg'); }
+.product-description a[href*='book=KMW-01-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-01-I1.svg'); }
+.product-description a[href*='book=KMW-02-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-02-I1.svg'); }
+.product-description a[href*='book=KMW-03-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-03-I1.svg'); }
+.product-description a[href*='book=KMW-04-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-04-I1.svg'); }
+.product-description a[href*='book=KMW-05-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-05-I1.svg'); }
+.product-description a[href*='book=KMW-06-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-06-I1.svg'); }
+.product-description a[href*='book=KMW-07-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-07-I1.svg'); }
+.product-description a[href*='book=KMW-08-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-08-I1.svg'); }
+.product-description a[href*='book=KMW-09-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-09-I1.svg'); }
+.product-description a[href*='book=KMW-10-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-10-I1.svg'); }
+.product-description a[href*='book=KMW-11-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-11-I1.svg'); }
+.product-description a[href*='book=KMW-12-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-12-I1.svg'); }
+.product-description a[href*='book=LEVEL-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/LEVEL-I1.svg'); }
+
+@media (max-width: 767px) {
+  body#page-product { padding-bottom: 96px; }
+  .preview-link-and-wishlist-link-wrapper::before { font-size: 13px; }
+  body#page-product .product-details-wrapper button.payhip-buy-button { position: fixed; left: 14px; right: 14px; bottom: max(14px, env(safe-area-inset-bottom)); width: auto; z-index: 70; margin: 0 !important; box-shadow: 0 14px 40px rgba(0,0,0,.75) !important; }
+}
+@media (prefers-reduced-motion: reduce) { .payhip-buy-button::before { transition: none !important; } }
+
+
+#content-section-VGJMgEonBD .section-image { content: url('https://kasseminstitute.github.io/img/store-home/twelve.jpg'); aspect-ratio: 4 / 3; object-fit: cover; }
+
+
+body#page-product .product-details-wrapper .col-md-12 { display: flex; flex-direction: column; }
+body#page-product .product-details-wrapper h1, body#page-product .badge-product-on-sale-wrapper, body#page-product .product-price-before-discount, body#page-product .product-price, body#page-product .already-in-buyer-account-message, body#page-product .added-to-cart-message { order: -4; }
+body#page-product .product-details-wrapper .next-steps-added-to-cart-wrapper { order: -3; }
+body#page-product .product-details-wrapper .payhip-buy-button { order: -2; }
+body#page-product .product-details-wrapper .add-to-cart-button { order: -1; min-height: 50px; margin-top: 12px !important; font-size: 16px !important; color: #e2c27a !important; background: transparent !important; box-shadow: inset 0 0 0 1px rgba(226,194,122,.45) !important; }
+body#page-product .product-details-wrapper .add-to-cart-button:hover { background: rgba(226,194,122,.12) !important; }
+body#page-product .product-details-wrapper .add-to-cart-button::before { display: none; }
+body#page-product .product-wishlist-links-wrapper { display: none; }
+body#page-product .product-price::after { content: 'One payment. Any sales tax is shown before you pay.'; display: block; margin-top: 6px; font: 500 15px/1.4 var(--ui); color: #d3cdc1; }
+body#page-product .product-description p { margin: 0 0 14px; }
+body#page-product .product-description p strong:only-child { display: block; margin-top: 20px; font: 600 27px/1.2 var(--serif); letter-spacing: -.01em; color: #f7efdd; }
+body#page-product .product-description p:first-child strong:only-child { margin-top: 10px; font: 600 15px/1.45 var(--ui); letter-spacing: 0; color: #e2c27a; }
+body#page-product .product-description p:nth-child(2) strong:only-child { margin-top: 4px; font-size: 32px; line-height: 1.14; text-wrap: balance; }
+body#page-product .product-description a[href$='#look'] { display: flex; align-items: center; justify-content: center; min-height: 50px; padding: 8px 18px; border-radius: 999px; background: rgba(255,255,255,.08); box-shadow: var(--edge); color: #e2c27a !important; font: 600 16px/1.35 var(--ui); text-align: center; text-decoration: none !important; }
+body#page-product .product-description p:has(a[href*='#all']) ~ p, body#page-product .product-description p:has(a[href*='#all']) ~ p a { font-size: 14px !important; line-height: 1.5; color: #aaa294; overflow-wrap: anywhere; }
+body#page-product .product-description p:has(a[href*='#all']) ~ p { margin-bottom: 9px; }
+body#page-product .product-description p:has(a[href*='#all']) ~ p strong:only-child { margin-top: 18px; font: 600 17px/1.3 var(--ui); letter-spacing: 0; color: #d3cdc1; }
+
+
+.js-content-main-wrapper:has(#content-section-7zqZJOK5Bg) { display: flex; flex-direction: column; }
+.js-content-main-wrapper:has(#content-section-7zqZJOK5Bg) .section-wrapper { width: 100%; flex: none; }
+#content-section-7zqZJOK5Bg { order: 1; } #content-section-KGvEjoEaBb { order: 3; } #content-section-rW6mn4dNGN { order: 4; } #content-section-VGJMgEonBD { order: 5; } #content-section-jznQ4g3qW7 { order: 6; } #content-section-8B131jrrWZ { order: 7; } #content-section-PzD4oAPVzE { order: 8; } #content-section-3BeQwENDB5 { order: 9; } #content-section-2GZqEQakBp { order: 10; }
+
+#content-section-jznQ4g3qW7 [data-product-key='8qKXB'] { display: none !important; }
+#content-section-jznQ4g3qW7 [data-product-key='envUo'] { order: 13; }
+#content-section-jznQ4g3qW7 [data-product-key='vP5rg'] { order: 1; }
+#content-section-jznQ4g3qW7 [data-product-key='0h8UI'] { order: 2; }
+#content-section-jznQ4g3qW7 [data-product-key='2GTws'] { order: 3; }
+#content-section-jznQ4g3qW7 [data-product-key='XBZF7'] { order: 4; }
+#content-section-jznQ4g3qW7 [data-product-key='qt7XE'] { order: 5; }
+#content-section-jznQ4g3qW7 [data-product-key='vEu38'] { order: 6; }
+#content-section-jznQ4g3qW7 [data-product-key='9UX3N'] { order: 7; }
+#content-section-jznQ4g3qW7 [data-product-key='TPnuN'] { order: 8; }
+#content-section-jznQ4g3qW7 [data-product-key='4P61z'] { order: 9; }
+#content-section-jznQ4g3qW7 [data-product-key='xadBL'] { order: 10; }
+#content-section-jznQ4g3qW7 [data-product-key='WalVU'] { order: 11; }
+#content-section-jznQ4g3qW7 [data-product-key='Ne5HU'] { order: 12; }
+#content-section-jznQ4g3qW7 .card__heading, #content-section-jznQ4g3qW7 .card__heading a { font-size: 17px !important; line-height: 1.35 !important; }
+#content-section-8B131jrrWZ .section-contents { max-width: 860px; margin: 0 auto; }
+#content-section-8B131jrrWZ .accordion-item-click-target { padding-top: 22px !important; padding-bottom: 22px !important; }
+#content-section-8B131jrrWZ .accordion-item-title { font-size: 24px !important; line-height: 1.25 !important; }
+@media (max-width: 767px) { #content-section-jznQ4g3qW7 .card__heading, #content-section-jznQ4g3qW7 .card__heading a { font-size: 15px !important; } #content-section-8B131jrrWZ .accordion-item-title { font-size: 21px !important; } }
+h1.heading-text, h2.heading-text, .heading-text-main, .product-name { text-wrap: balance; }
+
+
+
+body, body *, body *::before, body *::after { font-variant-numeric: lining-nums !important; }
+
+body#page-product:has(.product-description a[href*='book=LEVEL-I1']) #page-section-related-products { display: none !important; }
+
+#page-section-collection [data-product-key='8qKXB'] { order: -14; } #page-section-collection [data-product-key='envUo'] { order: -13; } #page-section-collection [data-product-key='vP5rg'] { order: -12; } #page-section-collection [data-product-key='0h8UI'] { order: -11; } #page-section-collection [data-product-key='2GTws'] { order: -10; } #page-section-collection [data-product-key='XBZF7'] { order: -9; } #page-section-collection [data-product-key='qt7XE'] { order: -8; } #page-section-collection [data-product-key='vEu38'] { order: -7; } #page-section-collection [data-product-key='9UX3N'] { order: -6; } #page-section-collection [data-product-key='TPnuN'] { order: -5; } #page-section-collection [data-product-key='4P61z'] { order: -4; } #page-section-collection [data-product-key='xadBL'] { order: -3; } #page-section-collection [data-product-key='WalVU'] { order: -2; } #page-section-collection [data-product-key='Ne5HU'] { order: -1; }
+#page-section-collection .card__heading, #page-section-collection .card__heading a { font-size: 17px !important; line-height: 1.35 !important; text-wrap: balance; }
+#page-section-related-products .card__heading, #page-section-related-products .card__heading a { font-size: 16px !important; line-height: 1.35 !important; text-wrap: balance; }
+.select-facade-wrapper, .select-facade-wrapper select { background-color: #1a1a1c !important; color: #f7efdd !important; border-radius: 16px !important; border-color: rgba(255,238,204,.2) !important; }
+.select-facade-wrapper svg, .select-facade-wrapper path { fill: #e2c27a !important; }
+
+#content-section-KGvEjoEaBb .product-details-wrapper .col-md-12 { display: flex; flex-direction: column; }
+#content-section-KGvEjoEaBb .product-name { font-size: clamp(2rem, 3.1vw, 2.9rem) !important; line-height: 1.08 !important; margin-bottom: 12px; }
+#content-section-KGvEjoEaBb .add-to-cart-button { order: 2; min-height: 50px; margin-top: 12px !important; font-size: 16px !important; color: #e2c27a !important; background: transparent !important; box-shadow: inset 0 0 0 1px rgba(226,194,122,.45) !important; }
+#content-section-KGvEjoEaBb .add-to-cart-button::before { display: none; }
+#content-section-KGvEjoEaBb .payhip-buy-button { order: 1; } #content-section-KGvEjoEaBb .next-steps-added-to-cart-wrapper { order: 3; margin-top: 12px; } #content-section-KGvEjoEaBb .visit-product-page-link-wrapper { order: 4; margin-top: 18px; text-align: center; }
+
+.slideshow-button-prev, .slideshow-button-next { width: 44px !important; height: 44px !important; border-radius: 50% !important; background-color: rgba(16,16,18,.72) !important; opacity: 1 !important; }
+.slideshow-button-prev::before, .slideshow-button-next::before { border-radius: 50% !important; background: transparent !important; }
+.slideshow-button-prev { left: 10px !important; } .slideshow-button-next { right: 10px !important; }
+
+#content-section-3BeQwENDB5 .column-item-wrapper h3.heading-text { margin-top: 16px !important; font: 500 14.5px/1.5 var(--ui) !important; letter-spacing: 0 !important; color: #d3cdc1 !important; }
+.product-description p, .text p { text-wrap: pretty; } #content-section-KGvEjoEaBb .section-contents-wrapper { padding-top: 20px !important; }
+body#page-product h1.font-section-product-name { text-wrap: balance; }
+
+@media (max-width: 767px) {
+  #page-section-collection .grid-list, #page-section-related-products .grid-list, #content-section-jznQ4g3qW7 .grid-list { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 24px 12px !important; }
+  #page-section-collection .card-wrapper, #page-section-related-products .card-wrapper, #content-section-jznQ4g3qW7 .card-wrapper { width: auto !important; margin: 0 !important; }
+  #page-section-collection [data-product-key='8qKXB'] { grid-column: 1 / -1; }
+  #page-section-collection .card__heading, #page-section-collection .card__heading a, #page-section-related-products .card__heading, #page-section-related-products .card__heading a, #content-section-jznQ4g3qW7 .card__heading, #content-section-jznQ4g3qW7 .card__heading a { font-size: 14.5px !important; }
+}
+
+
+
+
+.card__media img, .card__media .media { background: #161618; }
+[data-product-key='8qKXB'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-LEVEL-I1.jpg'); }
+[data-product-key='envUo'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-00-I1.jpg'); }
+[data-product-key='vP5rg'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-01-I1.jpg'); }
+[data-product-key='0h8UI'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-02-I1.jpg'); }
+[data-product-key='2GTws'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-03-I1.jpg'); }
+[data-product-key='XBZF7'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-04-I1.jpg'); }
+[data-product-key='qt7XE'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-05-I1.jpg'); }
+[data-product-key='vEu38'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-06-I1.jpg'); }
+[data-product-key='9UX3N'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-07-I1.jpg'); }
+[data-product-key='TPnuN'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-08-I1.jpg'); }
+[data-product-key='4P61z'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-09-I1.jpg'); }
+[data-product-key='xadBL'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-10-I1.jpg'); }
+[data-product-key='WalVU'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-11-I1.jpg'); }
+[data-product-key='Ne5HU'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-12-I1.jpg'); }
+[data-product-key='VoST3'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-LEVEL-I2.jpg'); }
+[data-product-key='Sty0Q'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-00-I2.jpg'); }
+[data-product-key='oy4XB'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-01-I2.jpg'); }
+[data-product-key='Iq3zF'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-02-I2.jpg'); }
+[data-product-key='FGHje'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-03-I2.jpg'); }
+[data-product-key='Vlx4y'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-04-I2.jpg'); }
+[data-product-key='TYtn0'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-05-I2.jpg'); }
+[data-product-key='Zds8V'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-06-I2.jpg'); }
+[data-product-key='kagBI'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-07-I2.jpg'); }
+[data-product-key='z93Ci'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-08-I2.jpg'); }
+[data-product-key='YpR4w'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-09-I2.jpg'); }
+[data-product-key='ycn4l'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-10-I2.jpg'); }
+[data-product-key='rZ6vQ'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-11-I2.jpg'); }
+[data-product-key='VDfwZ'] .card__media img { content: url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-12-I2.jpg'); }
+
+#page-section-collection [data-product-key='VoST3'] { order: 1; } #page-section-collection [data-product-key='Sty0Q'] { order: 2; } #page-section-collection [data-product-key='oy4XB'] { order: 3; } #page-section-collection [data-product-key='Iq3zF'] { order: 4; } #page-section-collection [data-product-key='FGHje'] { order: 5; } #page-section-collection [data-product-key='Vlx4y'] { order: 6; } #page-section-collection [data-product-key='TYtn0'] { order: 7; } #page-section-collection [data-product-key='Zds8V'] { order: 8; } #page-section-collection [data-product-key='kagBI'] { order: 9; } #page-section-collection [data-product-key='z93Ci'] { order: 10; } #page-section-collection [data-product-key='YpR4w'] { order: 11; } #page-section-collection [data-product-key='ycn4l'] { order: 12; } #page-section-collection [data-product-key='rZ6vQ'] { order: 13; } #page-section-collection [data-product-key='VDfwZ'] { order: 14; } #content-section-KGvEjoEaBb { order: 4 !important; } #content-section-jznQ4g3qW7 { order: 5 !important; } #content-section-6B70OyEbGr { order: 6 !important; } #content-section-2GZqMmprBp { order: 7 !important; } #content-section-rW6mn4dNGN { order: 8 !important; } #content-section-VGJMgEonBD { display: none !important; } #content-section-8B131jrrWZ { order: 9 !important; } #content-section-PzD4oAPVzE { order: 10 !important; } #content-section-3BeQwENDB5 { order: 11 !important; } #content-section-2GZqEQakBp { order: 12 !important; }
+#content-section-jznQ4g3qW7, #content-section-6B70OyEbGr, #content-section-2GZqMmprBp { scroll-margin-top: 110px; }
+html { scroll-behavior: smooth; }
+#content-section-2GZqMmprBp .section-contents { width: 100% !important; max-width: 1180px !important; margin: 0 auto; }
+#content-section-2GZqMmprBp .richtext { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto; grid-auto-flow: column; column-gap: 22px; max-width: none !important; width: 100% !important; text-align: left; }
+#content-section-2GZqMmprBp .richtext p { margin: 0 !important; font: 500 15.5px/1.45 var(--ui) !important; color: #d3cdc1 !important; }
+#content-section-2GZqMmprBp .richtext p a { display: block; padding: 0 0 6px; font: 600 28px/1.12 var(--serif) !important; color: #f7efdd !important; text-decoration: none !important; }
+#content-section-2GZqMmprBp .richtext p a { font-size: 34px !important; }
+#content-section-2GZqMmprBp .richtext p a::before { content: ''; display: block; aspect-ratio: 4 / 3; margin-bottom: 16px; border-radius: 20px; background: #1d1912 center / cover no-repeat; box-shadow: inset 0 0 0 1px rgba(226,194,122,.24); transition: transform .4s; }
+#content-section-2GZqMmprBp .richtext p a:hover { color: #e2c27a !important; }
+#content-section-2GZqMmprBp .richtext p a:hover::before { transform: translateY(-4px); }
+#content-section-2GZqMmprBp .richtext p:nth-child(1) a::before { background-image: url('https://kasseminstitute.github.io/img/store-home/shelf-elementary.jpg'); }
+#content-section-2GZqMmprBp .richtext p:nth-child(3) a::before { background-image: url('https://kasseminstitute.github.io/img/store-home/shelf-junior-high.jpg'); }
+#content-section-2GZqMmprBp .richtext p:nth-child(5) a::before { background-image: url('https://kasseminstitute.github.io/img/store-home/shelf-high-school.jpg'); }
+@media (max-width: 767px) {
+  #content-section-2GZqMmprBp .richtext { display: block; }
+  #content-section-2GZqMmprBp .richtext p:nth-child(even) { margin-bottom: 30px !important; }
+}
+
+#content-section-6B70OyEbGr [data-product-key='VoST3'] { order: 1; } #content-section-6B70OyEbGr [data-product-key='oy4XB'] { order: 2; } #content-section-6B70OyEbGr [data-product-key='Iq3zF'] { order: 3; } #content-section-6B70OyEbGr [data-product-key='FGHje'] { order: 4; } #content-section-6B70OyEbGr [data-product-key='Vlx4y'] { order: 5; } #content-section-6B70OyEbGr [data-product-key='TYtn0'] { order: 6; } #content-section-6B70OyEbGr [data-product-key='Zds8V'] { order: 7; } #content-section-6B70OyEbGr [data-product-key='kagBI'] { order: 8; } #content-section-6B70OyEbGr [data-product-key='z93Ci'] { order: 9; } #content-section-6B70OyEbGr [data-product-key='YpR4w'] { order: 10; } #content-section-6B70OyEbGr [data-product-key='ycn4l'] { order: 11; } #content-section-6B70OyEbGr [data-product-key='rZ6vQ'] { order: 12; } #content-section-6B70OyEbGr [data-product-key='VDfwZ'] { order: 13; } #content-section-6B70OyEbGr [data-product-key='Sty0Q'] { order: 14; }
+#content-section-6B70OyEbGr .card__heading, #content-section-6B70OyEbGr .card__heading a { font-size: 17px !important; line-height: 1.35 !important; }
+@media (max-width: 767px) { #content-section-6B70OyEbGr .grid-list { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 24px 12px !important; } #content-section-6B70OyEbGr .card-wrapper { width: auto !important; margin: 0 !important; } #content-section-6B70OyEbGr .card__heading, #content-section-6B70OyEbGr .card__heading a { font-size: 14.5px !important; } }
+#content-section-2GZqMmprBp .richtext { margin-top: 30px !important; }
+
+
+.product-description a[href*='-I2#all']::before { display: none !important; }
+body#page-product:has(.product-description a[href*='book=LEVEL-I2']) #page-section-related-products { display: none !important; }
+#content-section-7zqZJOK5Bg::after { content: 'Workbooks that grow with your child'; }
+.card__inner, .card__media, .card__media .media, .card__media img { border-radius: 20px !important; overflow: hidden; }
+
+.product-price-before-discount { display: none !important; }
+.badge-product-on-sale { font-size: 0 !important; }
+.badge-product-on-sale::after { content: 'Holiday gift until January 4'; font-size: 15px; }
+.badge-product-on-sale { height: auto !important; }
+.badge-product-on-sale::after { display: block; padding: 5px 2px; line-height: 1.3; }
+
+[data-media-id-encrypted='VBroJXnyG8'] img { content: url('https://kasseminstitute.github.io/img/holiday/set-gift.jpg'); }
+[data-media-id-encrypted='VBroJXnyG8'] { pointer-events: none; }
+
+#content-section-jznQ4g3qW7 h2::after { content: 'Until January 4, the whole set of thirteen costs less than any one of these.'; display: block; margin: 12px auto 0; font: 500 17px/1.45 var(--ui); letter-spacing: 0; color: #e2c27a; }
+body#page-product .product-description p:has(u) { font: 600 26px/1.3 var(--serif) !important; color: #f0d797 !important; }
+body#page-product .product-description p u { font-size: 22px; color: #d9d3c4; text-decoration: line-through; text-decoration-color: #e2c27a; text-decoration-thickness: 2px; margin-left: 8px; }
+body#page-product .product-description p:has(u), body#page-product .product-description p:has(u) * { font-variant-numeric: lining-nums !important; }
+
+body#page-product:has(.product-description a[href*='book=LEVEL-I1']) .product-price::after { content: 'C$19.40 until January 4, then C$320. Any sales tax is shown before you pay.'; }
+body#page-product:has(.product-description a[href*='book=KMW-'][href*='-I1']):not(:has(.product-description a[href*='book=LEVEL-I1'])) .product-price::after { content: 'Before you buy: until January 4, all 13 Intro 1 books together cost C$19.40, this one included. Tap the gold line at the top of the page.'; padding: 12px 16px; margin-top: 14px; border-radius: 14px; background: #13261f; box-shadow: inset 0 0 0 1px rgba(226,194,122,.6); color: #eef0e8; }
+
+/* v13: collections first, then The Coach's Book, then single workbooks */
+#content-section-9G83A1bLBV { order: 2 !important; } #content-section-AWgrQyraGK { order: 3 !important; } #content-section-jznQ4g3qW7 { order: 4 !important; } #content-section-6B70OyEbGr { order: 5 !important; }
+#content-section-KGvEjoEaBb { display: none !important; }
+#content-section-9G83A1bLBV, #content-section-AWgrQyraGK { scroll-margin-top: 90px; }
+#content-section-9G83A1bLBV .section-contents, #content-section-AWgrQyraGK .section-contents { width: 100% !important; max-width: 1040px !important; margin: 0 auto; position: relative; }
+#content-section-9G83A1bLBV .section-contents { padding-top: 84px; }
+#content-section-9G83A1bLBV .richtext, #content-section-AWgrQyraGK .richtext { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(5, auto); grid-auto-flow: column; column-gap: 24px; max-width: none !important; width: 100% !important; margin-top: 28px !important; text-align: left; }
+#content-section-9G83A1bLBV .richtext p, #content-section-AWgrQyraGK .richtext p { margin: 0 !important; padding: 0 26px; background: #161618; font: 500 16px/1.45 var(--ui) !important; color: #e4ded2 !important; font-variant-numeric: lining-nums !important; }
+#content-section-9G83A1bLBV .richtext p a, #content-section-AWgrQyraGK .richtext p a { text-decoration: none !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(2) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
+#content-section-9G83A1bLBV .richtext p:nth-child(2) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(2) a::before { content: ''; display: block; aspect-ratio: 15 / 8; margin: 0 -26px 22px; border-radius: 24px 24px 0 0; background: #1d1912 url('https://kasseminstitute.github.io/img/store-home/collection-I1.jpg') center / cover no-repeat; }
+#content-section-9G83A1bLBV .richtext p:nth-child(2) a:hover { color: #e2c27a !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(3) { padding-top: 8px; }
+#content-section-9G83A1bLBV .richtext p:nth-child(4) { padding-top: 16px; }
+#content-section-9G83A1bLBV .richtext p:nth-child(4) strong { font: 600 46px/1 var(--serif) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(5) { padding-top: 6px; color: #e2c27a !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(6) { padding-top: 18px; padding-bottom: 28px; border-radius: 0 0 24px 24px; }
+#content-section-9G83A1bLBV .richtext p:nth-child(6) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; color: #17130a !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(6) a:hover { background: #f0d797; }
+#content-section-9G83A1bLBV .richtext p:nth-child(7) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
+#content-section-9G83A1bLBV .richtext p:nth-child(7) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(7) a::before { content: ''; display: block; aspect-ratio: 15 / 8; margin: 0 -26px 22px; border-radius: 24px 24px 0 0; background: #1d1912 url('https://kasseminstitute.github.io/img/store-home/collection-I2.jpg') center / cover no-repeat; }
+#content-section-9G83A1bLBV .richtext p:nth-child(7) a:hover { color: #e2c27a !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(8) { padding-top: 8px; }
+#content-section-9G83A1bLBV .richtext p:nth-child(9) { padding-top: 16px; }
+#content-section-9G83A1bLBV .richtext p:nth-child(9) strong { font: 600 46px/1 var(--serif) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(10) { padding-top: 6px; color: #e2c27a !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(11) { padding-top: 18px; padding-bottom: 28px; border-radius: 0 0 24px 24px; }
+#content-section-9G83A1bLBV .richtext p:nth-child(11) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; color: #17130a !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(11) a:hover { background: #f0d797; }
+#content-section-AWgrQyraGK .richtext p:nth-child(1) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
+#content-section-AWgrQyraGK .richtext p:nth-child(1) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(1) a::before { content: ''; display: block; aspect-ratio: 4 / 3; margin: 0 -26px 22px; border-radius: 24px 24px 0 0; background: #1d1912 url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-00-I1.jpg') center / cover no-repeat; }
+#content-section-AWgrQyraGK .richtext p:nth-child(1) a:hover { color: #e2c27a !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(2) { padding-top: 8px; }
+#content-section-AWgrQyraGK .richtext p:nth-child(3) { padding-top: 16px; }
+#content-section-AWgrQyraGK .richtext p:nth-child(3) strong { font: 600 46px/1 var(--serif) !important; color: #f7efdd !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(4) { padding-top: 6px; color: #e2c27a !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(5) { padding-top: 18px; padding-bottom: 28px; border-radius: 0 0 24px 24px; }
+#content-section-AWgrQyraGK .richtext p:nth-child(5) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; color: #17130a !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(5) a:hover { background: #f0d797; }
+#content-section-AWgrQyraGK .richtext p:nth-child(6) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
+#content-section-AWgrQyraGK .richtext p:nth-child(6) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(6) a::before { content: ''; display: block; aspect-ratio: 4 / 3; margin: 0 -26px 22px; border-radius: 24px 24px 0 0; background: #1d1912 url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-00-I2.jpg') center / cover no-repeat; }
+#content-section-AWgrQyraGK .richtext p:nth-child(6) a:hover { color: #e2c27a !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(7) { padding-top: 8px; }
+#content-section-AWgrQyraGK .richtext p:nth-child(8) { padding-top: 16px; }
+#content-section-AWgrQyraGK .richtext p:nth-child(8) strong { font: 600 46px/1 var(--serif) !important; color: #f7efdd !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(9) { padding-top: 6px; color: #e2c27a !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(10) { padding-top: 18px; padding-bottom: 28px; border-radius: 0 0 24px 24px; }
+#content-section-AWgrQyraGK .richtext p:nth-child(10) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; color: #17130a !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(10) a:hover { background: #f0d797; }
+/* the quick way in: one row of links over the first heading */
+#content-section-9G83A1bLBV .richtext p:nth-child(1) { position: absolute; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 0; background: none; font-size: 0 !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(1) a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 99px; background: #232326; font: 600 16px/1 var(--ui) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(1) a:hover { background: #e2c27a; color: #17130a !important; }
+/* single workbooks: only the twelve, in the order of the website */
+#content-section-jznQ4g3qW7 [data-product-key='envUo'], #content-section-6B70OyEbGr [data-product-key='VoST3'], #content-section-6B70OyEbGr [data-product-key='Sty0Q'] { display: none !important; }
+@media (max-width: 767px) {
+  #content-section-9G83A1bLBV .section-contents { padding-top: 124px; }
+  #content-section-9G83A1bLBV .richtext, #content-section-AWgrQyraGK .richtext { display: block !important; }
+  #content-section-9G83A1bLBV .richtext p, #content-section-AWgrQyraGK .richtext p { padding-left: 20px; padding-right: 20px; }
+  #content-section-9G83A1bLBV .richtext p:nth-child(1) { padding: 0; gap: 8px; } #content-section-9G83A1bLBV .richtext p:nth-child(1) a { padding: 0 15px; font-size: 15px !important; }
+  #content-section-9G83A1bLBV .richtext p:nth-child(2) a::before, #content-section-9G83A1bLBV .richtext p:nth-child(7) a::before, #content-section-AWgrQyraGK .richtext p:nth-child(1) a::before, #content-section-AWgrQyraGK .richtext p:nth-child(6) a::before { margin-left: -20px; margin-right: -20px; }
+  #content-section-9G83A1bLBV .richtext p:nth-child(6), #content-section-AWgrQyraGK .richtext p:nth-child(5) { margin-bottom: 20px !important; }
+}
+
+/* v13, gift: remove with the blocks above */
+#content-section-AWgrQyraGK .richtext p:nth-child(5) a[href*='envUo'] { display: none !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(2), #content-section-9G83A1bLBV .richtext p:nth-child(3), #content-section-9G83A1bLBV .richtext p:nth-child(4), #content-section-9G83A1bLBV .richtext p:nth-child(5), #content-section-9G83A1bLBV .richtext p:nth-child(6) { background: #13261f; }
+#content-section-9G83A1bLBV .richtext p:nth-child(2) a::before { background-image: url('https://kasseminstitute.github.io/img/store-home/collection-I1-gift.jpg'); }
+#content-section-9G83A1bLBV .richtext p:nth-child(4) strong { font-size: 0 !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(4) strong::before { content: 'C$19.40'; font-size: 46px; }
+#content-section-9G83A1bLBV .richtext p:nth-child(4)::after { content: 'C$320'; margin-left: 12px; font: 600 26px/1 var(--serif); color: #d9d3c4; text-decoration: line-through; text-decoration-color: #e2c27a; text-decoration-thickness: 2px; }
+#content-section-9G83A1bLBV .richtext p:nth-child(5) { font-size: 0 !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(5)::after { content: 'C$19.40 until January 4, then C$320'; font: 600 16px/1.45 var(--ui); color: #f0d797; }
+#content-section-AWgrQyraGK .richtext p:nth-child(4) { font-size: 0 !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(4)::after { content: 'All twelve workbooks come with it until January 4'; font: 600 16px/1.45 var(--ui); color: #f0d797; }
