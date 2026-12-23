@@ -291,56 +291,56 @@ body#page-product:has(.product-description a[href*='book=LEVEL-I2']) #page-secti
 #content-section-9G83A1bLBV .section-contents, #content-section-AWgrQyraGK .section-contents { width: 100% !important; max-width: 1040px !important; margin: 0 auto; position: relative; }
 #content-section-9G83A1bLBV .section-contents { padding-top: 84px; }
 #content-section-9G83A1bLBV .richtext, #content-section-AWgrQyraGK .richtext { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(5, auto); grid-auto-flow: column; column-gap: 24px; max-width: none !important; width: 100% !important; margin-top: 28px !important; text-align: left; }
-#content-section-9G83A1bLBV .richtext p, #content-section-AWgrQyraGK .richtext p { margin: 0 !important; padding: 0 26px; background: #161618; font: 500 16px/1.45 var(--ui) !important; color: #e4ded2 !important; font-variant-numeric: lining-nums !important; }
+#content-section-9G83A1bLBV .richtext p, #content-section-AWgrQyraGK .richtext p { margin: 0 !important; padding: 0 26px; background: #161618; font: 500 16px/1.45 var(--ui) !important; font-variant-numeric: lining-nums !important; color: #e4ded2 !important; font-variant-numeric: lining-nums !important; }
 #content-section-9G83A1bLBV .richtext p *, #content-section-AWgrQyraGK .richtext p * { font-variant-numeric: lining-nums !important; }
 #content-section-9G83A1bLBV .richtext p a, #content-section-AWgrQyraGK .richtext p a { text-decoration: none !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(2) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
-#content-section-9G83A1bLBV .richtext p:nth-child(2) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(2) a { display: block; font: 600 32px/1.12 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(2) a::before { content: ''; display: block; aspect-ratio: 15 / 8; margin: 0 -26px 22px; border-radius: 24px 24px 0 0; background: #1d1912 url('https://kasseminstitute.github.io/img/store-home/collection-I1.jpg') center / cover no-repeat; }
 #content-section-9G83A1bLBV .richtext p:nth-child(2) a:hover { color: #e2c27a !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(3) { padding-top: 8px; }
 #content-section-9G83A1bLBV .richtext p:nth-child(4) { padding-top: 16px; }
-#content-section-9G83A1bLBV .richtext p:nth-child(4) strong { font: 600 46px/1 var(--serif) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(4) strong { font: 600 46px/1 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(5) { padding-top: 6px; color: #e2c27a !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(6) { padding-top: 18px; padding-bottom: 28px; border-radius: 0 0 24px 24px; }
-#content-section-9G83A1bLBV .richtext p:nth-child(6) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; color: #17130a !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(6) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; font-variant-numeric: lining-nums !important; color: #17130a !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(6) a:hover { background: #f0d797; }
 #content-section-9G83A1bLBV .richtext p:nth-child(7) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
-#content-section-9G83A1bLBV .richtext p:nth-child(7) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(7) a { display: block; font: 600 32px/1.12 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(7) a::before { content: ''; display: block; aspect-ratio: 15 / 8; margin: 0 -26px 22px; border-radius: 24px 24px 0 0; background: #1d1912 url('https://kasseminstitute.github.io/img/store-home/collection-I2.jpg') center / cover no-repeat; }
 #content-section-9G83A1bLBV .richtext p:nth-child(7) a:hover { color: #e2c27a !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(8) { padding-top: 8px; }
 #content-section-9G83A1bLBV .richtext p:nth-child(9) { padding-top: 16px; }
-#content-section-9G83A1bLBV .richtext p:nth-child(9) strong { font: 600 46px/1 var(--serif) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(9) strong { font: 600 46px/1 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(10) { padding-top: 6px; color: #e2c27a !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(11) { padding-top: 18px; padding-bottom: 28px; border-radius: 0 0 24px 24px; }
-#content-section-9G83A1bLBV .richtext p:nth-child(11) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; color: #17130a !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(11) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; font-variant-numeric: lining-nums !important; color: #17130a !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(11) a:hover { background: #f0d797; }
 #content-section-AWgrQyraGK .richtext p:nth-child(1) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
-#content-section-AWgrQyraGK .richtext p:nth-child(1) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(1) a { display: block; font: 600 32px/1.12 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(1) a::before { content: ''; display: block; aspect-ratio: 4 / 3; margin: 0 -26px 22px; border-radius: 24px 24px 0 0; background: #1d1912 url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-00-I1.jpg') center / cover no-repeat; }
 #content-section-AWgrQyraGK .richtext p:nth-child(1) a:hover { color: #e2c27a !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(2) { padding-top: 8px; }
 #content-section-AWgrQyraGK .richtext p:nth-child(3) { padding-top: 16px; }
-#content-section-AWgrQyraGK .richtext p:nth-child(3) strong { font: 600 46px/1 var(--serif) !important; color: #f7efdd !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(3) strong { font: 600 46px/1 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(4) { padding-top: 6px; color: #e2c27a !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(5) { padding-top: 18px; padding-bottom: 28px; border-radius: 0 0 24px 24px; }
-#content-section-AWgrQyraGK .richtext p:nth-child(5) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; color: #17130a !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(5) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; font-variant-numeric: lining-nums !important; color: #17130a !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(5) a:hover { background: #f0d797; }
 #content-section-AWgrQyraGK .richtext p:nth-child(6) { padding-top: 0; border-radius: 24px 24px 0 0; box-shadow: none; }
-#content-section-AWgrQyraGK .richtext p:nth-child(6) a { display: block; font: 600 32px/1.12 var(--serif) !important; color: #f7efdd !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(6) a { display: block; font: 600 32px/1.12 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(6) a::before { content: ''; display: block; aspect-ratio: 4 / 3; margin: 0 -26px 22px; border-radius: 24px 24px 0 0; background: #1d1912 url('https://kasseminstitute.github.io/img/store-home/shelf-KMW-00-I2.jpg') center / cover no-repeat; }
 #content-section-AWgrQyraGK .richtext p:nth-child(6) a:hover { color: #e2c27a !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(7) { padding-top: 8px; }
 #content-section-AWgrQyraGK .richtext p:nth-child(8) { padding-top: 16px; }
-#content-section-AWgrQyraGK .richtext p:nth-child(8) strong { font: 600 46px/1 var(--serif) !important; color: #f7efdd !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(8) strong { font: 600 46px/1 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(9) { padding-top: 6px; color: #e2c27a !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(10) { padding-top: 18px; padding-bottom: 28px; border-radius: 0 0 24px 24px; }
-#content-section-AWgrQyraGK .richtext p:nth-child(10) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; color: #17130a !important; }
+#content-section-AWgrQyraGK .richtext p:nth-child(10) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; font-variant-numeric: lining-nums !important; color: #17130a !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(10) a:hover { background: #f0d797; }
 /* the quick way in: one row of links over the first heading */
 #content-section-9G83A1bLBV .richtext p:nth-child(1) { position: absolute; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 0; background: none; font-size: 0 !important; }
-#content-section-9G83A1bLBV .richtext p:nth-child(1) a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 17px; border-radius: 99px; background: #232326; font: 600 16px/1 var(--ui) !important; color: #f7efdd !important; }
+#content-section-9G83A1bLBV .richtext p:nth-child(1) a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 17px; border-radius: 99px; background: #232326; font: 600 16px/1 var(--ui) !important; font-variant-numeric: lining-nums !important; color: #f7efdd !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(1) a:hover { background: #e2c27a; color: #17130a !important; }
 /* single workbooks: only the twelve, in the order of the website */
 #content-section-jznQ4g3qW7 [data-product-key='envUo'], #content-section-6B70OyEbGr [data-product-key='VoST3'], #content-section-6B70OyEbGr [data-product-key='Sty0Q'] { display: none !important; }
