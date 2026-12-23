@@ -296,6 +296,7 @@ html { scroll-behavior: smooth; }
 .product-description a[href*='-I2#all']::before { display: none !important; }
 body#page-product:has(.product-description a[href*='book=LEVEL-I2']) #page-section-related-products { display: none !important; }
 #content-section-7zqZJOK5Bg::after { content: 'Workbooks that grow with your child'; }
+.card__inner, .card__media, .card__media .media, .card__media img { border-radius: 20px !important; overflow: hidden; }
 /* HOLIDAY 2026: remove this block on January 5, 2027 (go back to v7-easy/store-easy.css) */
 .product-price-before-discount { display: none !important; }
 .badge-product-on-sale { font-size: 0 !important; }
