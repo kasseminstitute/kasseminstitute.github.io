@@ -449,4 +449,6 @@ body#page-product:has(.product-description a[href*='book=LEVEL-PK']) #page-secti
 #content-section-dWQpM025Gj h2::before { content: '4' / ''; display: inline-flex; align-items: center; justify-content: center; width: 1.5em; height: 1.5em; margin-right: .4em; vertical-align: middle; border-radius: .42em; background: linear-gradient(140deg, #2f3472, #17171a 160%); font: 600 1.15em/1 var(--serif); font-variant-numeric: lining-nums; color: #f6e3b4; }
 #content-section-9G83A1bLBV .richtext p:nth-child(1) a:first-child { background: transparent; box-shadow: inset 0 0 0 1.5px #e2c27a; color: #e2c27a !important; }
 #content-section-9G83A1bLBV .richtext p:nth-child(1) a:first-child:hover { background: #e2c27a; color: #17130a !important; }
-@media (max-width: 767px) { #content-section-9G83A1bLBV .section-contents { padding-top: 234px; } }
+@media (min-width: 768px) and (max-width: 1240px) { #content-section-9G83A1bLBV .section-contents { padding-top: 150px; } }
+@media (max-width: 767px) { #content-section-9G83A1bLBV .section-contents { padding-top: 234px; } #content-section-jznQ4g3qW7 h2::before, #content-section-6B70OyEbGr h2::before, #content-section-dWQpM025Gj h2::before { display: flex; margin: 0 auto 14px; } }
+#content-section-rW6mn4dNGN .richtext p a { color: #e2c27a !important; text-decoration: underline; text-underline-offset: 4px; }
