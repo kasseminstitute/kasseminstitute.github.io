@@ -401,10 +401,12 @@ body#page-product:has(.product-description a[href*='book=LEVEL-PK']) #page-secti
 #content-section-AWgrQyraGK .richtext p:nth-child(15) a { display: flex; align-items: center; justify-content: center; min-height: 54px; border-radius: 99px; background: #e2c27a; font: 600 17px/1 var(--ui) !important; font-variant-numeric: lining-nums !important; color: #17130a !important; }
 #content-section-AWgrQyraGK .richtext p:nth-child(15) a:hover { background: #f0d797; }
 @media (min-width: 768px) and (max-width: 991px) {
+  #content-section-9G83A1bLBV .section-contents { padding-top: 140px; }
   #content-section-9G83A1bLBV .richtext, #content-section-AWgrQyraGK .richtext { display: block !important; max-width: 560px !important; margin-left: auto !important; margin-right: auto !important; }
   #content-section-9G83A1bLBV .richtext p:nth-child(6), #content-section-9G83A1bLBV .richtext p:nth-child(11), #content-section-AWgrQyraGK .richtext p:nth-child(5), #content-section-AWgrQyraGK .richtext p:nth-child(10) { margin-bottom: 24px !important; }
 }
 @media (max-width: 767px) {
+  #content-section-9G83A1bLBV .section-contents { padding-top: 180px; }
   #content-section-9G83A1bLBV .richtext p:nth-child(2) a::before, #content-section-9G83A1bLBV .richtext p:nth-child(7) a::before, #content-section-9G83A1bLBV .richtext p:nth-child(12) a::before, #content-section-AWgrQyraGK .richtext p:nth-child(1) a::before, #content-section-AWgrQyraGK .richtext p:nth-child(6) a::before, #content-section-AWgrQyraGK .richtext p:nth-child(11) a::before { margin-left: -20px; margin-right: -20px; }
   #content-section-9G83A1bLBV .richtext p:nth-child(11), #content-section-AWgrQyraGK .richtext p:nth-child(10) { margin-bottom: 20px !important; }
   #content-section-dWQpM025Gj .grid-list { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 24px 12px !important; }
