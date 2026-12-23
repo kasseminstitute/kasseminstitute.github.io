@@ -35,7 +35,7 @@ def picture(reviews, total):
     for r in reviews[:2]:
         out += [f'<path d="M26 {y}H{W-26}" stroke="#3b3629"/>', stars(26, y + 14, r['stars'], 16)]; y += 54
         for line in wrap(' '.join(r['text'].split()), 43, 3): out.append(text(26, y, line, 17, INK)); y += 23
-        who = r['name'] + (' · Free copy' if r.get('free') else '') + (f' · {r["connection"]}' if r.get('connection') else '')
+        who = r['name'] + (' · Free books in the holiday offer' if r.get('offer') == 'holiday' else ' · Free copy' if r.get('free') else '') + (f' · {r["connection"]}' if r.get('connection') else '')
         out.append(text(26, y + 1, wrap(who, 46, 1)[0], 15, GOLD)); y += 18
     if not reviews: out += [text(26, y + 44, 'Tap to see how reviews work.', 18, INK)]
     out += [text(26, H - 38, 'We display 4 stars and above.', 14), text(26, H - 19, 'The average counts every score. Tap to read them all.', 14)]
