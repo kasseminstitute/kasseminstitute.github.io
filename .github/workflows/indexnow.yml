@@ -1,0 +1,24 @@
+# Tells Bing and the other IndexNow search engines (not Google) that pages changed. Sends only public page addresses from sitemap.xml.
+name: Tell search engines
+on:
+  push: {branches: [main], paths: ["**/index.html", "index.html", "sitemap.xml"]}
+  workflow_dispatch:
+permissions: {contents: read}
+concurrency: {group: indexnow, cancel-in-progress: true}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the pages to go live, then send the list
+        run: |
+          sleep 120
+          python3 - <<'PY'
+          import json, re, urllib.request
+          urls = re.findall(r'<loc>(.*?)</loc>', open('sitemap.xml').read())
+          host = 'kasseminstitute.github.io'; key = '403636c2eb8c1f098dd843c5d0d44ec8'
+          body = json.dumps({'host': host, 'key': key, 'keyLocation': f'https://{host}/{key}.txt', 'urlList': urls}).encode()
+          r = urllib.request.urlopen(urllib.request.Request('https://api.indexnow.org/indexnow', body, {'Content-Type': 'application/json; charset=utf-8'}))
+          print(r.status, len(urls), 'pages sent')
+          PY
