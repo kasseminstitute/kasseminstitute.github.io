@@ -266,7 +266,7 @@ body#page-product h1.font-section-product-name { text-wrap: balance; }
 #content-section-jznQ4g3qW7, #content-section-INTRO2ID, #content-section-2GZqMmprBp { scroll-margin-top: 110px; }
 html { scroll-behavior: smooth; }
 /* the four sections: one tile each */
-#content-section-9G83A1bLBV .section-contents, #content-section-2GZqMmprBp .section-contents { max-width: 1180px !important; margin: 0 auto; }
+#content-section-9G83A1bLBV .section-contents, #content-section-2GZqMmprBp .section-contents { width: 100% !important; max-width: 1180px !important; margin: 0 auto; }
 #content-section-9G83A1bLBV .richtext { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: auto auto; grid-auto-flow: column; column-gap: 18px; max-width: none !important; width: 100% !important; text-align: left; }
 #content-section-2GZqMmprBp .richtext { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto; grid-auto-flow: column; column-gap: 22px; max-width: none !important; width: 100% !important; text-align: left; }
 #content-section-9G83A1bLBV .richtext p, #content-section-2GZqMmprBp .richtext p { margin: 0 !important; font: 500 15.5px/1.45 var(--ui) !important; color: #d3cdc1 !important; }
