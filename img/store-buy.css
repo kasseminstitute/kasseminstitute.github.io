@@ -32,7 +32,7 @@ h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text,
 .js-header-magic-padding-has-been-set .js-section-background { top: 0 !important; }
 /* ---- front page hero ONLY (section id): words on plain black at the left, the library hall at the right ---- */
 #content-section-7zqZJOK5Bg { min-height: 0 !important; height: clamp(560px, 88vh, 820px) !important; margin-top: -132px; position: relative; overflow: hidden; }
-#content-section-7zqZJOK5Bg .section-background { background: linear-gradient(90deg, #0b0b0c 44%, rgba(11,11,12,0) 64%), linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 22%, rgba(11,11,12,0) 66%, #0b0b0c), url('https://kasseminstitute.github.io/img/hall/hall.webp') right -12vw top 40% / auto 100% no-repeat, #0b0b0c !important; }
+#content-section-7zqZJOK5Bg .section-background { background: linear-gradient(90deg, #0b0b0c 44%, rgba(11,11,12,0) 64%), linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 22%, rgba(11,11,12,0) 66%, #0b0b0c), url('https://kasseminstitute.ca/img/hall/hall.webp') right -12vw top 40% / auto 100% no-repeat, #0b0b0c !important; }
 #content-section-7zqZJOK5Bg .section-background-image { opacity: 0 !important; }
 #content-section-7zqZJOK5Bg::before { content: 'The Kassem Library'; position: absolute; z-index: 3; left: max(5vw, calc(50% - 590px)); width: 40%; max-width: 520px; bottom: 44%; text-align: left; font: 600 clamp(48px, 5.6vw, 92px)/1.02 var(--serif); letter-spacing: -.022em; color: #f7f3ea; }
 #content-section-7zqZJOK5Bg::after { content: 'Workbooks and guides \00B7  First Edition, 2027'; position: absolute; z-index: 3; left: max(5vw, calc(50% - 590px)); width: 40%; top: 59%; text-align: left; font: italic 500 clamp(20px, 1.9vw, 27px)/1.3 var(--serif); color: #e2c27a; }
@@ -43,7 +43,7 @@ h1.heading-text, .heading-text-main, .about-me-text-wrapper h2, h2.heading-text,
 .column-item-wrapper .text p { font-style: italic; }
 .quotation-mark-wrapper svg, .quotation-mark-wrapper path { fill: #e3c582 !important; }
 .section-image, .single-product-image, .card__media img, .image-wrapper img { border: 0 !important; outline: 0 !important; border-radius: 22px; }
-#content-section-rW6mn4dNGN .section-image { content: url('https://kasseminstitute.github.io/img/hall/shelf-1200.webp'); aspect-ratio: 8 / 6; object-fit: cover; }
+#content-section-rW6mn4dNGN .section-image { content: url('https://kasseminstitute.ca/img/hall/shelf-1200.webp'); aspect-ratio: 8 / 6; object-fit: cover; }
 /* founder portrait: one clean gold ring */
 .icon-image-wrapper-inner { background: #e2c27a !important; border: 0 !important; box-shadow: none !important; }
 .icon-image-wrapper-inner .section-image { border-radius: 50%; }
@@ -90,7 +90,7 @@ input.live-search-input, input.live-search-input:focus { background: transparent
   .announcement-bar, .announcement-bar a, .announcement-bar-text { font-size: 11.5px !important; white-space: nowrap; }
   #header .header-outer { border-radius: 28px; }
   #content-section-7zqZJOK5Bg { height: 585px !important; }
-  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 130px, rgba(11,11,12,0) 280px, #0b0b0c 445px), url('https://kasseminstitute.github.io/img/hall/tall.webp') 50% 0 / 100% auto no-repeat, #0b0b0c !important; }
+  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 130px, rgba(11,11,12,0) 280px, #0b0b0c 445px), url('https://kasseminstitute.ca/img/hall/tall.webp') 50% 0 / 100% auto no-repeat, #0b0b0c !important; }
   #content-section-7zqZJOK5Bg::before, #content-section-7zqZJOK5Bg::after { left: 20px; right: 20px; width: auto; max-width: none; }
   #content-section-7zqZJOK5Bg::before { top: 456px; bottom: auto; font-size: clamp(38px, 11.4vw, 60px); }
   #content-section-7zqZJOK5Bg::after { top: 522px; }
@@ -102,7 +102,7 @@ input.live-search-input, input.live-search-input:focus { background: transparent
 }
 @media (min-width: 768px) and (max-width: 1023px) {
   #content-section-7zqZJOK5Bg { height: 710px !important; }
-  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 130px, rgba(11,11,12,0) 340px, #0b0b0c 550px), url('https://kasseminstitute.github.io/img/hall/hall.webp') 50% 0 / auto 560px no-repeat, #0b0b0c !important; }
+  #content-section-7zqZJOK5Bg .section-background { background: linear-gradient(#0b0b0c 34px, rgba(11,11,12,0) 130px, rgba(11,11,12,0) 340px, #0b0b0c 550px), url('https://kasseminstitute.ca/img/hall/hall.webp') 50% 0 / auto 560px no-repeat, #0b0b0c !important; }
   #content-section-7zqZJOK5Bg::before, #content-section-7zqZJOK5Bg::after { left: 40px; right: 40px; width: auto; max-width: none; }
   #content-section-7zqZJOK5Bg::before { top: 560px; bottom: auto; font-size: 68px; }
   #content-section-7zqZJOK5Bg::after { top: 646px; }
@@ -120,20 +120,20 @@ input.live-search-input, input.live-search-input:focus { background: transparent
 /* the live review picture, drawn on the website every half hour, above its link */
 .product-description a[href*='#all'] { display: block; max-width: 440px; margin: 18px auto 0; text-align: center; color: #e2c27a !important; font: 600 16px/1.4 var(--ui); }
 .product-description a[href*='#all']::before { content: ''; display: block; width: 100%; aspect-ratio: 400 / 420; margin-bottom: 14px; background: center / contain no-repeat; }
-.product-description a[href*='book=KMW-00-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-00-I1.svg'); }
-.product-description a[href*='book=KMW-01-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-01-I1.svg'); }
-.product-description a[href*='book=KMW-02-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-02-I1.svg'); }
-.product-description a[href*='book=KMW-03-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-03-I1.svg'); }
-.product-description a[href*='book=KMW-04-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-04-I1.svg'); }
-.product-description a[href*='book=KMW-05-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-05-I1.svg'); }
-.product-description a[href*='book=KMW-06-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-06-I1.svg'); }
-.product-description a[href*='book=KMW-07-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-07-I1.svg'); }
-.product-description a[href*='book=KMW-08-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-08-I1.svg'); }
-.product-description a[href*='book=KMW-09-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-09-I1.svg'); }
-.product-description a[href*='book=KMW-10-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-10-I1.svg'); }
-.product-description a[href*='book=KMW-11-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-11-I1.svg'); }
-.product-description a[href*='book=KMW-12-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/KMW-12-I1.svg'); }
-.product-description a[href*='book=LEVEL-I1#all']::before { background-image: url('https://kasseminstitute.github.io/img/live/LEVEL-I1.svg'); }
+.product-description a[href*='book=KMW-00-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-00-I1.svg'); }
+.product-description a[href*='book=KMW-01-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-01-I1.svg'); }
+.product-description a[href*='book=KMW-02-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-02-I1.svg'); }
+.product-description a[href*='book=KMW-03-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-03-I1.svg'); }
+.product-description a[href*='book=KMW-04-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-04-I1.svg'); }
+.product-description a[href*='book=KMW-05-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-05-I1.svg'); }
+.product-description a[href*='book=KMW-06-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-06-I1.svg'); }
+.product-description a[href*='book=KMW-07-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-07-I1.svg'); }
+.product-description a[href*='book=KMW-08-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-08-I1.svg'); }
+.product-description a[href*='book=KMW-09-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-09-I1.svg'); }
+.product-description a[href*='book=KMW-10-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-10-I1.svg'); }
+.product-description a[href*='book=KMW-11-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-11-I1.svg'); }
+.product-description a[href*='book=KMW-12-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/KMW-12-I1.svg'); }
+.product-description a[href*='book=LEVEL-I1#all']::before { background-image: url('https://kasseminstitute.ca/img/live/LEVEL-I1.svg'); }
 /* phones: the buy button stays in reach at the bottom of the screen */
 @media (max-width: 767px) {
   body#page-product { padding-bottom: 96px; }
