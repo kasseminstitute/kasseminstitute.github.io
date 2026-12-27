@@ -179,7 +179,7 @@ footer h2{font:600 22.88px "Cormorant Garamond",Georgia,serif;color:var(--head);
 .hfoot a{color:inherit}
 </style>
 <meta name="description" content="Order workbooks from the Kassem Library and pay by Interac e-Transfer from your Canadian bank.">
-<link rel="canonical" href="https://kasseminstitute.ca/order/">
+<link rel="canonical" href="https://kasseminstitute.github.io/order/">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/kassem-seal-icon-192.png">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -191,17 +191,17 @@ footer h2{font:600 22.88px "Cormorant Garamond",Georgia,serif;color:var(--head);
 <meta property="og:locale" content="en_CA">
 <meta property="og:title" content="Order by Interac e-Transfer | Kassem Institute">
 <meta property="og:description" content="Order workbooks from the Kassem Library and pay by Interac e-Transfer from your Canadian bank.">
-<meta property="og:url" content="https://kasseminstitute.ca/order/">
-<meta property="og:image" content="https://kasseminstitute.ca/img/share/order.png">
+<meta property="og:url" content="https://kasseminstitute.github.io/order/">
+<meta property="og:image" content="https://kasseminstitute.github.io/img/share/order.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Order by e-Transfer: Books and collections from the Kassem Library. The Kassem Institute seal, the Philosopher's Stone, in gold on black.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Order by Interac e-Transfer | Kassem Institute">
 <meta name="twitter:description" content="Order workbooks from the Kassem Library and pay by Interac e-Transfer from your Canadian bank.">
-<meta name="twitter:image" content="https://kasseminstitute.ca/img/share/order.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://kasseminstitute.ca/order/#page", "url": "https://kasseminstitute.ca/order/", "name": "Order by Interac e-Transfer | Kassem Institute", "description": "Order workbooks from the Kassem Library and pay by Interac e-Transfer from your Canadian bank.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://kasseminstitute.ca/#site"}, "publisher": {"@id": "https://kasseminstitute.ca/#org"}, "primaryImageOfPage": "https://kasseminstitute.ca/img/share/order.png", "dateModified": "2026-12-24"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kassem Institute", "item": "https://kasseminstitute.ca/"}, {"@type": "ListItem", "position": 2, "name": "Order by e-Transfer", "item": "https://kasseminstitute.ca/order/"}]}</script>
+<meta name="twitter:image" content="https://kasseminstitute.github.io/img/share/order.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://kasseminstitute.github.io/order/#page", "url": "https://kasseminstitute.github.io/order/", "name": "Order by Interac e-Transfer | Kassem Institute", "description": "Order workbooks from the Kassem Library and pay by Interac e-Transfer from your Canadian bank.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://kasseminstitute.github.io/#site"}, "publisher": {"@id": "https://kasseminstitute.github.io/#org"}, "primaryImageOfPage": "https://kasseminstitute.github.io/img/share/order.png", "dateModified": "2026-12-24"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kassem Institute", "item": "https://kasseminstitute.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Order by e-Transfer", "item": "https://kasseminstitute.github.io/order/"}]}</script>
 <style id="site-bar-css">
 .sitebar{background:#0a0a0a;border-bottom:1px solid #d8b968;padding:0 max(5vw,16px)}
 .sitebar .in{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;max-width:1180px;margin:0 auto;min-height:52px}
@@ -966,7 +966,7 @@ f.addEventListener('submit',e=>{e.preventDefault();if(!ksCheck(f,err))return;if(
  /* One number per order: sending the same order twice keeps its number, a changed order gets a new one. */
  const now=JSON.stringify([v,name]);if(now!==was){no=number();was=now}
  v.no=no;out.querySelectorAll('[data-f]').forEach(x=>{x.textContent=v[x.dataset.f]});f.hidden=true;
- ksMail(out,PAY,'Order '+no+': '+v.total,['KASSEM LIBRARY ORDER',"","Order number: "+no,"Books:",...o.map(x=>'- '+x.dataset.t+' ('+x.value+'), '+money(+x.dataset.p)),"Total: "+v.total+' by Interac e-Transfer',"Name: "+name,"Send the books to: "+v.email,"Date: "+new Date().toLocaleDateString('en-CA'),"","I have read and accept the terms of sale: https://kasseminstitute.ca/library/#terms"].join('\n'))});
+ ksMail(out,PAY,'Order '+no+': '+v.total,['KASSEM LIBRARY ORDER',"","Order number: "+no,"Books:",...o.map(x=>'- '+x.dataset.t+' ('+x.value+'), '+money(+x.dataset.p)),"Total: "+v.total+' by Interac e-Transfer',"Name: "+name,"Send the books to: "+v.email,"Date: "+new Date().toLocaleDateString('en-CA'),"","I have read and accept the terms of sale: https://kasseminstitute.github.io/library/#terms"].join('\n'))});
 document.getElementById('kso-edit').addEventListener('click',()=>{out.hidden=true;f.hidden=false;f.scrollIntoView({block:'start'});f.elements.name.focus()});
 })();
 </script>
