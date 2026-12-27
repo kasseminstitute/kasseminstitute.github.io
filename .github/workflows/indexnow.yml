@@ -17,7 +17,7 @@ jobs:
           python3 - <<'PY'
           import json, re, urllib.request
           urls = re.findall(r'<loc>(.*?)</loc>', open('sitemap.xml').read())
-          host = 'kasseminstitute.github.io'; key = '403636c2eb8c1f098dd843c5d0d44ec8'
+          host = 'kasseminstitute.ca'; key = '403636c2eb8c1f098dd843c5d0d44ec8'
           body = json.dumps({'host': host, 'key': key, 'keyLocation': f'https://{host}/{key}.txt', 'urlList': urls}).encode()
           r = urllib.request.urlopen(urllib.request.Request('https://api.indexnow.org/indexnow', body, {'Content-Type': 'application/json; charset=utf-8'}))
           print(r.status, len(urls), 'pages sent')
