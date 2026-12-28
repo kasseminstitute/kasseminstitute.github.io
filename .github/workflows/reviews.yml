@@ -1,0 +1,22 @@
+# Brings new reviews from the website to the pictures the shop shows. Changes nothing when there is nothing new.
+name: Reviews
+on:
+  schedule: [{cron: "7,37 * * * *"}]
+  workflow_dispatch:
+permissions: {contents: write, pages: write}
+concurrency: reviews
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/reviews/shop_pictures.py .
+      - name: Publish only if something changed
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          git add data/live-reviews.json img/live
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="Kassem Institute reviews" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Show new reviews"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
