@@ -17,7 +17,7 @@ jobs:
           python3 - <<'PY'
           import json, re, urllib.error, urllib.request
           urls = re.findall(r'<loc>(.*?)</loc>', open('sitemap.xml').read())
-          host = 'kasseminstitute.ca'; key = '403636c2eb8c1f098dd843c5d0d44ec8'
+          host = 'kasseminstitute.ca'; key = '09b9bee2d384335081034892693c008e'
           body = json.dumps({'host': host, 'key': key, 'keyLocation': f'https://{host}/{key}.txt', 'urlList': urls}).encode()
           # Each service passes the list on to the others, so one acceptance is enough.
           accepted = False
