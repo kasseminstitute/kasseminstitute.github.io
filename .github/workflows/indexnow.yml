@@ -15,10 +15,21 @@ jobs:
         run: |
           sleep 120
           python3 - <<'PY'
-          import json, re, urllib.request
+          import json, re, urllib.error, urllib.request
           urls = re.findall(r'<loc>(.*?)</loc>', open('sitemap.xml').read())
-          host = 'kasseminstitute.ca'; key = '403636c2eb8c1f098dd843c5d0d44ec8'
+          host = 'kasseminstitute.ca'; key = '09b9bee2d384335081034892693c008e'
           body = json.dumps({'host': host, 'key': key, 'keyLocation': f'https://{host}/{key}.txt', 'urlList': urls}).encode()
-          r = urllib.request.urlopen(urllib.request.Request('https://api.indexnow.org/indexnow', body, {'Content-Type': 'application/json; charset=utf-8'}))
-          print(r.status, len(urls), 'pages sent')
+          # Each service passes the list on to the others, so one acceptance is enough.
+          accepted = False
+          for service in ('api.indexnow.org', 'www.bing.com', 'yandex.com', 'searchadvisor.naver.com', 'search.seznam.cz'):
+              request = urllib.request.Request(f'https://{service}/indexnow', body, {'Content-Type': 'application/json; charset=utf-8'})
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as r:
+                      print(service, r.status, len(urls), 'pages sent')
+                      accepted = True
+              except urllib.error.HTTPError as e:
+                  print(service, 'refused:', e.code, e.read()[:500].decode('utf-8', 'replace'))
+              except OSError as e:
+                  print(service, 'not reached:', e)
+          raise SystemExit(0 if accepted else 'No search engine accepted the list')
           PY
