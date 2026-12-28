@@ -444,6 +444,7 @@ body#page-custom:has(#content-section-3BeQbmKpB5) .section-wrapper:not([id]) { o
 #content-section-rW6mn4dNGN .columns-wrapper { flex-direction: row-reverse; }
 #content-section-rW6mn4dNGN .columns-wrapper, #content-section-VGJMgEonBD .columns-wrapper { width: 100% !important; max-width: none !important; justify-content: space-between !important; }
 #content-section-rW6mn4dNGN .columns-block, #content-section-VGJMgEonBD .columns-block { padding: 0 !important; }
+#content-section-rW6mn4dNGN .text-column, #content-section-VGJMgEonBD .text-column { margin: 0 !important; }
 #content-section-PzD4oAPVzE .section-contents-wrapper { padding-bottom: 64px !important; }
 #content-section-rW6mn4dNGN .image-wrapper { height: auto !important; }
 #content-section-rW6mn4dNGN .section-image { content: url('https://kasseminstitute.ca/img/store-home/front-game.jpg') !important; aspect-ratio: 1304 / 1448 !important; width: 100% !important; height: auto !important; object-fit: contain !important; border-radius: 0 !important; box-shadow: none !important; }
@@ -480,6 +481,10 @@ body#page-custom:has(#content-section-3BeQbmKpB5) .section-wrapper:not([id]) { o
 #content-section-8B13r5Y5WZ .richtext p:where(:nth-child(n+2)) { padding: 20px 0 26px; border-top: 1px solid #2f2a21; font: 600 15px/1.35 var(--ui) !important; font-variant-numeric: lining-nums !important; color: #e2c27a !important; }
 #content-section-8B13r5Y5WZ .richtext strong { display: block; padding-bottom: 6px; font: 600 clamp(42px, 4.6vw, 60px)/1 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7f3ea !important; }
 #content-section-8B13r5Y5WZ .richtext em { display: block; padding-top: 3px; font: 16.5px/1.4 'EB Garamond', Georgia, serif !important; font-variant-numeric: lining-nums !important; font-style: normal !important; color: #b3ab9a !important; }
+@media (min-width: 1024px) and (max-width: 1199px) {
+  #content-section-3BeQbmKpB5 { --hh: max(660px, 64vw); } #content-section-3BeQbmKpB5 .heading-text, #content-section-3BeQbmKpB5 .richtext p { width: calc(100vw - var(--hh) * .918 - 64px); }
+  #content-section-3BeQbmKpB5 .richtext p:nth-child(3) { font-size: 18px !important; }
+}
 @media (min-width: 768px) and (max-width: 1023px) {
   #content-section-3BeQbmKpB5 { height: auto; }
   #content-section-3BeQbmKpB5 .section-background { background: linear-gradient(90deg, #0b0b0c, rgba(11,11,12,0) 14%, rgba(11,11,12,0) 86%, #0b0b0c) 50% 0 / 620px 640px no-repeat, linear-gradient(rgba(11,11,12,0) 540px, #0b0b0c 625px), url('https://kasseminstitute.ca/img/store-home/front-hero-phone.jpg') 50% 0 / 620px auto no-repeat, #0b0b0c !important; }
@@ -489,8 +494,8 @@ body#page-custom:has(#content-section-3BeQbmKpB5) .section-wrapper:not([id]) { o
 }
 @media (max-width: 767px) {
   #content-section-3BeQbmKpB5 { height: auto; }
-  #content-section-3BeQbmKpB5 .section-background { background: linear-gradient(rgba(11,11,12,0) 88vw, #0b0b0c 101vw), url('https://kasseminstitute.ca/img/store-home/front-hero-phone.jpg') 50% 0 / 100% auto no-repeat, #0b0b0c !important; }
-  #content-section-3BeQbmKpB5 .section-contents-wrapper { padding-top: calc(102vw + 12px) !important; }
+  #content-section-3BeQbmKpB5 .section-background { background: linear-gradient(rgba(11,11,12,0) calc(88vw + 48px), #0b0b0c calc(101vw + 48px)), url('https://kasseminstitute.ca/img/store-home/front-hero-phone.jpg') 50% 48px / 100% auto no-repeat, #0b0b0c !important; }
+  #content-section-3BeQbmKpB5 .section-contents-wrapper { padding-top: calc(102vw + 44px) !important; }
   #content-section-3BeQbmKpB5 .heading-text, #content-section-3BeQbmKpB5 .richtext p { width: 100%; max-width: none; }
   #content-section-3BeQbmKpB5 .heading-text { font-size: clamp(42px, 11.6vw, 60px) !important; margin: 8px 0 10px !important; }
   #content-section-3BeQbmKpB5 .richtext p:nth-child(4) a { width: 100%; }
