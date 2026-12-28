@@ -442,7 +442,8 @@ body#page-custom:has(#content-section-3BeQbmKpB5) .section-wrapper:not([id]) { o
 /* a free game */
 #content-section-rW6mn4dNGN .section-contents { max-width: 1054px !important; margin: 0 auto; }
 #content-section-rW6mn4dNGN .columns-wrapper { flex-direction: row-reverse; }
-#content-section-rW6mn4dNGN .columns-wrapper, #content-section-VGJMgEonBD .columns-wrapper { width: 100% !important; max-width: none !important; }
+#content-section-rW6mn4dNGN .columns-wrapper, #content-section-VGJMgEonBD .columns-wrapper { width: 100% !important; max-width: none !important; justify-content: space-between !important; }
+#content-section-rW6mn4dNGN .columns-block, #content-section-VGJMgEonBD .columns-block { padding: 0 !important; }
 #content-section-PzD4oAPVzE .section-contents-wrapper { padding-bottom: 64px !important; }
 #content-section-rW6mn4dNGN .image-wrapper { height: auto !important; }
 #content-section-rW6mn4dNGN .section-image { content: url('https://kasseminstitute.ca/img/store-home/front-game.jpg') !important; aspect-ratio: 1304 / 1448 !important; width: 100% !important; height: auto !important; object-fit: contain !important; border-radius: 0 !important; box-shadow: none !important; }
