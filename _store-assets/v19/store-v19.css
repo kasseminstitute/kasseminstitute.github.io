@@ -464,7 +464,7 @@ body#page-custom:has(#content-section-3BeQbmKpB5) .section-wrapper:not([id]) { o
 #content-section-8B13r5Y5WZ .richtext strong { display: block; padding-bottom: 6px; font: 600 clamp(42px, 4.6vw, 60px)/1 var(--serif) !important; font-variant-numeric: lining-nums !important; color: #f7f3ea !important; }
 #content-section-8B13r5Y5WZ .richtext em { display: block; padding-top: 3px; font: 16.5px/1.4 'EB Garamond', Georgia, serif !important; font-variant-numeric: lining-nums !important; font-style: normal !important; color: #b3ab9a !important; }
 @media (min-width: 1024px) and (max-width: 1199px) {
-  #content-section-3BeQbmKpB5 { --hh: max(660px, 64vw); } #content-section-3BeQbmKpB5 .heading-text, #content-section-3BeQbmKpB5 .richtext p { width: calc(100vw - var(--hh) * .918 - 64px); }
+  #content-section-3BeQbmKpB5 { --hh: max(720px, 64vw); } #content-section-3BeQbmKpB5 .heading-text, #content-section-3BeQbmKpB5 .richtext p { width: calc(100vw - var(--hh) * .918 - 50px); }
   #content-section-3BeQbmKpB5 .richtext p:nth-child(3) { font-size: 18px !important; }
 }
 @media (min-width: 768px) and (max-width: 1023px) {
