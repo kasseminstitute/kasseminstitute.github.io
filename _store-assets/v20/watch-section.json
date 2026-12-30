@@ -1,0 +1,97 @@
+{
+ "section": "content-section-3BoxL9e8GE",
+ "heading": "First, watch the moment",
+ "ops": [
+  {
+   "insert": "Short films for parents, each under a minute. Every one opens a free ten-minute game, and shows the workbook it comes from."
+  },
+  {
+   "insert": "\n"
+  },
+  {
+   "insert": "They’re melting down",
+   "attributes": {
+    "custom_link": {
+     "url": "https://kasseminstitute.ca/watch/#jar",
+     "targetBlank": false,
+     "noFollow": false,
+     "noOpener": false
+    }
+   }
+  },
+  {
+   "insert": "\n"
+  },
+  {
+   "insert": "They won’t share a snack",
+   "attributes": {
+    "custom_link": {
+     "url": "https://kasseminstitute.ca/watch/#sharing",
+     "targetBlank": false,
+     "noFollow": false,
+     "noOpener": false
+    }
+   }
+  },
+  {
+   "insert": "\n"
+  },
+  {
+   "insert": "They’re bouncing off the walls",
+   "attributes": {
+    "custom_link": {
+     "url": "https://kasseminstitute.ca/watch/#animal",
+     "targetBlank": false,
+     "noFollow": false,
+     "noOpener": false
+    }
+   }
+  },
+  {
+   "insert": "\n"
+  },
+  {
+   "insert": "You want ten minutes off the tablet",
+   "attributes": {
+    "custom_link": {
+     "url": "https://kasseminstitute.ca/watch/#pots",
+     "targetBlank": false,
+     "noFollow": false,
+     "noOpener": false
+    }
+   }
+  },
+  {
+   "insert": "\n"
+  },
+  {
+   "insert": "See every film",
+   "attributes": {
+    "custom_link": {
+     "url": "https://kasseminstitute.ca/watch/",
+     "targetBlank": false,
+     "noFollow": false,
+     "noOpener": false
+    }
+   }
+  },
+  {
+   "insert": " "
+  },
+  {
+   "insert": "Our YouTube channel",
+   "attributes": {
+    "custom_link": {
+     "url": "https://www.youtube.com/@KassemInstitute",
+     "targetBlank": false,
+     "noFollow": false,
+     "noOpener": false
+    }
+   }
+  },
+  {
+   "insert": "\n"
+  }
+ ],
+ "html": "<p>Short films for parents, each under a minute. Every one opens a free ten-minute game, and shows the workbook it comes from.</p><p><a href=\"https://kasseminstitute.ca/watch/#jar\">They’re melting down</a></p><p><a href=\"https://kasseminstitute.ca/watch/#sharing\">They won’t share a snack</a></p><p><a href=\"https://kasseminstitute.ca/watch/#animal\">They’re bouncing off the walls</a></p><p><a href=\"https://kasseminstitute.ca/watch/#pots\">You want ten minutes off the tablet</a></p><p><a href=\"https://kasseminstitute.ca/watch/\">See every film</a> <a href=\"https://www.youtube.com/@KassemInstitute\">Our YouTube channel</a></p>"
+}
